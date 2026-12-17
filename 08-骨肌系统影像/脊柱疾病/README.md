@@ -63,7 +63,7 @@
 
 - [Cervical Spine Anatomy Explained (Bony Anatomy on Imaging) | Radiology Anatomy](https://www.youtube.com/watch?v=7saf9yyb4FM)（Radiology Tutorials；平台标题及简介已核对）  
   学习寰椎、枢椎及下颈椎骨性结构的影像定位。
-- **联动复用**：[How to Read Spine MRI: Anatomy & Approach](https://www.youtube.com/watch?v=8vfJf_KADWI)（Navigating Radiology）  
+- **关联教学视频**：[How to Read Spine MRI: Anatomy & Approach](https://www.youtube.com/watch?v=8vfJf_KADWI)（Navigating Radiology）  
   04:02 常用序列；09:18 骨性结构与后柱；14:14 椎间孔及神经根；16:00 脊髓及马尾；25:22 硬膜外间隙；26:37 脑脊液间隙与脊髓评估（章节时间来自课程公开简介）。
 - 正常解剖：颈、胸、腰骶椎与椎间盘，小关节、韧带、椎管、侧隐窝、椎间孔、神经根及脊髓圆锥、马尾、终丝；辨认硬膜外、硬膜内髓外及髓内病变。
 - 腰骶移行椎（LSTV）：Castellvi 分型、腰椎骶化、骶椎腰化；必要时利用全脊柱定位像自 C2 向尾侧计数并注明编号依据，术前避免定位错误。[AJNR 综述（PMID: 20203111）](https://pubmed.ncbi.nlm.nih.gov/20203111/) / [椎体编号综述（PMID: 29564611）](https://pubmed.ncbi.nlm.nih.gov/29564611/)。
@@ -97,7 +97,7 @@
   深度剖析肿瘤、病理性骨折、严重脊柱感染及非脊柱源性腰痛的红旗征识别。
 - [Approach to Low Back Pain Physical Exam](https://www.youtube.com/watch?v=q1gX9hORtLY)（Stanford Medicine 25，9 min）  
   对应 5.3.2 节：直腿抬高试验、神经根定位与马尾查体规范示范。
-- **联动复用**：[Lumbar MRI: What the Findings Mean and How They Should Be Reported](https://www.youtube.com/watch?v=7d_q7fqd4gc)（无症状人群退变流行病学与 LIRE 循证报告研究）。
+- **关联教学视频**：[Lumbar MRI: What the Findings Mean and How They Should Be Reported](https://www.youtube.com/watch?v=7d_q7fqd4gc)（无症状人群退变流行病学与 LIRE 循证报告研究）。
 
 
 #### 扩展学习：检查适应证与急诊红旗征
@@ -123,7 +123,7 @@
 - 腰椎间盘退变：Pfirrmann 椎间盘退变分级（与 Pfirrmann 神经根受压分级不同）、终板 Modic 改变、Schmorl 结节、纤维环裂隙及其临床相关性。
 - 腰椎间盘命名 2.0：区分膨出（bulging）、突出（protrusion）、脱出（extrusion）、游离（sequestration）及移位（migration），记录节段、侧别、中央/关节下/椎间孔/孔外位置、神经根受累及狭窄程度。不将影像退变直接等同于症状病因。
 - 参考：[Lumbar Disc Nomenclature Version 2.0（PMID: 24768732）](https://pubmed.ncbi.nlm.nih.gov/24768732/)，[腰椎神经根受压分级原始研究（PMID: 14699183）](https://pubmed.ncbi.nlm.nih.gov/14699183/)。
-- **联动复用**：[Lumbar Spine MRI](https://www.youtube.com/watch?v=feHB0mGnpBs) 与 [How to Read Spine MRI: Anatomy & Approach](https://www.youtube.com/watch?v=8vfJf_KADWI)。
+- **关联教学视频**：[Lumbar Spine MRI](https://www.youtube.com/watch?v=feHB0mGnpBs) 与 [How to Read Spine MRI: Anatomy & Approach](https://www.youtube.com/watch?v=8vfJf_KADWI)。
 
 ### 第 7 章：脊柱后部结构的病理
 
@@ -149,7 +149,7 @@
   腰椎 Lee 中央椎管与椎间孔狭窄分级、颈椎 Muhle 狭窄分级联合 Kang 脊髓受压分级。
 - [MRI Review Lumbar Spinal Stenosis: Central, Lateral Recess, Foraminal](https://www.youtube.com/watch?v=PduaIwcHoxI)（Boston Scientific Fellows Course 2024，6 min）  
   中央性、侧隐窝性、椎间孔性狭窄分区对照。
-- **联动复用**：[From Degeneration to Dictation](https://www.youtube.com/watch?v=i2bWSf9jfOg)（Schizas 分级、侧隐窝狭窄与硬膜外脂肪增多症）、[Lumbar Spine MRI](https://www.youtube.com/watch?v=feHB0mGnpBs)（硬膜外脂肪增多症 T1WI 评估）。
+- **关联教学视频**：[From Degeneration to Dictation](https://www.youtube.com/watch?v=i2bWSf9jfOg)（Schizas 分级、侧隐窝狭窄与硬膜外脂肪增多症）、[Lumbar Spine MRI](https://www.youtube.com/watch?v=feHB0mGnpBs)（硬膜外脂肪增多症 T1WI 评估）。
 
 
 #### 扩展学习：退行性脊髓病与圆锥、马尾受压
@@ -198,7 +198,7 @@
   上颈椎骨与韧带解剖及经典 CT 病例精讲。
 - [Cervical Spine Trauma — Everything You Need To Know](https://www.youtube.com/watch?v=am_OPxAXGK4)（Dr. Nabil Ebraheim，17 min）  
   齿突骨折（Anderson-D'Alonzo）与 Hangman 骨折（Levine-Edwards）分型图解。
-- **联动复用**：[Traumatic Injuries of the Craniocervical Junction](https://www.youtube.com/watch?v=CtjH8Tc1rug)（上颈椎韧带 MRI、AO Spine 上颈椎分型及脊髓/血肿评估）。
+- **关联教学视频**：[Traumatic Injuries of the Craniocervical Junction](https://www.youtube.com/watch?v=CtjH8Tc1rug)（上颈椎韧带 MRI、AO Spine 上颈椎分型及脊髓/血肿评估）。
 
 
 #### 扩展学习：创伤性脊髓损伤与椎管内出血
@@ -256,7 +256,7 @@
   对应 16.2.2 节：前路腹膜后入路解剖与植骨融合器植入详解。
 - [What is Posterior Lumbar Interbody Fusion? (PLIF)](https://www.youtube.com/watch?v=3ePUVZyRd8g)（Atlantic Spine Center，2 min）  
   对应 16.2.1 节：后路椎间融合术（PLIF）动画速览。
-- **联动复用**：[Post Operative Spine Imaging](https://www.youtube.com/watch?v=PeL8QezoDKs) 前半段（ACDF、椎体次全切除、360° 前后路联合融合及人工椎间盘置换）。
+- **关联教学视频**：[Post Operative Spine Imaging](https://www.youtube.com/watch?v=PeL8QezoDKs) 前半段（ACDF、椎体次全切除、360° 前后路联合融合及人工椎间盘置换）。
 
 ### 第 17 章：术后脊柱的影像表现：椎间融合器、假体和植入物
 
@@ -270,7 +270,7 @@
 
 - X 线观察对位、内固定与节段排列；CT 评价融合骨桥、螺钉位置、骨溶解、松动及骨性异常；MRI 按安全条件及指征评价神经结构、软组织与感染，必要时使用金属伪影抑制技术。
 - 报告注明术式及节段、内固定位置和连续性、融合状态、邻近节段、椎管和神经结构、异常积液，并明确金属伪影导致的评价局限。
-- **联动复用**：本章已有两部术后影像讲座。
+- **关联教学视频**：本章已有两部术后影像讲座。
 
 ### 第 18 章：硬膜囊内肿瘤
 
@@ -323,7 +323,7 @@
 
 - [Neuroradiology of Spinal Tumors — Hannu Huhdanpaa, MD, MSc](https://www.youtube.com/watch?v=UIqv25VpkrY)（Seattle Science Foundation，29 min）  
   X 线、骨扫描（超级骨显像/骨髓瘤假阴性）、FDG-PET、CT、MRI（T1/STIR/DWI/DCE 疗效评估）、ACR 适宜性标准及椎体/硬膜外/软脊膜/髓内转移瘤。
-- **联动复用**：[Benign/Osteoporotic Compression vs Malignant/Pathological Fractures](https://www.youtube.com/watch?v=_lvHbZ9OQcw)（良恶性椎体压缩骨折 MRI 鉴别）。
+- **关联教学视频**：[Benign/Osteoporotic Compression vs Malignant/Pathological Fractures](https://www.youtube.com/watch?v=_lvHbZ9OQcw)（良恶性椎体压缩骨折 MRI 鉴别）。
 
 
 #### 扩展学习：恶性脊柱及脊髓压迫的急诊评估
@@ -340,7 +340,7 @@
   骨样骨瘤、骨巨细胞瘤、浆细胞瘤、软骨肉瘤等经典骨肿瘤基质与边界速览。
 - [Primary Spine Tumors — Camilo Molina, MD](https://www.youtube.com/watch?v=O-zjt393lZs)（San Diego Spine Fellowship，36 min）  
   脊柱肿瘤外科视角，含脊索瘤、软骨肉瘤等整块切除术前影像边界与解剖通道评估。
-- **联动复用**：[Neuroradiology of Spinal Tumors](https://www.youtube.com/watch?v=UIqv25VpkrY) 后半段（前柱/后柱好发部位对比血管瘤、骨样骨瘤、浆细胞瘤、ABC 液-液平面、骨肉瘤及软骨肉瘤）。
+- **关联教学视频**：[Neuroradiology of Spinal Tumors](https://www.youtube.com/watch?v=UIqv25VpkrY) 后半段（前柱/后柱好发部位对比血管瘤、骨样骨瘤、浆细胞瘤、ABC 液-液平面、骨肉瘤及软骨肉瘤）。
 
 ### 第 21 章：脊柱的骨髓病变
 
@@ -405,7 +405,7 @@
   骶骨中线脊索瘤溶骨破坏与 T2WI 显著高信号典型病例。
 - [Giant Cell Tumor — Everything You Need To Know](https://www.youtube.com/watch?v=hY08PVkqPrg)（Dr. Nabil Ebraheim，7 min）  
   骶骨翼偏心性骨巨细胞瘤（GCT）与骶骨中线脊索瘤定位鉴别。
-- **联动复用**：[Imaging of the Sacroiliac Joint](https://www.youtube.com/watch?v=7k2bIHm_tRU)（骶髂关节炎症与退变鉴别）。
+- **关联教学视频**：[Imaging of the Sacroiliac Joint](https://www.youtube.com/watch?v=7k2bIHm_tRU)（骶髂关节炎症与退变鉴别）。
 
 #### 扩展学习：骶骨、骶管及神经孔系统阅片
 
