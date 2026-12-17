@@ -83,6 +83,33 @@
 - 伪影与正常变异：脑脊液搏动、运动、截断及磁敏感伪影；儿童骨化中心、红骨髓信号及生理性排列变异。可疑髓内信号应通过相邻层面、轴位与不同序列复核。
 - 参考：[Imaging Considerations in Spinal Cord Evaluation（PMID: 34010971）](https://pubmed.ncbi.nlm.nih.gov/34010971/)。
 
+#### 扩展学习：颈、胸、腰椎 MRI 标准扫描技术、进阶序列及伪影
+
+**教学视频（扫描技术与影像判读配合学习）**
+
+| 专题 | YouTube 教学视频 | 对应教学内容 |
+| --- | --- | --- |
+| 3.0T 颈椎 MRI | [How to Plan a Cervical Spine MRI Protocol in 3 T](https://www.youtube.com/watch?v=jv38OOQXmTs)（Corsmed，2025） | 矢状、轴位及必要冠状位定位；T1、T2、STIR；1.5T 与 3T 参数取舍、带宽、体素大小、反转时间、脑脊液流动及卷褶伪影 |
+| 胸椎 MRI | [How to Plan a Thoracic Spine MRI Protocol](https://www.youtube.com/watch?v=nNiOfA5hsRI)（Corsmed，2025） | 扫描范围、逐节段轴位定位、TSE 与脂肪抑制、心脏搏动和呼吸运动伪影、信噪比及分辨率平衡 |
+| 腰椎 MRI | [How to Plan a Lumbar Spine MRI Protocol](https://www.youtube.com/watch?v=JQDlERvX0Fc)（Corsmed） | 矢状位及椎间盘水平轴位定位、T1/T2/STIR 方案、神经根与椎间孔显示、技术参数优化 |
+| DWI/ADC 原理及判读 | [How to Read MRI Diffusion Imaging (DWI) like a Real Radiologist](https://www.youtube.com/watch?v=AlhwIY0RuPc)（MRI Physics EXPLAINED，2024） | 01:37 弥散图像解读，06:44 不同病变弥散受限机制，29:33 异常弥散信号临床分析；为通用 DWI 课程，并非脊髓 DWI 专课 |
+| 脂肪抑制与 Dixon | [Fat Suppression Techniques in MRI: Fat Sat, Dixon, SPIR, and SPAIR Explained Simply](https://www.youtube.com/watch?v=TUzkbDNPRqY)（Appunti di Radiologia，2026） | 01:08 频谱压脂，03:06 化学位移，05:54 局限性，07:47 SPIR，09:12 SPAIR，[10:46 Dixon](https://www.youtube.com/watch?v=TUzkbDNPRqY&t=646s)，13:09 Dixon 优缺点 |
+| STIR 与其他压脂对照 | [MRI Fat Suppression Techniques Explained – STIR vs FAT SAT vs SPAIR vs DIXON](https://www.youtube.com/watch?v=OoYdKSMylAs)（Aman Radiology Gallery，2026） | STIR、频谱压脂、SPAIR、Dixon 原理及适用场景；技术基础课程，不替代病变诊断教材 |
+| MRI 伪影 | [MRI ARTIFACTS: The Ultimate Guide](https://www.youtube.com/watch?v=l5MA0SH81vM)（Appunti di Radiologia，2026） | 01:33 运动，04:32 磁敏感，08:26 卷褶，12:01 化学位移，[14:34 Gibbs 截断伪影](https://www.youtube.com/watch?v=l5MA0SH81vM&t=874s)，16:57 部分容积，17:48 层间串扰 |
+| 脑脊液流动成像 | [IMAGING OF CSF FLOW – HOW I DO IT](https://www.youtube.com/watch?v=pTLKgJvrPIo)（Bac Nguyen，2021） | 静态与相位对比流动成像、流速编码与定量后处理；西门子相关技术示范 |
+| 3T 成像物理基础 | [MRI Physics Made Simple – Signal, Noise & SNR](https://www.youtube.com/watch?v=u09l0kNyTzg)（Navigating Radiology，Marshall Sussman, PhD，2026） | 信号、噪声、信噪比、对比噪声比及场强对图像质量的影响 |
+
+**阅片及检查方案要点**
+
+- 常规方案以矢状 T1WI、T2WI、液体敏感脂肪抑制序列及适当轴位成像为基础；按病变位置、症状及临床问题调整扫描范围和序列。不能将模拟器参数直接照搬至不同厂商、不同场强设备。
+- DWI/ADC：疑脊髓梗死等可尝试专门优化的脊髓 DWI；注意小体积、磁敏感、运动及脑脊液搏动，早期阴性不能单独排除梗死。DWI 高信号须结合 ADC 及常规序列。
+- Dixon：分清同相位、反相位、水像及脂像，结合骨髓替代、骨髓水肿及脂肪抑制均匀性判读；注意水脂交换伪影，STIR 不宜作为钆增强后脂肪抑制 T1WI 的替代。
+- 高分辨率 3D T2WI（如 SPACE、CUBE、VISTA，具体名称依设备而定）可用于脑脊液间隙、蛛网膜病变、神经根及多平面重建等特定问题；并非所有常规退变检查均需加扫。专门的完整公开技术讲座仍待补充。
+- 增强 MRI 根据感染、肿瘤、炎性脊髓病、术后特定鉴别等临床问题选择；常规单纯退变通常无需增强。应区分增强前 T1WI 与增强后脂抑 T1WI。
+- 技术课程中的参数仅作学习参考；对可疑髓内异常用相邻层面、轴位和不同序列复核，避免把 Gibbs 伪影当作脊髓空洞。
+
+专业文献：[脊髓成像技术综述（PMID: 34010971）](https://pubmed.ncbi.nlm.nih.gov/34010971/)、[脊柱及脊髓 MRI 伪影（PMID: 42863939）](https://pubmed.ncbi.nlm.nih.gov/42863939/)、[Dixon 骨肌 MRI 技术（PMID: 41557899）](https://pubmed.ncbi.nlm.nih.gov/41557899/)、[急诊脊柱 DWI 应用（PMID: 28601735）](https://pubmed.ncbi.nlm.nih.gov/28601735/)、[ACR Myelopathy](https://acsearch.acr.org/docs/69484/Narrative/)。
+
 ### 第 3 章：脊柱的生物力学
 
 - [Spine Biomechanics Explained: Anatomy, Spinal Stability, Motion, Loading & Clinical Applications](https://www.youtube.com/watch?v=DCl-MzqytVo)（StudyNeuro，21 min）  
@@ -100,6 +127,29 @@
   对应 4.2–4.6 节：先天性、神经肌肉性、综合征性及特发性侧弯自然病史、Mehta 肋椎角，以及 King 与 Lenke 分型精讲。
 - [Radiographic Parameters in Adolescent Idiopathic Scoliosis](https://www.youtube.com/watch?v=E4_hKA2ga7Y)（OrthopaedicsPG，9 min）  
   对应 4.7.3 节：端椎/顶椎/中立椎/稳定椎界定、Cobb 角、Nash-Moe 旋转分级、C7PL/CSVL 冠状平衡与 SVA 矢状平衡。
+
+#### 扩展学习：儿童及青少年脊柱疾病（儿童影像专项）
+
+| 专题 | YouTube 教学视频 | 对应教学内容 |
+| --- | --- | --- |
+| 儿童脊柱总论 | [Pediatric Spine – Fellow Online Lecture Series](https://www.youtube.com/watch?v=aQ8FrTM0SNc)（AMSSM，Emily Sweeney, MD，2025） | 儿童运动医学脊柱专题完整讲座；01:42 正课，45:20 总结，46:13 问答；主要为临床课程 |
+| 新生儿与婴儿正常解剖和变异 | [Ultrasound of the Neonatal and Infant Spine](https://www.youtube.com/watch?v=c4DKt0nxHxw)（Michigan Medicine，儿童放射科 Maria Ladino-Torres, MD，2025） | 正常脊柱、常见解剖变异和超声检查方法，面向放射科住院医师 |
+| Scheuermann 病（青年性脊柱后凸） | [Morbus Scheuermann / Juvenile kyphosis](https://www.youtube.com/watch?v=vjfmzqK2jjo)（Kristoffer Lund Hansen，2020） | 疾病基础短课，与站立位全脊柱影像及下列文献配合；不是完整放射学阅片课 |
+| 青年性后凸临床进阶 | [Scheuermann’s Disease in the Adult: Tips and Tricks for Achieving Optimal Outcomes](https://www.youtube.com/watch?v=DwEDdIGlmz0)（UCSF Orthopaedic Surgery，Lionel Metz, MD，2025） | 骨科成人期专题；用于理解畸形临床背景，不作为儿童影像诊断标准 |
+| 青少年峡部应力性损伤 | [Stress Fractures in the Spine – Dr. Jaysson Brooks](https://www.youtube.com/watch?v=9tY7ZZzN08U)（Scottish Rite for Children，2021） | 儿童与青少年峡部裂、脊椎滑脱区别及运动相关损伤；临床专科讲座 |
+| 峡部裂 CT/MRI 对照 | [Spondylolysis Explained: How to Identify a Pars Defect on MRI and CT](https://www.youtube.com/watch?v=i4VBTjcHFJU&t=20s)（Sohrab Gollogly, MD，2018） | 青年成人峡部裂真实 MRI/CT 对照，00:20 起阅片；用于理解骨性缺损与应力损伤，不等同儿童专科课程 |
+| 椎间盘炎与骨髓炎 | [MRI of Discitis-Osteomyelitis: A Case-Based Spine Review](https://www.youtube.com/watch?v=IwJgamY8cyE)（Michigan Medicine，Shruti Mishra, MD，2026） | 放射科值班病例式教学，典型 MRI 征象及模拟感染病变；一般脊柱感染课程，未核实儿童病例专门覆盖 |
+| 儿童脊柱肿瘤 | [Imaging Pediatric spine tumors](https://www.youtube.com/watch?v=6mMNpi8fe6w)（Radiology Video，2021） | 专题题名与频道已核对，具体病例及讲师资质未核实；与第 18–20 章及儿童综述共同学习 |
+
+**儿童影像重点**
+
+- Scheuermann 病：站立位侧位片评价结构性后凸、连续椎体前缘楔形变、终板不规则及 Schmorl 结节。经典诊断影像特征为至少三个相邻椎体各前缘楔变 ≥5°；注意与姿势性后凸、先天性畸形、骨折等鉴别。
+- 峡部应力性损伤：早期 MRI 可见峡部或相邻椎弓根骨髓水肿而未形成完整骨性裂隙；CT 显示骨性缺损及硬化，但应注意儿童辐射剂量。区分应力反应、活动性骨折与慢性不愈合裂隙。
+- 儿童椎间盘炎/脊椎骨髓炎：注意年龄相关血供差异、椎间隙及邻近终板改变、椎旁炎症和硬膜外扩展；不能简单照搬成人病例。
+- 儿童肿瘤：按椎体/后部结构、硬膜外、硬膜内髓外、髓内定位，结合年龄及伴发异常，参照现行 WHO 分类。
+- 儿童专科肿瘤和感染的完整公开 MRI 病例系列仍待进一步筛选。
+
+专业文献：[Update on Pediatric Spine Imaging（PMID: 37816365）](https://pubmed.ncbi.nlm.nih.gov/37816365/)、[Scheuermann Kyphosis（PMID: 37615931）](https://pubmed.ncbi.nlm.nih.gov/37615931/)、[Imaging Pediatric Spondylolysis（PMID: 27669047）](https://pubmed.ncbi.nlm.nih.gov/27669047/)。
 
 ### 第 5 章：腰痛的循证医学
 
@@ -437,6 +487,70 @@
 
 > 资源审查说明（2026-12-17）：本独立鉴别诊断专题按病因及实际阅片问题配置课程。新收录视频的公开标题、频道及可取得的简介已核对；有公开章节时间的视频增加对应跳转，未获得时间的信息不虚构时间戳。未逐段播放验证所有内容。临床讲座、访谈及非 YouTube 官方课程均与放射学阅片课区别标识；影像诊断依据仍以本专题专业文献及指南为准。
 
+#### 扩展学习：非压迫性圆锥、马尾及神经根疾病（独立鉴别诊断专题补充）
+
+| 专题 | YouTube 教学视频 | 对应教学内容 |
+| --- | --- | --- |
+| 吉兰-巴雷综合征（GBS） | [Guillain Barre syndrome](https://www.youtube.com/watch?v=VkOyAK6JXLY)（Radiology Case Videos，2022） | 单病例辅助视频，公开题名已核实，具体影像及讲师资质尚未独立核实；不能替代下列指南及增强 MRI 图例 |
+| CIDP | [CIDP Diagnosis and Management – Kelly G. Gwathmey, MD](https://www.youtube.com/watch?v=8xJZLe1qv10)（Seattle Science Foundation，2024） | 专科临床讲座，理解慢性炎性脱髓鞘性多发性神经根神经病的临床及电生理诊断；并非独立神经根 MRI 课程 |
+| 脑脊膜病变 | [Dural & Leptomeningeal Disease: Anatomy, Causes & Imaging](https://www.youtube.com/watch?v=Lt-eRflOg6I)（Jeffrey Chen, MD，2025） | 脑与脊髓脑脊膜解剖、感染、免疫性病变和肿瘤的影像定位总论；马尾专项图像覆盖未核实 |
+| 软脑脊膜及神经周围肿瘤播散 | [How to find perineural and leptomeningeal spread of tumor](https://www.youtube.com/watch?v=PFs-8KYpp0g)（LearnNeuroradiology，Katie Bailey, MD，2025） | 对比肿瘤沿脑脊膜及神经周围播散的影像病例；主要为头颈、颅内病例，作为鉴别思路补充 |
+| 关联教学视频 | [Most Missed Cases: Cauda Equina Syndrome](https://www.youtube.com/watch?v=HL2IJl80_tE)（University of Florida Department of Radiology） | 原有急诊病例；先排除明显受压，再结合本专题鉴别非压迫性病变 |
+
+**独立鉴别诊断要点：马尾神经增粗与异常强化**
+
+- GBS：可见马尾神经根光滑强化（可偏腹侧），并非特异征象；正常 MRI 不排除 GBS。典型临床病例不推荐常规以 MRI 作为确诊检查；非典型病例可借助 MRI 排除结构性病变，结合神经电生理及脑脊液。
+- CIDP：可出现神经根增粗、T2WI 高信号或强化；与 GBS、遗传性神经病、神经纤维瘤病及肿瘤浸润鉴别。MRI 属辅助证据，不能独立确诊。
+- 软脊膜转移、淋巴瘤：关注结节状、线状或弥漫性强化，神经根与圆锥表面受累，结合肿瘤病史、全神经轴 MRI 及脑脊液等评估。
+- 感染性神经根炎（如结核、病毒感染）及炎性脑脊膜病：可见根性强化、脑脊膜增厚及粘连；结合免疫状态、病程和病原学。感染与肿瘤的影像可重叠。
+- 粘连性蛛网膜炎：注意根束聚集、空硬膜囊征及局限性脑脊液间隙异常，结合既往手术、感染及相关病史。
+- 报告注明圆锥及马尾受累范围、神经根粗细、强化分布（光滑/结节、局灶/弥漫）、是否合并压迫、椎管其他异常。平扫阴性不等于排除非压迫性神经根疾病。
+- 当前尚缺可独立覆盖 GBS、CIDP、感染性神经根炎全部 MRI 表现的高质量公开长篇放射学视频；优先使用同行评议综述的影像病例佐证。
+
+专业文献：[Neuroimaging of Spinal Cord and Cauda Equina Disorders（PMID: 33522744）](https://pubmed.ncbi.nlm.nih.gov/33522744/)、[EAN/PNS GBS 2023 指南（PMID: 37814551）](https://pubmed.ncbi.nlm.nih.gov/37814551/)、[EAN/PNS CIDP 2021 指南（PMID: 34327760）](https://pubmed.ncbi.nlm.nih.gov/34327760/)。
+
+#### 扩展学习：代谢性、中毒性、副肿瘤性脊髓病与急性弛缓性脊髓炎（独立鉴别诊断专题进阶）
+
+| 专题 | YouTube 教学视频 | 对应教学内容 |
+| --- | --- | --- |
+| 脊髓病鉴别长篇总论 | [Myelopathies](https://www.youtube.com/watch?v=qozjKqTz9Z0)（2018） | 01:39 病例，05:46 解剖及定位，13:23 中央型脊髓病变，[53:25 中毒性、代谢性病变](https://www.youtube.com/watch?v=qozjKqTz9Z0&t=3205s)；公开章节已核实，频道资质未充分核实，现代分类以新文献为准 |
+| 代谢与毒性脊髓病总论 | [Metabolic and Toxic Myelopathies with Dr. Kathryn Holroyd](https://www.youtube.com/watch?v=2H3x0wNptvY)（American Academy of Neurology / Continuum Audio，2026） | 营养缺乏及毒性暴露造成的脊髓病和鉴别思路；为专业音频访谈，不保证 MRI 图像展示 |
+| B12 缺乏性脊髓病 | [Subacute Combined Degeneration – Neuro Case Scenarios 28](https://www.youtube.com/watch?v=EVkKw8UqUaM)（Prof. Sherif Mohammed Zaki，2026） | 后索及皮质脊髓束受累、T2WI 倒 V 形高信号临床病例教学；医学生病例课程，图像展示情况未独立核实 |
+| 急性弛缓性脊髓炎（AFM） | [NeuroBytes: Acute Flaccid Myelitis: Diagnosis, Management & Surveillance](https://www.youtube.com/watch?v=8G1DmcvJzck)（American Academy of Neurology，2019） | 临床表现、影像特征与鉴别诊断；较早课程，诊疗标准需参考现行文献 |
+| 儿童 AFM 鉴别 | [Acute Flaccid Myelitis (AFM) Distinguishing Features](https://www.youtube.com/watch?v=oNNXzUL0rNQ)（Children's Hospital Colorado，Teri Schreiner, MD，2023） | 急性弛缓性瘫痪临床及 MRI 特点，区别其他儿童神经系统病变 |
+
+**影像病因鉴别练习**
+
+| 病因 | 重点影像模式（均非单独确诊依据） |
+| --- | --- |
+| B12 缺乏及氧化亚氮相关脊髓病 | 常见颈胸髓后索对称、长节段 T2WI 高信号，轴位倒 V 征，部分可累及侧索；结合 B12、甲基丙二酸、同型半胱氨酸及暴露史 |
+| 铜缺乏性脊髓病 | 同样可出现后索对称性长节段 T2WI 高信号，与 B12 缺乏重叠；结合血铜、铜蓝蛋白、锌水平及胃肠手术/吸收不良史 |
+| 副肿瘤性或自身免疫性脊髓病 | 可累及特定白质束或表现为长节段异常信号、强化；结合肿瘤史、抗体、其他神经轴表现及脑脊液，排除压迫及代谢病 |
+| 急性弛缓性脊髓炎 | 常见脊髓灰质优势、前角受累，可为长节段病变并伴神经根强化；与 GBS、MOGAD、脊髓梗死等鉴别 |
+
+**知识提醒**：倒 V 征不是 B12 缺乏或氧化亚氮中毒的特异性征象；急性弛缓性脊髓炎属于感染相关/炎性脊髓疾病，不归入代谢性脊髓病。铜缺乏及副肿瘤性脊髓病暂无已核实、详尽的独立 MRI 教学视频，不以音频访谈替代专业图像文献。
+
+专业文献：[Imaging of Acquired Toxic and Metabolic Disorders of the Spinal Cord（PMID: 42863950）](https://pubmed.ncbi.nlm.nih.gov/42863950/)、[Metabolic and Toxic Myelopathies（PMID: 38330479）](https://pubmed.ncbi.nlm.nih.gov/38330479/)、[铜缺乏脊髓病系统综述（PMID: 38909910）](https://pubmed.ncbi.nlm.nih.gov/38909910/)、[Paraneoplastic/autoimmune myelopathies（PMID: 38494277）](https://pubmed.ncbi.nlm.nih.gov/38494277/)、[AFM 综述（PMID: 42156043）](https://pubmed.ncbi.nlm.nih.gov/42156043/)。
+
+#### 扩展学习：自发性脑脊液漏及低颅压（独立专题；非肿瘤性脑脊液通路病变）
+
+| 学习顺序 | YouTube 教学视频 | 对应教学内容 |
+| --- | --- | --- |
+| 1. MRI/CT 诊断基础 | [MRI & CT of Spontaneous Intracranial Hypotension](https://www.youtube.com/watch?v=sbyZ-wfbpqk)（Michigan Medicine，Aseem Sharma, MD，2025） | 头颅及脊柱 MRI、CT 特征，临床相关性及诊断陷阱 |
+| 2. 脑脊液漏定位 | [Imaging of Spontaneous CSF Leaks: Localization & Myelography](https://www.youtube.com/watch?v=2H_4G1wbMNc)（Michigan Medicine，Aseem Sharma, MD，2026） | 病因与漏点定位、脊髓造影的基本思路；放射科专科基础 |
+| 3. 动态 CT 脊髓造影（dCTM） | [Dynamic CT Myelography for Spinal CSF Leak](https://www.youtube.com/watch?v=QKFG24tEZR4)（Spinal CSF Leak Foundation，Lalani Carlton Jones，2024 年学术会议） | 01:45 CTM，02:05 动态 CTM，02:35 漏类型分类，09:55 超快速及分次动态造影，12:20 双侧卧位，13:10 脑脊液-静脉瘘，15:44 技术优缺点 |
+| 4. 数字减影脊髓造影（DSM） | [Digital Subtraction Myelography (DSM): What, when, why, and how?](https://www.youtube.com/watch?v=QbvQEhYtaNE)（Spinal CSF Leak Foundation，Niklas Lützen，2024 年学术会议） | 00:31 DSM，01:41 优缺点，04:21 分类，05:16 腹侧硬膜裂口，08:13 外侧裂口，10:16 DSM 与 CTM 对照，[10:50 脑脊液-静脉瘘](https://www.youtube.com/watch?v=QbvQEhYtaNE&t=650s)，11:30 骶部硬膜撕裂 |
+
+**影像学习重点**
+
+- 疑自发性低颅压：宜结合头颅增强 MRI 与全脊柱 MRI；关注硬脑膜弥漫性强化、静脉窦扩张、脑下垂、硬膜下积液，以及脊柱纵向硬膜外脑脊液积聚（SLEC）。上述征象可以不全，正常 MRI 不完全排除。
+- 区分腹侧或外侧硬膜裂口、神经根袖相关漏及脑脊液-静脉瘘（CVF）。CVF 可能没有明显硬膜外脑脊液积聚，不应以平扫阴性排除。
+- 常规全脊柱 MRI 有助于识别漏液模式，但不一定直接定位实际漏点；根据临床及成像结果由专科团队选择动态 CTM、DSM 等进一步检查。
+- 术后脑脊液漏/假性脊膜膨出参见第 15 章；Chiari 畸形、空洞及脑脊液流动异常参见第 1–2 章。鉴别自发性低颅压所致小脑扁桃体下移与原发 Chiari 畸形。
+- CTM/DSM 为有创检查，学习重点为影像适应证及判读，不以视频代替机构操作规范及资质培训。
+
+专业文献：[2023 多学科 SIH 共识（PMID: 37147116）](https://pubmed.ncbi.nlm.nih.gov/37147116/)、[脑及脊柱 SIH 影像诊断共识（PMID: 41266257）](https://pubmed.ncbi.nlm.nih.gov/41266257/)。
+
 ### 第 19 章：脊柱转移性病变
 
 - [Neuroradiology of Spinal Tumors — Hannu Huhdanpaa, MD, MSc](https://www.youtube.com/watch?v=UIqv25VpkrY)（Seattle Science Foundation，29 min）  
@@ -530,6 +644,27 @@
 - ASAS 分类标准服务于研究分类，不等同于单独的临床诊断标准；不能仅依据单个水肿灶诊断中轴型脊柱关节炎。
 - DISH 与脊柱关节炎的鉴别参见索引补充视频。
 - 参考：[MRI in axial spondyloarthritis: understanding an ASAS-positive MRI（PMID: 35199195）](https://pubmed.ncbi.nlm.nih.gov/35199195/)。
+
+#### 扩展学习：晶体沉积性脊柱病及类风湿关节炎颅颈交界区病变
+
+> 本节是其他炎性、晶体沉积性脊柱疾病的鉴别补充，不属于血清阴性脊柱关节病分类。
+
+| 专题 | YouTube 教学视频 | 对应教学内容 |
+| --- | --- | --- |
+| 尿酸盐沉积及影像检查选择 | [What Lies Beneath – Uric Acid Deposition & Imaging](https://www.youtube.com/watch?v=OgsbyVcfdbs)（RheumNow，Nicola Dalbeth 等，2026） | 专家网络研讨会；常规 X 线、超声、双能 CT（DECT）、晶体识别与临床整合，非脊柱痛风专项阅片 |
+| 冠齿突征 | [Caso #26 – Odontoide coroada (crowned dens)](https://www.youtube.com/watch?v=AxiPaY1-Ou4)（Advanced MSK，2020） | 齿突周围钙盐沉积影像病例讨论，优先结合轴位 CT 与多平面重建；葡萄牙语课程 |
+| CPPD 总论 | [53. Calcium Pyrophosphate Deposition (CPPD)](https://www.youtube.com/watch?v=7R90dtG20TI)（American College of Rheumatology，2025） | 临床专家音视频讨论，晶体分析、影像、分类标准等，不保证完整影像展示 |
+| 骨肌钙化鉴别 | [Musculoskeletal calcifications with Matt Skalski](https://www.youtube.com/watch?v=soRaciE_Rkk)（Radiology Channel / Radiopaedia，2025） | 放射学播客，CPPD、羟磷灰石沉积、异位骨化等鉴别；非完整付费课程，图像展示未核实 |
+| 类风湿关节炎颈椎病变 | [Rheumatoid Arthritis of the Cervical Spine](https://www.youtube.com/watch?v=O-Jo8VG89Fo)（2022） | 公开简介涵盖影像检查、寰枢椎半脱位、下颈椎半脱位及颅底沉陷等；讲者资质、语言及具体图像尚未核实 |
+
+**影像判读要点**
+
+- 脊柱痛风：注意小关节、椎板、黄韧带及硬膜外痛风石样占位、骨质侵蚀及神经结构受压；MRI 信号及强化不特异，与肿瘤和感染有重叠。DECT 可辅助识别尿酸盐，但应注意伪影、病灶大小及验证局限；必要时组织或晶体证据确认。
+- CPPD/冠齿突综合征：CT 骨窗及多平面重建识别齿突周围、横韧带等钙化；结合急性颈痛、炎症指标等临床表现，单纯无症状齿突周围钙化不等于冠齿突综合征。鉴别感染、炎性疾病、创伤。
+- 类风湿关节炎：注意齿突侵蚀、寰枢关节滑膜炎或血管翳、寰齿间距改变、颅颈不稳及脊髓受压；X 线功能位仅在临床安全评估后适当选择，CT 评估骨性结构，MRI 评价血管翳及神经受压。
+- 脊柱痛风尚未找到经充分核实的、可公开完整观看的专门放射学长篇课；以上尿酸盐课程作为一般技术和疾病基础，脊柱病例以同行评议影像文献补足。
+
+专业文献：[Spinal gout: Imaging and clinical features（PMID: 34435750）](https://pubmed.ncbi.nlm.nih.gov/34435750/)、[冠齿突综合征系统综述（PMID: 40278908）](https://pubmed.ncbi.nlm.nih.gov/40278908/)、[Update on imaging of the cervical spine in rheumatoid arthritis（PMID: 35146552）](https://pubmed.ncbi.nlm.nih.gov/35146552/)。
 
 ### 第 24 章：骶骨
 
