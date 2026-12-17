@@ -356,11 +356,36 @@
 
 **一、脊髓病的 MRI 分析方法**
 
+**专项教学视频**
+
+- [Approach to Myelopathy – Neuroradiology Longitudinal Course Sample](https://www.youtube.com/watch?v=TL8-74DmB_g)（美国伦琴射线学会 ARRS，Tanvir Rizvi, MD，2025）—— 本专题首选。以脊髓病的影像分析方法、常见及少见病因和鉴别特征为主题。YouTube 为课程节选，并非完整课程；[ARRS 官方课程目录](https://arrs.org/ARRSLIVE/Education/OnlineCourses/OC_LC25.aspx)。
+- [Approach to Myelopathy & Lesions of the Spinal Cord](https://www.pathlms.com/asnr/courses/56492)（美国神经放射学会 ASNR，官方在线课程，约 65 min；非 YouTube，访问可能需要注册）—— 按急性、亚急性和慢性脊髓病及影像模式进行系统鉴别，可作为进阶完整课程。
+- **关联教学视频**：[How to Read Spine MRI: Anatomy & Approach](https://www.youtube.com/watch?v=8vfJf_KADWI&t=1597s)（Navigating Radiology，26:37 起）—— 脑脊液间隙、脊髓与周围结构的实际阅片方法。
+
+看片训练：先发现并排除相关节段的压迫，随后比较病灶长短、轴位分布、脊髓膨大/萎缩、增强、弥散及周围异常；最后结合发病速度，建立少量优先鉴别诊断。
+
 - 首先区分压迫性与非压迫性病变，并结合急性、亚急性或慢性起病；评价受累节段及长度、脊髓形态、轴位灰质及白质分布、T1WI/T2WI 信号、DWI/ADC、强化模式及髓周血管。
 - 对长节段髓内异常信号（通常指连续累及至少 3 个椎体节段），鉴别炎性、血管性、代谢性、肿瘤性及压迫性病变；不要仅凭病灶长度定性。
 - [Imaging Approach to Myelopathy: Acute, Subacute, and Chronic（PMID: 30709470）](https://pubmed.ncbi.nlm.nih.gov/30709470/)；[Approach to Myelopathy and Myelitis（PMID: 34798966）](https://pubmed.ncbi.nlm.nih.gov/34798966/)。
 
 **二、炎性及脱髓鞘疾病**
+
+**分病种教学视频与关联片段**
+
+| 鉴别专题 | 教学视频 | 来源与学习重点 |
+| --- | --- | --- |
+| 多发性硬化（MS） | [Imaging CNS autoimmune and inflammatory disease – 1（02:52）](https://www.youtube.com/watch?v=ONjHU79gB3w&t=172s) | LearnNeuroradiology；MS 髓内病变基本特征，并与其他脱髓鞘病对照 |
+| MS 现行诊断标准 | [2024 Revisions of the McDonald Diagnostic Criteria: What Neurologists Need to Know](https://www.youtube.com/watch?v=LHF6lggnTS0) | ECTRIMS 官方频道，Xavier Montalban、Jiwon Oh（标准论文作者）；2026 年访谈，结合 2024 修订标准和 MRI 配套共识学习 |
+| NMOSD | [Neuromyelitis Optica Spectrum Disorder By Dr Bimsara Senanayake](https://www.youtube.com/watch?v=CZjAOa2vIE4) | Association of Sri Lankan Neurologists；专科讲座，包含 NMOSD 的 MRI 特征、AQP4-IgG 与 MOGAD 鉴别；2021 年课程，诊断标准需结合更新文献 |
+| MOGAD | [The AEA & Dr Eoin Flanagan present Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease](https://www.youtube.com/watch?v=OZlkCN4Wi4s) | Autoimmune Encephalitis Alliance 医务人员教育课程；Flanagan 为 2023 国际 MOGAD 标准作者之一，重点学习临床与影像特点、抗体检测陷阱与诊断条件 |
+| MOGAD 与 MS 鉴别 | [When it's not MS: Inside the discovery of MOGAD（06:35）](https://www.youtube.com/watch?v=SkqoRAtzL6g&t=395s) | Mayo Clinic，Eoin Flanagan 与 Brenda Banwell；06:35 两者区别，13:25 MOGAD 诊断。临床专家访谈，非专门 MRI 阅片课程 |
+| NMOSD/MOGAD 的检查及随访 | [MRI and OCT considerations in NMOSD and MOGAD at diagnosis and follow up](https://www.youtube.com/watch?v=WiXhyb85KG4) | Friedemann Paul；2023 年讲座，标题和讲者已核对，公开简介较简略；作为 MRI 与临床检查的补充课程 |
+| 急性横贯性脊髓炎 | [Imaging CNS autoimmune and inflammatory disease – 4（01:01）](https://www.youtube.com/watch?v=v6dS_dDK4TU&t=61s) | LearnNeuroradiology；横贯性脊髓炎病例与 MR 表现，需进一步鉴别具体病因 |
+| 脊髓结节病 | [Imaging CNS autoimmune and inflammatory disease – 4（05:33）](https://www.youtube.com/watch?v=v6dS_dDK4TU&t=333s) | LearnNeuroradiology；结节病及长节段脊髓信号异常的强化特征 |
+| ADEM | [Imaging CNS autoimmune and inflammatory disease – 1（08:53）](https://www.youtube.com/watch?v=ONjHU79gB3w&t=533s) | LearnNeuroradiology；ADEM 基础鉴别，主要涉及 CNS 综合表现，需结合脑和脊髓影像 |
+
+- **进一步学习（非 YouTube）**：[ACTRIMS Didactic Lecture Series](https://actrims.mclms.net/en/package/6224/course/12070/view) 中的 *Autoimmune Myelitis and Its Mimics*（Eoin Flanagan，约 58 min）。官方课程目录已核对，播放可能需注册。
+- **学习顺序**：先观看放射学病例，再观看专病临床讲座，最后对照原始共识；不以病灶长度、H 征或三叉戟征独立确诊。旧视频中的 NMO 术语及诊断标准需要与现行 NMOSD/MOGAD 分类区别。
 
 - [Imaging CNS autoimmune and inflammatory disease - 1 - Introduction/Demyelinating disease](https://www.youtube.com/watch?v=ONjHU79gB3w)（LearnNeuroradiology；平台标题及简介已核对）  
   MS、NMO/NMOSD、ADEM 的基础影像学；早期讲座须结合新版诊断标准学习。
@@ -375,15 +400,43 @@
 
 **三、代谢性、中毒性及治疗相关脊髓病**
 
+**分病种教学视频及影像病例**
+
+- [Subacute Combined Degeneration of the Spinal Cord](https://www.youtube.com/watch?v=TcS9--ZzKYc)（Learning in 10，2016）—— 脊髓亚急性联合变性的临床基础与定位；频道简介说明课程由临床教师制作并经同行审核。不是专门的 MRI 阅片课，影像征象以本节文献为准。
+- [Episode 194: Nitrous Oxide Toxicity](https://www.youtube.com/watch?v=11nbnLPdjzM)（Core EM，2024）—— 氧化亚氮相关脊髓病的急诊病例讨论，公开简介提及轴位 T2WI 后索对称高信号及倒 V 征。属于临床音视频讨论，不能保证有完整 MRI 图像；其简介把倒 V 征称为特异性征象，**这一说法不准确**，铜缺乏等也可出现该征象，应结合暴露史、血液及生化检查。
+- **关联教学视频**：[Spine tumors 3 – Intramedullary tumor mimics（03:04）](https://www.youtube.com/watch?v=b8iUlMzvuDs&t=184s)（LearnNeuroradiology）—— 放射性脊髓病与髓内肿瘤的比较；结合照射范围、潜伏期、脊髓形态及强化。
+- **配套 MRI 图像文献**：[氧化亚氮相关脊髓亚急性联合变性病例（PMID: 38060330）](https://pubmed.ncbi.nlm.nih.gov/38060330/)，[铜缺乏脊髓病模拟颈椎压迫性脊髓病的系统综述（PMID: 38909910）](https://pubmed.ncbi.nlm.nih.gov/38909910/)。
+- 铜缺乏等代谢性脊髓病仍缺乏足够可靠的独立 YouTube MRI 专科课程，以上临床课程配合影像病例文献使用，不将其标为完整放射学课程。
+
 - 脊髓亚急性联合变性：维生素 B12 缺乏等可累及后索以及侧索，轴位后索对称高信号可呈倒 V 征；与铜缺乏、氧化亚氮相关损伤等鉴别，结合病史和实验室证据。
 - 放射性脊髓病：结合放射治疗范围及时间、髓内信号和强化变化，与肿瘤复发或转移鉴别。
 - 参考：[Vitamin B12 Deficiency: Spinal MRI（PMID: 23956577）](https://pubmed.ncbi.nlm.nih.gov/23956577/)，[Imaging of Acquired Toxic and Metabolic Disorders of the Spinal Cord（PMID: 42863950）](https://pubmed.ncbi.nlm.nih.gov/42863950/)。
 
 **四、脑脊液通路相关及其他非肿瘤性病变**
 
+**专项鉴别教学视频**
+
+- [Cysts, Webs and Spinal Cord Herniation – Noojan Kazemi, MD](https://www.youtube.com/watch?v=4D5e48YLVHs)（Seattle Science Foundation，2024）—— 脊髓囊肿、蛛网膜蹼及脊髓疝的专科讲座，补充神经外科视角；标题、主讲者及官方频道已核对。
+- **关联教学视频**：[Spine tumors 3 – Intramedullary tumor mimics（04:20）](https://www.youtube.com/watch?v=b8iUlMzvuDs&t=260s)（LearnNeuroradiology）—— 脊髓空洞及髓内肿瘤模拟病变；[05:17 蛛网膜粘连及蛛网膜蹼](https://www.youtube.com/watch?v=b8iUlMzvuDs&t=317s)。
+- **关联教学视频**：[The Fundamentals of Chiari & Syringomyelia from a Neuroradiologist's Perspective](https://www.youtube.com/watch?v=BQj7oErPNSg)（第 1 章原有课程）—— 结合颅颈交界区异常、脑脊液循环障碍及脊髓空洞。
+
+看片训练：横断面与矢状面共同判断脊髓表面压迹、脊髓移位与腹侧脑脊液间隙，识别背侧蛛网膜蹼、蛛网膜囊肿及腹侧脊髓疝之间的重叠表现。
+
 - 脊髓空洞、蛛网膜囊肿、背侧胸段蛛网膜蹼及特发性腹侧脊髓疝：观察脊髓变形、局部脑脊液间隙、髓内空洞或水肿；必要时结合高分辨率 T2WI、脑脊液流动成像或 CT 脊髓造影。手术刀征提示局部异常形态，但并非各病变的唯一鉴别依据。
 - 平山病参见第 9 章，压迫性脊髓病参见第 8 章，血管性脊髓病参见书末索引专项补充。
 - 参考：[AJNR — Dorsal Thoracic Arachnoid Web and the Scalpel Sign（PMID: 23348759）](https://pubmed.ncbi.nlm.nih.gov/23348759/)，[蛛网膜蹼、囊肿与脊髓疝的鉴别（PMID: 35923346）](https://pubmed.ncbi.nlm.nih.gov/35923346/)。
+
+**五、髓内异常信号的跨病因鉴别：血管性、压迫性与肿瘤性病变**
+
+| 鉴别问题 | 对应教学视频 | 学习重点 |
+| --- | --- | --- |
+| 脊髓梗死 vs 炎性脊髓病 | [Spinal Cord Infarct, secondary to vertebral artery dissection](https://www.youtube.com/watch?v=5gYTyF6MXgU)（CTisus）；[Intramedullary tumor mimics（00:43）](https://www.youtube.com/watch?v=b8iUlMzvuDs&t=43s) | 起病速度、血管供血区、DWI/ADC 及早期 MRI 的局限；[脊髓梗死诊断研究（PMID: 30264146）](https://pubmed.ncbi.nlm.nih.gov/30264146/) |
+| 硬脊膜动静脉瘘 vs 长节段脊髓炎 | [Spine tumors 5 – Extradural Lesions（17:38）](https://www.youtube.com/watch?v=JvYyRQHw1a4&t=1058s)（LearnNeuroradiology，Case 5） | 长节段水肿、圆锥受累及髓周迂曲血管；疑似病例结合 MRA/DSA；参见书末血管病专题 |
+| 退行性压迫性脊髓病 vs 非压迫性髓内病变 | [How to Read a MRI of Cervical Stenosis with Spinal Cord Injury](https://www.youtube.com/watch?v=9n09uGsCEkA)（Donald Corenman, MD）；[Approach to Myelopathy](https://www.youtube.com/watch?v=TL8-74DmB_g)（ARRS） | 狭窄与异常髓内信号的空间关系、脊髓受压形态和临床相关性；参见第 8 章 |
+| 平山病 vs 慢性颈髓病 | [Hirayama Disease; Case Report; MRI Spine Imaging](https://www.youtube.com/watch?v=ni-aOFNjCf8)（RADIOLOGY 2.0，第 9 章原有扩展资源） | 中立位和规范屈曲位 MRI 的区别；依据第 9 章专业文献核对，不仅凭前角信号定性 |
+| 髓内肿瘤 vs 非肿瘤性模拟病变 | [Spine tumors 2 – Intramedullary lesions](https://www.youtube.com/watch?v=xoUe-BPZYTI) 与 [Spine tumors 3 – Intramedullary tumor mimics](https://www.youtube.com/watch?v=b8iUlMzvuDs)（LearnNeuroradiology） | 按同一阅片顺序对照脊髓形态、病灶边界、强化、出血及空洞；肿瘤分类同时参考现行 WHO 标准 |
+
+> 资源审查说明（2026-12-17）：本独立鉴别诊断专题按病因及实际阅片问题配置课程。新收录视频的公开标题、频道及可取得的简介已核对；有公开章节时间的视频增加对应跳转，未获得时间的信息不虚构时间戳。未逐段播放验证所有内容。临床讲座、访谈及非 YouTube 官方课程均与放射学阅片课区别标识；影像诊断依据仍以本专题专业文献及指南为准。
 
 ### 第 19 章：脊柱转移性病变
 
