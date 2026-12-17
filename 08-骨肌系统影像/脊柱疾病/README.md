@@ -33,6 +33,13 @@
   - [Types of Chiari Malformation](https://www.youtube.com/watch?v=5-x1kaeKEO4)（多伦多大学 Dr. James T. Rutka，5 min）  
     Chiari 各型特征速查。
 
+
+#### 扩展学习：先天畸形与脊髓空洞的鉴别
+
+- 重点补充：脊髓圆锥及终丝的正常位置与变异；脂肪脊髓脊膜膨出、分裂脊髓、脊髓栓系、皮毛窦；儿童与成人脊髓栓系的影像及临床相关性。
+- 脊髓空洞（syringomyelia）与中央管扩张（hydromyelia）：观察空洞的范围、脊髓膨大、颅颈交界区、蛛网膜下腔脑脊液通路，以及肿瘤、创伤或蛛网膜粘连等继发原因；不应仅依据空洞直径定性。
+- 参考：[ESR 2025 培训大纲：神经放射学（脊柱与脊髓）](https://www.myesr.org/app/uploads/2025/02/ESR_2025_European_Training_Curriculum_Level_I_II.pdf)，[Imaging of Common Spinal Cord Diseases（PMID: 36103892）](https://pubmed.ncbi.nlm.nih.gov/36103892/)。
+
 ### 第 2 章：正常影像表现、变异、感染和肿瘤
 
 - **2.2 儿童脊柱解剖与正常变异**
@@ -50,6 +57,19 @@
 - **2.5 脊柱肿瘤定位总论**
   - [Spine Tumors 1 – Introduction to a Location-Based Approach](https://www.youtube.com/watch?v=NDIe6qFlr1c)（LearnNeuroradiology，7 min）  
     硬膜外、髓外硬膜下、髓内三腔室定位与移位征象。
+
+
+#### 扩展学习：正常解剖、节段定位与检查技术（适用于成人及儿童）
+
+- [Cervical Spine Anatomy Explained (Bony Anatomy on Imaging) | Radiology Anatomy](https://www.youtube.com/watch?v=7saf9yyb4FM)（Radiology Tutorials；平台标题及简介已核对）  
+  学习寰椎、枢椎及下颈椎骨性结构的影像定位。
+- **联动复用**：[How to Read Spine MRI: Anatomy & Approach](https://www.youtube.com/watch?v=8vfJf_KADWI)（Navigating Radiology）  
+  04:02 常用序列；09:18 骨性结构与后柱；14:14 椎间孔及神经根；16:00 脊髓及马尾；25:22 硬膜外间隙；26:37 脑脊液间隙与脊髓评估（章节时间来自课程公开简介）。
+- 正常解剖：颈、胸、腰骶椎与椎间盘，小关节、韧带、椎管、侧隐窝、椎间孔、神经根及脊髓圆锥、马尾、终丝；辨认硬膜外、硬膜内髓外及髓内病变。
+- 腰骶移行椎（LSTV）：Castellvi 分型、腰椎骶化、骶椎腰化；必要时利用全脊柱定位像自 C2 向尾侧计数并注明编号依据，术前避免定位错误。[AJNR 综述（PMID: 20203111）](https://pubmed.ncbi.nlm.nih.gov/20203111/) / [椎体编号综述（PMID: 29564611）](https://pubmed.ncbi.nlm.nih.gov/29564611/)。
+- 常规 MRI：矢状位 T1WI、T2WI、STIR 或脂肪抑制 T2WI，按临床问题配置轴位 T2WI；感染、肿瘤、炎性脊髓病及特定术后问题按指征加用增强 T1WI，必要时增加 DWI、T2*/GRE 等序列。CT 薄层骨窗及 MPR 主要补充评估骨折、骨性狭窄和骨化；X 线适合相应站立位或功能位评估。
+- 伪影与正常变异：脑脊液搏动、运动、截断及磁敏感伪影；儿童骨化中心、红骨髓信号及生理性排列变异。可疑髓内信号应通过相邻层面、轴位与不同序列复核。
+- 参考：[Imaging Considerations in Spinal Cord Evaluation（PMID: 34010971）](https://pubmed.ncbi.nlm.nih.gov/34010971/)。
 
 ### 第 3 章：脊柱的生物力学
 
@@ -79,6 +99,14 @@
   对应 5.3.2 节：直腿抬高试验、神经根定位与马尾查体规范示范。
 - **联动复用**：[Lumbar MRI: What the Findings Mean and How They Should Be Reported](https://www.youtube.com/watch?v=7d_q7fqd4gc)（无症状人群退变流行病学与 LIRE 循证报告研究）。
 
+
+#### 扩展学习：检查适应证与急诊红旗征
+
+- 无红旗征的急性腰痛通常无需初始影像；疑马尾综合征、进行性神经功能损害、感染、肿瘤或骨折，应按具体情境选择及升级检查。
+- [Most Missed Cases: Cauda Equina Syndrome](https://www.youtube.com/watch?v=HL2IJl80_tE)（UF Department of Radiology；平台标题及简介已核对）  
+  急诊 MRI 漏诊病例复盘：判断马尾受累并寻找致病原因。
+- 参考：[ACR Appropriateness Criteria — Low Back Pain](https://acsearch.acr.org/docs/69483/Narrative/)，[ACR — Myelopathy](https://acsearch.acr.org/docs/69484/Narrative/)。
+
 ### 第 6 章：椎间盘退行性病变
 
 - [Lumbar Spine MRI — Eric Tranvinh, MD](https://www.youtube.com/watch?v=feHB0mGnpBs)（斯坦福大学放射科，16 min）  
@@ -87,6 +115,15 @@
   纤维环裂隙（HIZ）、Pfirrmann 神经根受压分级及无症状人群退变循证解读。
 - [How to Read Spine MRI: Anatomy & Approach](https://www.youtube.com/watch?v=8vfJf_KADWI)（Navigating Radiology / 多伦多大学 Dr. Pejman Maralani，32 min）  
   逐层解剖标注、三柱模型与节段化退变排查流程。
+
+
+#### 扩展学习：多部位椎间盘退变与规范化报告
+
+- 颈椎及胸椎退行性病变：颈椎钩椎关节增生、椎间盘-骨赘复合体、胸椎间盘突出及钙化；结合 CT 判断钙化或骨化，MRI 评估神经结构受压。
+- 腰椎间盘退变：Pfirrmann 椎间盘退变分级（与 Pfirrmann 神经根受压分级不同）、终板 Modic 改变、Schmorl 结节、纤维环裂隙及其临床相关性。
+- 腰椎间盘命名 2.0：区分膨出（bulging）、突出（protrusion）、脱出（extrusion）、游离（sequestration）及移位（migration），记录节段、侧别、中央/关节下/椎间孔/孔外位置、神经根受累及狭窄程度。不将影像退变直接等同于症状病因。
+- 参考：[Lumbar Disc Nomenclature Version 2.0（PMID: 24768732）](https://pubmed.ncbi.nlm.nih.gov/24768732/)，[腰椎神经根受压分级原始研究（PMID: 14699183）](https://pubmed.ncbi.nlm.nih.gov/14699183/)。
+- **联动复用**：[Lumbar Spine MRI](https://www.youtube.com/watch?v=feHB0mGnpBs) 与 [How to Read Spine MRI: Anatomy & Approach](https://www.youtube.com/watch?v=8vfJf_KADWI)。
 
 ### 第 7 章：脊柱后部结构的病理
 
@@ -99,6 +136,13 @@
 - [Spondylolysis and Spondylolisthesis](https://www.youtube.com/watch?v=rb3CnaSjoY0)（SportMedSchool，48 min）  
   X 线、CT、MRI 全面评估峡部裂与脊椎滑脱。
 
+
+#### 扩展学习：脊柱韧带骨化及后方结构疾病
+
+- 后纵韧带骨化（OPLL）：区分骨化与单纯韧带增厚或椎间盘突出；CT 骨窗观察类型及范围、硬膜骨化等征象，MRI 评价椎管狭窄和脊髓受压。
+- 黄韧带骨化（OLF）：尤其注意胸椎，区别于黄韧带肥厚；观察骨化范围、与椎板关系及脊髓受压信号。结合 CT 与 MRI 综合判断。
+- [OPLL 横断面成像综述（PMID: 26418541）](https://pubmed.ncbi.nlm.nih.gov/26418541/)；[OPLL 合并硬膜骨化评估（PMID: 29173436）](https://pubmed.ncbi.nlm.nih.gov/29173436/)。
+
 ### 第 8 章：椎管狭窄
 
 - [The ABC's of Degenerative Spine Imaging — Lea Alhilali, MD](https://www.youtube.com/watch?v=qt3aV-IYP38)（ARRS 美国伦琴射线学会，25 min）  
@@ -107,10 +151,25 @@
   中央性、侧隐窝性、椎间孔性狭窄分区对照。
 - **联动复用**：[From Degeneration to Dictation](https://www.youtube.com/watch?v=i2bWSf9jfOg)（Schizas 分级、侧隐窝狭窄与硬膜外脂肪增多症）、[Lumbar Spine MRI](https://www.youtube.com/watch?v=feHB0mGnpBs)（硬膜外脂肪增多症 T1WI 评估）。
 
+
+#### 扩展学习：退行性脊髓病与圆锥、马尾受压
+
+- 退行性颈椎脊髓病（DCM）：逐节段评估脊髓变形、蛛网膜下腔受压及髓内 T2WI 高信号，结合临床神经功能判断；部分病例可表现脊髓受压处附近横带状强化，需与炎性及髓内肿瘤鉴别。
+- 胸椎椎管狭窄与脊髓受压：注意胸椎间盘突出、OPLL、OLF 及后方囊性病变。
+- 圆锥与马尾受压：报告受压节段、病因、程度及伴发异常；疑急性马尾综合征或严重脊髓压迫时需及时沟通。影像学狭窄并不等同于临床马尾综合征。
+- 参考：[ACR — Myelopathy](https://acsearch.acr.org/docs/69484/Narrative/)，[Spinal Cord Myelopathies: Overview, Imaging Approach, and Differential Diagnosis（PMID: 42863944）](https://pubmed.ncbi.nlm.nih.gov/42863944/)；视频见第 5 章新增马尾病例。
+
 ### 第 9 章：脊柱不稳——脊柱轴向负荷成像
 
 - [Dynamic MRI for Spine Surgery Planning — Prof. Jeffrey Wang](https://www.youtube.com/watch?v=b1D7QL8PBR4)（Saudi Spine Society，14 min）  
   对比常规仰卧位与直立轴向负荷/屈伸动力位 MRI，演示负荷下隐匿性椎间盘突出加重、椎管狭窄及节段不稳评估。
+
+
+#### 扩展学习：平山病（Hirayama Disease）
+
+- 青少年及青年慢性远端上肢肌无力、肌萎缩的鉴别诊断；中立位 MRI 可见下颈髓局部萎缩、变扁或髓内异常信号，屈曲位可显示后方硬膜前移、脊髓进一步受压及后方硬膜外静脉丛扩张。
+- 有临床怀疑、排除不适宜屈曲检查的情况后，由专业人员实施规范屈曲位 MRI；与其他前角细胞病及压迫性脊髓病鉴别。
+- 参考：[Neutral and Flexion MRI in Hirayama Disease（PMID: 36420126）](https://pubmed.ncbi.nlm.nih.gov/36420126/)。
 
 ### 第 10 章：骨质疏松——功能不全性骨折
 
@@ -118,6 +177,13 @@
   常规 MRI 征象（液体征、椎体内裂隙征、拼图征、后缘膨隆）及进阶定量序列（DWI/ADC、化学位移同反相位 SIR 0.8、Dixon 脂肪分数）。
 - [Osteoporotic Compression Fracture — Wende Gibbs, MD](https://www.youtube.com/watch?v=tXVCtoW0XuU)（Brain & Spine Group / Mayo Clinic，8 min）  
   平片、CT、MRI（T1/T2/STIR）判定压缩骨折新旧与椎管占位。
+
+
+#### 扩展学习：骨质疏松及椎体压缩骨折报告要点
+
+- 记录受累椎体、椎体高度丢失、骨折线及终板受累、后壁完整性、椎管占位、骨髓水肿样信号、椎旁或硬膜外软组织异常及多发骨折。
+- 良恶性鉴别应综合病史、骨髓分布、后缘形态、椎弓根、软组织肿块及随访等，化学位移比值和 DWI/ADC 均是辅助信息，不采用单一阈值绝对定性。
+- 参考：[ACR — Management of Vertebral Compression Fractures](https://acsearch.acr.org/docs/70545/Narrative/)。
 
 ### 第 11 章：挥鞭样损伤
 
@@ -134,6 +200,14 @@
   齿突骨折（Anderson-D'Alonzo）与 Hangman 骨折（Levine-Edwards）分型图解。
 - **联动复用**：[Traumatic Injuries of the Craniocervical Junction](https://www.youtube.com/watch?v=CtjH8Tc1rug)（上颈椎韧带 MRI、AO Spine 上颈椎分型及脊髓/血肿评估）。
 
+
+#### 扩展学习：创伤性脊髓损伤与椎管内出血
+
+- MRI 按指征评估脊髓水肿、挫伤、髓内出血、压迫，以及椎间盘、前后纵韧带与后方韧带结构损伤；疑出血可加用磁敏感相关序列。
+- 儿童 SCIWORA：临床存在脊髓损伤而 X 线、CT 无相应骨折或脱位征象时仍应考虑 MRI 及临床评估；MRI 可以异常或无明确异常。该术语不等于 MRI 正常。
+- 硬膜外、硬膜下、蛛网膜下腔及髓内血肿按解剖间隙定位，分析压迫范围及相关损伤。
+- 参考：[Radiographics — Spinal Hematomas: What a Radiologist Needs to Know（PMID: 30207937）](https://pubmed.ncbi.nlm.nih.gov/30207937/)，[脊柱急诊 MRI 综述（PMID: 35995469）](https://pubmed.ncbi.nlm.nih.gov/35995469/)。
+
 ### 第 13 章：胸腰段脊柱创伤
 
 - [Thoracolumbar Spine Trauma — Three Columns and Beyond — Dr. Francis Scott](https://www.youtube.com/watch?v=DjNaf0UAomU)（剑桥大学放射科，53 min）  
@@ -142,6 +216,13 @@
   胸腰段 AO 分型快速图解。
 - [Spine Trauma on CT and MRI: Burst, Chance, Jefferson and Hangman](https://www.youtube.com/watch?v=H-OGv8e6QZI)（Imaging Notes，9 min）  
   CT 骨窗与 STIR 对照演示爆裂骨折、Chance 骨折与脊髓损伤。
+
+
+#### 扩展学习：胸腰段脊髓、圆锥及马尾创伤
+
+- 除骨折分型外，系统评估骨折后壁及骨片椎管内移位、脊柱排列、后方韧带复合体、脊髓圆锥与马尾、硬膜外血肿；强直性脊柱或 DISH 患者注意多节段及非连续损伤。
+- 急诊报告应明确严重椎管占位、神经结构受压、脊髓异常信号及疑不稳定损伤；CT 与 MRI 各有侧重。
+- 参考：[ESR 2025 培训大纲](https://www.myesr.org/app/uploads/2025/02/ESR_2025_European_Training_Curriculum_Level_I_II.pdf)，[脊柱急诊 MRI 综述（PMID: 35995469）](https://pubmed.ncbi.nlm.nih.gov/35995469/)。
 
 ### 第 14 章：手术治疗：椎间盘切除术和脱出椎间盘切除术
 
@@ -160,6 +241,13 @@
   对应 15.4.3.1 节：增强 MRI 典型病例演示硬膜外瘢痕包绕神经根与复发突出鉴别。
 - **补充参考**：无菌性蛛网膜炎（15.4.3.3 节）马尾神经根粘连聚集征象见 [Lumbar Spine MRI](https://www.youtube.com/watch?v=feHB0mGnpBs)。
 
+
+#### 扩展学习：早期术后急症与晚期并发症
+
+- 补充术后硬膜外血肿、感染性积液与无菌性积液鉴别、脑脊液漏/假性脊膜膨出、粘连性蛛网膜炎及复发性突出。结合手术日期、术式、既往影像及症状判断；早期术后强化不能直接等同于感染。
+- 新发或加重的神经功能异常应关注有无压迫性积液或血肿；及时沟通重大急诊异常。
+- 参考：[Spontaneous Epidural and Subdural Hematomas of the Spine（PMID: 36908230）](https://pubmed.ncbi.nlm.nih.gov/36908230/)（解剖定位与影像鉴别）。
+
 ### 第 16 章：手术方法：椎间融合器、假体和植入物
 
 - [Lumbar Fusion Surgery: ALIF, TLIF, PLIF, XLIF & OLIF Explained](https://www.youtube.com/watch?v=eUjyCq2DU7A)（Anthony Ghosh MD，9 min）  
@@ -177,6 +265,13 @@
 - [Imaging in Postoperative Spine: What Every Radiologist Must Know — Dr. Arushi Yadav](https://www.youtube.com/watch?v=NkWMIEpNaS4)（Conceptual Radiology，26 min）  
   X 线、CT、MRI 多模态对照评估融合器位置与内固定失效。
 
+
+#### 扩展学习：植入物术后规范阅片与伪影
+
+- X 线观察对位、内固定与节段排列；CT 评价融合骨桥、螺钉位置、骨溶解、松动及骨性异常；MRI 按安全条件及指征评价神经结构、软组织与感染，必要时使用金属伪影抑制技术。
+- 报告注明术式及节段、内固定位置和连续性、融合状态、邻近节段、椎管和神经结构、异常积液，并明确金属伪影导致的评价局限。
+- **联动复用**：本章已有两部术后影像讲座。
+
 ### 第 18 章：硬膜囊内肿瘤
 
 - [Spine Tumors 2 – Intramedullary Lesions](https://www.youtube.com/watch?v=xoUe-BPZYTI)（LearnNeuroradiology，13 min）  
@@ -188,11 +283,54 @@
 - [Spine Tumors 3 – Intramedullary Tumor Mimics](https://www.youtube.com/watch?v=b8iUlMzvuDs)（LearnNeuroradiology，8 min）  
   髓内肿瘤样病变鉴别（脊髓梗死、结节病、NMO/脱髓鞘、放射性脊髓病、脊髓空洞、蛛网膜蹼“手术刀征”）。
 
+
+#### 扩展学习：非肿瘤性脊髓病变（髓内肿瘤鉴别及现代神经放射学补充）
+
+> 以下不是硬膜囊内肿瘤的分类，也不是原书新增章节，而是为补足现代脊髓诊断学建立的独立鉴别诊断专题。
+
+**一、脊髓病的 MRI 分析方法**
+
+- 首先区分压迫性与非压迫性病变，并结合急性、亚急性或慢性起病；评价受累节段及长度、脊髓形态、轴位灰质及白质分布、T1WI/T2WI 信号、DWI/ADC、强化模式及髓周血管。
+- 对长节段髓内异常信号（通常指连续累及至少 3 个椎体节段），鉴别炎性、血管性、代谢性、肿瘤性及压迫性病变；不要仅凭病灶长度定性。
+- [Imaging Approach to Myelopathy: Acute, Subacute, and Chronic（PMID: 30709470）](https://pubmed.ncbi.nlm.nih.gov/30709470/)；[Approach to Myelopathy and Myelitis（PMID: 34798966）](https://pubmed.ncbi.nlm.nih.gov/34798966/)。
+
+**二、炎性及脱髓鞘疾病**
+
+- [Imaging CNS autoimmune and inflammatory disease - 1 - Introduction/Demyelinating disease](https://www.youtube.com/watch?v=ONjHU79gB3w)（LearnNeuroradiology；平台标题及简介已核对）  
+  MS、NMO/NMOSD、ADEM 的基础影像学；早期讲座须结合新版诊断标准学习。
+- [Imaging CNS autoimmune and inflammatory disease - 4 - Spine inflammatory disease](https://www.youtube.com/watch?v=v6dS_dDK4TU)（LearnNeuroradiology；平台标题及简介已核对）  
+  横贯性脊髓炎与脊髓结节病的 MRI 表现及鉴别。
+- [MOGAD (Myelin Oligodendrocyte Glycoprotein Associated Disease) Explained by Neurologist](https://www.youtube.com/watch?v=V2fNC9SV2HU)（平台标题已核对；临床背景补充，非专门放射学阅片课程）。
+- **多发性硬化（MS）**：常见短节段、偏周边的脊髓病灶；结合颅脑及视神经等病灶分布、临床及其他诊断证据。
+- **视神经脊髓炎谱系疾病（NMOSD）**：常见长节段、中央型病灶；关注脊髓膨大及 AQP4-IgG，短节段病灶亦可发生。
+- **MOG 抗体相关疾病（MOGAD）**：可表现长节段病灶、灰质优势分布（H 征）、圆锥受累；影像表现存在重叠，结合血清 MOG-IgG 及现行诊断条件。
+- **急性横贯性脊髓炎、ADEM、脊髓结节病**：结合轴位分布、强化模式（结节病可见背侧软膜下强化及三叉戟征）、脑 MRI、临床病程、脑脊液及实验室检查。以上征象均非单独确诊依据。
+- 参考：[2022 炎性脊髓病影像综述（PMID: 36330423）](https://pubmed.ncbi.nlm.nih.gov/36330423/)，[2024 MS 及相关疾病脊髓影像综述（PMID: 38942523）](https://pubmed.ncbi.nlm.nih.gov/38942523/)，[2023 国际 MOGAD 诊断标准（PMID: 36706773）](https://pubmed.ncbi.nlm.nih.gov/36706773/)，[2024 修订 McDonald 标准（2025 发表，PMID: 40975101）](https://pubmed.ncbi.nlm.nih.gov/40975101/)，[MRI 配套共识（PMID: 40975102）](https://pubmed.ncbi.nlm.nih.gov/40975102/)。
+
+**三、代谢性、中毒性及治疗相关脊髓病**
+
+- 脊髓亚急性联合变性：维生素 B12 缺乏等可累及后索以及侧索，轴位后索对称高信号可呈倒 V 征；与铜缺乏、氧化亚氮相关损伤等鉴别，结合病史和实验室证据。
+- 放射性脊髓病：结合放射治疗范围及时间、髓内信号和强化变化，与肿瘤复发或转移鉴别。
+- 参考：[Vitamin B12 Deficiency: Spinal MRI（PMID: 23956577）](https://pubmed.ncbi.nlm.nih.gov/23956577/)，[Imaging of Acquired Toxic and Metabolic Disorders of the Spinal Cord（PMID: 42863950）](https://pubmed.ncbi.nlm.nih.gov/42863950/)。
+
+**四、脑脊液通路相关及其他非肿瘤性病变**
+
+- 脊髓空洞、蛛网膜囊肿、背侧胸段蛛网膜蹼及特发性腹侧脊髓疝：观察脊髓变形、局部脑脊液间隙、髓内空洞或水肿；必要时结合高分辨率 T2WI、脑脊液流动成像或 CT 脊髓造影。手术刀征提示局部异常形态，但并非各病变的唯一鉴别依据。
+- 平山病参见第 9 章，压迫性脊髓病参见第 8 章，血管性脊髓病参见书末索引专项补充。
+- 参考：[AJNR — Dorsal Thoracic Arachnoid Web and the Scalpel Sign（PMID: 23348759）](https://pubmed.ncbi.nlm.nih.gov/23348759/)，[蛛网膜蹼、囊肿与脊髓疝的鉴别（PMID: 35923346）](https://pubmed.ncbi.nlm.nih.gov/35923346/)。
+
 ### 第 19 章：脊柱转移性病变
 
 - [Neuroradiology of Spinal Tumors — Hannu Huhdanpaa, MD, MSc](https://www.youtube.com/watch?v=UIqv25VpkrY)（Seattle Science Foundation，29 min）  
   X 线、骨扫描（超级骨显像/骨髓瘤假阴性）、FDG-PET、CT、MRI（T1/STIR/DWI/DCE 疗效评估）、ACR 适宜性标准及椎体/硬膜外/软脊膜/髓内转移瘤。
 - **联动复用**：[Benign/Osteoporotic Compression vs Malignant/Pathological Fractures](https://www.youtube.com/watch?v=_lvHbZ9OQcw)（良恶性椎体压缩骨折 MRI 鉴别）。
+
+
+#### 扩展学习：恶性脊柱及脊髓压迫的急诊评估
+
+- 脊柱转移瘤报告应交代椎体及后部结构受累范围、病理骨折、排列、椎旁/硬膜外延伸、硬膜囊和脊髓受压及髓内异常信号。
+- 学习硬膜外脊髓压迫分级（ESCC/Bilsky）与脊柱肿瘤不稳定评分（SINS）的适用范围；SINS 中机械性疼痛项需结合临床，不能仅靠影像给出完整评分。
+- 疑转移相关脊髓压迫时按急诊临床路径及时沟通并选择适当范围 MRI。参考：[2025 恶性脊髓压迫影像共识（PMID: 40412852）](https://pubmed.ncbi.nlm.nih.gov/40412852/)，[ESR 2025 培训大纲](https://www.myesr.org/app/uploads/2025/02/ESR_2025_European_Training_Curriculum_Level_I_II.pdf)，[ACR — Myelopathy](https://acsearch.acr.org/docs/69484/Narrative/)。
 
 ### 第 20 章：脊柱原发肿瘤
 
@@ -213,12 +351,26 @@
 - [Comparison of Whole Body MRI and FDG PET/CT for Detection of MM (iTIMM Trial)](https://www.youtube.com/watch?v=OKPf9N4aci4)（International Myeloma Foundation / Dr. Martin Kaiser，12 min）  
   基于 MY-RADS 与 IMWG 标准的全身 MRI（WB-MRI）与 FDG PET/CT 检出骨髓瘤负荷对比。
 
+
+#### 扩展学习：骨髓 MRI 鉴别及 IMWG 标准说明
+
+- 关注正常红黄骨髓转换、红骨髓再转化、骨髓水肿、良性椎体血管瘤、弥漫性或局灶性骨髓替代；T1WI、脂肪抑制序列及化学位移成像综合判断。
+- IMWG 的 MRI 指标（超过 1 个、每个至少 5 mm 的局灶病变）属于骨髓瘤定义事件之一；须同时满足克隆性浆细胞疾病的基础诊断条件并由临床综合评估，不能仅凭 MRI 单独决定治疗。
+- 参考：[IMWG 2014 疾病定义（PMID: 25439696）](https://pubmed.ncbi.nlm.nih.gov/25439696/)，[Multiple Myeloma 2024 Update（PMID: 38943315）](https://pubmed.ncbi.nlm.nih.gov/38943315/)。
+
 ### 第 22 章：脊柱感染
 
 - [Spine Infections — Dr. Orlando Ortiz](https://www.youtube.com/watch?v=VZQWy86NJQw)（Health4TheWorld Academy，47 min）  
   成人终板血供解剖、细菌性椎间盘炎、硬膜外脓肿、结核性脊柱炎、真菌及寄生虫（包虫/囊虫）感染，以及 DWI “爪征”鉴别 Modic 1 型、透析脊柱病与肿瘤模仿者。
 - [Imaging Spine Infection](https://www.youtube.com/watch?v=PYeBtB3dERo)（Radiology Video，31 min）  
   化脓性 vs 结核性脊柱炎及硬膜下/髓内感染病例精讲。
+
+
+#### 扩展学习：感染性脊髓炎与急诊感染鉴别
+
+- 将脊椎炎/椎间盘炎、硬膜外脓肿、脊膜炎及髓内感染按受累解剖间隙区分；注意脓肿形成、椎管内扩展、神经结构受压及感染相关不稳。
+- MRI 增强及 DWI 可帮助判断脓肿及炎症扩展，但需结合感染临床资料、血培养等；结核或其他特殊感染不能仅凭单一 MRI 征象确诊。
+- 参考：[脊柱急诊 MRI（PMID: 35995469）](https://pubmed.ncbi.nlm.nih.gov/35995469/)，[ACR — Myelopathy](https://acsearch.acr.org/docs/69484/Narrative/)。
 
 ### 第 23 章：血清阴性脊柱关节病
 
@@ -233,6 +385,14 @@
 - [Signs in Radiology — Set IV](https://www.youtube.com/watch?v=yz-Q4MrXqj0)（RAD VISION SNK，7 min）  
   含 SAPHO 综合征经典“牛头征（bull's head sign）”。
 
+
+#### 扩展学习：中轴型脊柱关节炎影像判读边界
+
+- 骶髂关节 MRI 分析活动性骨髓炎性改变与结构性损伤（侵蚀、脂肪化、回填、强直等）；骨髓水肿也可见于机械负荷、运动、妊娠产后及其他病变，应结合分布及临床背景。
+- ASAS 分类标准服务于研究分类，不等同于单独的临床诊断标准；不能仅依据单个水肿灶诊断中轴型脊柱关节炎。
+- DISH 与脊柱关节炎的鉴别参见索引补充视频。
+- 参考：[MRI in axial spondyloarthritis: understanding an ASAS-positive MRI（PMID: 35199195）](https://pubmed.ncbi.nlm.nih.gov/35199195/)。
+
 ### 第 24 章：骶骨
 
 - [Sacral Fractures Review — Everything You Need To Know](https://www.youtube.com/watch?v=lMpDktvgNI0)（Dr. Nabil Ebraheim，8 min）  
@@ -246,6 +406,13 @@
 - [Giant Cell Tumor — Everything You Need To Know](https://www.youtube.com/watch?v=hY08PVkqPrg)（Dr. Nabil Ebraheim，7 min）  
   骶骨翼偏心性骨巨细胞瘤（GCT）与骶骨中线脊索瘤定位鉴别。
 - **联动复用**：[Imaging of the Sacroiliac Joint](https://www.youtube.com/watch?v=7k2bIHm_tRU)（骶髂关节炎症与退变鉴别）。
+
+#### 扩展学习：骶骨、骶管及神经孔系统阅片
+
+- 补充观察骶骨翼、骶髂关节、骶管及骶神经孔，判断骶骨骨折是否累及神经孔和骶管、是否有横行成分及脊柱骨盆分离。
+- 骶管内神经周围囊肿（Tarlov cyst）与其他囊性病变的鉴别；记录大小、部位及有无骨性重塑或神经受压，勿仅凭存在囊肿推断症状。
+- CT 与 MRI 结合评估骶骨骨折、肿瘤及骨髓异常；参考第 2 章移行椎及节段定位。
+
 
 ---
 
@@ -263,6 +430,14 @@
 - **第 23 章（术语与共识更新）**：**Reiter 综合征**已废止，现称 **反应性关节炎（ReA）**；中轴型脊柱关节炎骶髂关节 MRI 病变定义以 **ASAS 2019 共识**（PMID: 31420348）为准。
 - **第 24 章及索引（排版勘误）**：第 484 页“Dennis 分类”应为 **Denis 分类**（现可结合 **AO Spine 骶骨创伤分型 2020**，PMID: 32524861）；索引第 501 页“Forrestier 病”应为 **Forestier 病**。
 
+#### 补充规范说明（不替换原文）
+
+- 多发性骨髓瘤：MRI 局灶病变条件是骨髓瘤定义事件之一，诊断仍依赖基础浆细胞疾病条件；见第 21 章补充。
+- ASAS 标准与临床诊断标准不同，见第 23 章补充。
+- 2024 修订 McDonald 标准于 2025 年发表，结合配套 MRI 共识学习；MOGAD 应参考独立诊断标准，详见第 18 章补充。
+- 创伤 CTA 筛查应依照高危损伤与当地创伤筛查路径；依据 EAST 指南，高危颈椎损伤建议 CTA 筛查 BCVI。[EAST 指南（PMID: 32176167）](https://pubmed.ncbi.nlm.nih.gov/32176167/)。
+
+
 ---
 
 ## 三、书末索引对应专题与跨章速查
@@ -279,6 +454,21 @@
     DISH 流动状粗大骨化与 AS 细韧带骨赘、小关节及骶髂关节受累对比。
   - [Diffuse Idiopathic Skeletal Hyperostosis (DISH) on X-Ray](https://www.youtube.com/watch?v=13HW6Ch3-2E)（X-Ray Review，11 min）  
     多节段 X 线实片演示 DISH 经典征象（警惕轻微外伤致不稳定过伸骨折）。
+
+#### 扩展学习：脊髓血管病及椎管内血肿的系统鉴别
+
+- 脊髓梗死：结合急性起病、前动脉或后动脉供血分区、轴位和矢状位异常信号；早期 MRI 可能阴性，DWI 对诊断有帮助但受技术及伪影限制。
+- 硬脊膜动静脉瘘（SDAVF）：髓内水肿样信号、圆锥受累及髓周迂曲流空血管提示静脉高压；可借助 MRA 定位，确诊及血管解剖评价通常依赖脊髓 DSA。注意与炎性脊髓病、肿瘤及其他血管分流鉴别。
+- 脊髓动静脉畸形（AVM）、髓周动静脉瘘、海绵状血管畸形及髓内出血：结合血管流空、磁敏感征象、强化及血管成像分析。
+- 参考：[AJNR — Spinal Vascular Shunts: A Patterned Approach（PMID: 34649916）](https://pubmed.ncbi.nlm.nih.gov/34649916/)，[SDAVF: Imaging Features and Its Mimics（PMID: 26357504）](https://pubmed.ncbi.nlm.nih.gov/26357504/)，[Radiographics — Spinal Hematomas（PMID: 30207937）](https://pubmed.ncbi.nlm.nih.gov/30207937/)。
+
+#### 扩展学习：临床阅片与报告速查
+
+- **脊柱 CT**：排列 → 椎体及终板 → 椎弓根及后部结构 → 骨折与骨化 → 椎管/椎间孔 → 椎旁软组织。
+- **脊柱 MRI**：节段编号和排列 → 骨髓及终板 → 椎间盘及小关节 → 韧带 → 椎管、侧隐窝及椎间孔 → 脊髓、圆锥、马尾 → 硬膜外及椎旁组织；按问题结合增强、弥散及其他序列。
+- **脊髓病灶报告**：注明部位与范围、形态、信号、强化、压迫及相关异常。鉴别依据系影像与临床综合，不以典型征象单独确诊。
+- **质控**：检查椎体编号、侧别、测量单位，CT 使用密度描述、MRI 使用信号描述；严重脊髓或马尾压迫、急性出血、不稳定创伤及疑硬膜外脓肿等应及时沟通。
+- **资源说明**：保留原有教材目录及教学视频。新增视频仅核对公开标题或简介，未逐段播放审核；没有适配视频时先提供可追溯的专业资料，后续再补充具体课程。教材出版年代较早，临床诊断应参考更新的指南与临床证据。
 
 ### 2. 索引高频词条跨章快速跳转
 
