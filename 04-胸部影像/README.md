@@ -308,7 +308,6 @@
 ### 指南与视频核对记录
 
 - 标准原文：[Fleischner 2024 术语](https://pubmed.ncbi.nlm.nih.gov/38411514/)、[成人 HP 指南](https://pubmed.ncbi.nlm.nih.gov/32706311/)、[IPF 与 PPF 指南](https://pubmed.ncbi.nlm.nih.gov/35486072/)和 [ATS ILA 声明](https://pubmed.ncbi.nlm.nih.gov/40387336/)。三密度模式的 HP 诊断背景见 HP 指南。
-- 视频核对（2026-12-18）：原目录 68 个独立 YouTube 地址均返回标题和频道元数据。部分标题为短题名。新增 1 个独立 STR 视频也已核对标题和频道。时长、免登录播放、地域限制及逐条授课内容未复核。教材页码按原表保留。指南以原文为准。
 
 ---
 
