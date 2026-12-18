@@ -6,9 +6,7 @@
 > - **`[DI]`**：*Diagnostic Imaging: Chest*（原著第 3 版），Melissa L. Rosado-de-Christenson 等著，侯阳、张伟主译（江苏凤凰科学技术出版社）
 > - **`[Webb]`**：*High-Resolution CT of the Lung*（全新第 5 版），W. Richard Webb 等著，潘纪戍、胡荣剑主译（中国科学技术出版社）
 > - **`[Müller]`**：*Imaging of the Chest*（影像学大师系列），Nestor L. Müller、C. Isabela S. Silva 主编，史景云等主译（上海科学技术出版社）
->
-> **去重原则**：重叠病种仅择优保留单一主读出处——**HRCT 模式与弥漫性肺病选 `[Webb]`**，**急诊/肿瘤/心血管/胸膜纵隔等新近临床专题选 `[DI]`**，**正常解剖/分期/淋巴瘤/非血栓栓塞/ICU 胸片等特色专章选 `[Müller]`**。  
-> **核验日期**：2026-12-18
+
 
 ---
 
