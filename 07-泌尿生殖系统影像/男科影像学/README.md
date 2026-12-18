@@ -153,7 +153,6 @@
 `前列腺分带解剖` → `Navigating Radiology 前列腺 MRI 与 PI-RADS 总纲` → `前列腺 MRI 专项评分（PI-QUAL/PRECISE/PI-RR/PI-FAB）` → `AUA 2026 PSMA PET 大课` → `阴囊超声全谱系 + 扭转陷阱 + EAU/ASCO 睾丸癌指南` → `AUA 2023 尿道狭窄 + PFUI 尿道造影` → `AUA/ASRM 2024 男性不育`。
 
 
-**视频核对**：34 个独立 YouTube 链接均核对了标题与发布频道。时长、字幕、地区播放及授课各段内容尚未逐项复核。
 
 ---
 
