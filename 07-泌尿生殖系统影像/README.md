@@ -12,7 +12,7 @@ Genitourinary Imaging
 | 02 | 肾脏 | Kidneys | 待更新 |
 | 03 | 肾集合系统与输尿管 | Collecting System and Ureters | 待更新 |
 | 04 | 膀胱与尿道 | Bladder and Urethra | 待更新 |
-| 05 | 男科影像学（[前列腺](前列腺MRI/README.md)） | Andrologic Imaging | 持续更新 |
+| 05 | [男科影像学](男科影像学/README.md)（[前列腺](前列腺MRI/README.md)） | Andrologic Imaging | 持续更新 |
 | 06 | [妇科影像学](妇科影像学/README.md) | Gynecologic Imaging | 建设中 |
 | 07 | 腹膜后 | Retroperitoneum | 待更新 |
 
