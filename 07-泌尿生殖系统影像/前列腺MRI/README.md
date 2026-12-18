@@ -181,7 +181,4 @@ Prostate MRI Learning Resources
 
 持续更新中……
 
-[返回泌尿生殖系统影像目录](../README.md)
-
-[返回总目录](../../README.md)
-
+[返回总目录](../../README.md) · [返回二级目录](../README.md)
