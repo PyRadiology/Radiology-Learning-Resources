@@ -130,8 +130,9 @@
 
 **纤维化、ILA 与囊性肺病**  
 - UIP 是影像或组织学模式，IPF 是临床诊断。按 [ATS/ERS/JRS/ALAT 2022](https://pubmed.ncbi.nlm.nih.gov/35486072/) 学习 UIP、可能 UIP、不确定 UIP 和提示其他诊断四类 HRCT 模式。
+- 教材中的 AIP、DIP 等为旧版术语。建议对照 [2025 年国际多学科间质性肺炎分类更新](https://pubmed.ncbi.nlm.nih.gov/40774805/)，并在阅片时明确区分影像模式与最终疾病诊断。
 - 对照 UIP、纤维化型 NSIP 和纤维化型过敏性肺炎，逐项记录头尾分布、胸膜下受累、牵拉性支气管扩张、蜂窝、空气潴留及三密度模式。参见 [HP 2020](https://pubmed.ncbi.nlm.nih.gov/32706311/)。
-- ILA 单列学习偶然发现的间质异常、与 ILD 的区分及随访思路，参考 [ATS 2025 声明](https://pubmed.ncbi.nlm.nih.gov/40387336/)。PPF 单列学习非 IPF 纤维化性 ILD 的进展，结合一年内症状、生理和影像变化，并排除其他解释。
+- ILA 单列学习偶然发现的间质异常、与 ILD 的区分及随访思路，参考 [ATS 2025 声明](https://pubmed.ncbi.nlm.nih.gov/40387336/)。PPF 用于描述非 IPF 的纤维化性 ILD 进展。过去一年内，在症状恶化、生理进展和影像进展三项中至少满足两项，且无其他解释。
 - 按 Webb 第 19 章学习 LAM、PLCH、LIP 和 BHD，先区分肺囊肿、空洞、肺大疱及肺气肿，再比较大小、形状、分布和伴随征象。  
 - 关联教学视频：[STR｜Chest CT Patterns of Interstitial Lung Disease](https://www.youtube.com/watch?v=MTLo_opBJXc)。
 
@@ -146,8 +147,10 @@
 
 | 主题 | 精选出处与页码 | 适配 YouTube 视频 | 频道 / 讲者 | 时长 |
 | :--- | :--- | :--- | :--- | :---: |
-| 免疫性与结缔组织疾病（IPAF、RA、硬皮病、SLE、PM/DM、干燥、强直等） | `[DI]` 第七部分 (p.552–590) | [Chest CT in Autoimmune/Collagen Vascular Disease](https://www.youtube.com/watch?v=_JZNAG4MJCE) | STR (Dr. Kusmirek) | 20:44 |
+| 自身免疫与结缔组织病相关胸部表现（RA、系统性硬化症、SLE、PM/DM、干燥综合征、强直性脊柱炎等） | `[DI]` 第七部分 (p.552–590) | [Chest CT in Autoimmune/Collagen Vascular Disease](https://www.youtube.com/watch?v=_JZNAG4MJCE) | STR (Dr. Kusmirek) | 20:44 |
 | 肺出血与血管炎（GPA、EGPA、Goodpasture、白塞病等） | `[DI]` 第七部分 (p.608–622) | [Sarcoidosis, CTD & Pulmonary Vasculitis \| HRCT Patterns](https://www.youtube.com/watch?v=chArm-PKZAQ) <br> [Diffuse Alveolar Haemorrhage on Chest CT](https://www.youtube.com/watch?v=J8OCU2BZbH8) | MJ Reviews <br> Marker Medic | 06:26 <br> 03:00 |
+
+**IPAF（具有自身免疫特征的间质性肺炎）**：单独学习其研究分类及临床、血清学、形态学三个领域，并与符合明确结缔组织病分类标准的 CTD-ILD 区分。参见 [ERS/ATS 研究声明](https://pubmed.ncbi.nlm.nih.gov/26160873/)。
 
 ---
 
