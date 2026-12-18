@@ -63,6 +63,12 @@
 | 肺循环/体循环畸形、心脏/心包缺损及内脏异位 | `[DI]` 第二部分 (p.90–154) | [Anatomic Variants & Congenital Anomalies \| Board Review](https://www.youtube.com/watch?v=QxwP13fSfWs) <br> [Congenital Thoracic Anomalies: Scimitar & Vascular Rings](https://www.youtube.com/watch?v=Zo77b_k18zg) | Radiology Frameworks <br> MJ Reviews | 43:23 <br> 08:06 |
 | 胸壁与膈肌先天畸形（Poland、胸廓畸形、Morgagni/Bochdalek 疝） | `[DI]` 第二部分 (p.156–166) | [Framework for Chest Wall & Diaphragm Disorders](https://www.youtube.com/watch?v=wpz9eP0ehT4) | Radiology Frameworks | 26:01 |
 
+**先天性肺病分项学习**
+
+- **先天性肺气道畸形（CPAM）**：看病变所在肺叶、囊腔大小、是否合并实性成分及有无异常供血。对照肺隔离症和混合型病变。
+- **先天性肺叶过度充气**：看过度充气的肺叶、其中的肺血管纹理及邻近肺受压。对照气胸、支气管异物所致空气潴留和支气管闭锁。
+- 关联教学视频：[Michigan Medicine｜先天性肺畸形概览](https://www.youtube.com/watch?v=zkAvX_cUMoU)。
+
 ---
 
 ## 模块 3：气道疾病、肺气肿与 COPD
@@ -129,6 +135,11 @@
 - 按 Webb 第 19 章学习 LAM、PLCH、LIP 和 BHD，先区分肺囊肿、空洞、肺大疱及肺气肿，再比较大小、形状、分布和伴随征象。  
 - 关联教学视频：[STR｜Chest CT Patterns of Interstitial Lung Disease](https://www.youtube.com/watch?v=MTLo_opBJXc)。
 
+**肺泡蛋白沉积症（PAP）**
+
+- 重点学习双肺磨玻璃影及叠加小叶间隔、小叶内线影形成的铺路石征。记录分布和边界，对照肺水肿、感染及肺泡出血。铺路石征可见于多种疾病，确诊需结合临床及进一步检查。
+- 学习资料：[ERS 诊断与管理指南](https://pubmed.ncbi.nlm.nih.gov/39147411/)；[肺泡性病变综述视频](https://www.youtube.com/watch?v=pWd3HUtzUL4)。
+
 ---
 
 ## 模块 7：结缔组织疾病与肺血管炎/肺出血
@@ -155,6 +166,11 @@
 - 学习 CTEPD 与 CTEPH 的关系、V/Q 检查与 CTPA 的互补性，并补读肺动静脉畸形和肺静脉闭塞性疾病。参考 [ESC/ERS 2022 肺高压指南](https://academic.oup.com/eurheartj/article/43/38/3618/6673929)。关联教学见 [STR 肺栓塞专题训练](https://thoracicrad.org/?page_id=5447)。
 - ARDS 是临床综合征，DAD 是组织病理学损伤模式。对照心源性肺水肿、急性肺损伤和弥漫性肺泡出血时，将影像分布与起病速度、心功能及血红蛋白变化结合。
 
+**其他肺血管病分项学习**
+
+- **肺动静脉畸形（PAVM）**：用增强薄层 CT 追踪供血肺动脉、异常血管连接与引流肺静脉，对照血管旁结节及肺静脉曲张。
+- **肺静脉闭塞性疾病（PVOD）**：在肺高压背景下识别小叶中心磨玻璃影、光滑小叶间隔增厚及纵隔淋巴结增大，结合临床和血流动力学评估。参考 [PVOD 临床影像综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC11915124/)。
+
 ---
 
 ## 模块 9：纵隔疾病
@@ -165,6 +181,11 @@
 | 中/内脏纵隔（淋巴结肿大、囊肿、血管、食管及裂孔疝） | `[DI]` 第八部分 (p.656–694, 704–714, 720, 726) | [Framework for Middle Mediastinal Disorders](https://www.youtube.com/watch?v=JIhwwA_vURA) | Radiology Frameworks | 1:02:43 |
 | 后/椎旁纵隔（神经源性肿瘤、髓外造血） | `[DI]` 第八部分 (p.648–654, 724) | [Framework for Posterior Mediastinal Disorders](https://www.youtube.com/watch?v=ouOZoPsd-fM) | Radiology Frameworks | 18:56 |
 | 纵隔气肿与急/慢性纵隔炎 | `[Müller]` 第 90–91 章 (p.1175–1190) | [Pneumomediastinum from Esophageal Perforation \| Rapid Review Case 34](https://www.youtube.com/watch?v=4TjiO7ZARoY)（单病例，不能覆盖完整纵隔炎专题） | Radiology Made Easy | 01:34 |
+
+**纵隔炎分项学习**
+
+- **急性纵隔炎**：按食管穿孔、术后感染或颈部感染下行等背景读片，追踪异常气体、脂肪浸润、液体聚集及其与食管、切口和颈部间隙的关系。
+- **纤维性纵隔炎**：观察浸润性纵隔软组织、钙化，以及对肺血管、上腔静脉或气道的包绕与狭窄。结合病程与既往影像区分其他浸润性纵隔病变。教材见本模块纵隔炎条目。
 
 ---
 
