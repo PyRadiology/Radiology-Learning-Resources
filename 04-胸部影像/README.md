@@ -76,8 +76,11 @@
 | 主题 | 精选出处与页码 | 适配 YouTube 视频 | 频道 / 讲者 | 时长 |
 | :--- | :--- | :--- | :--- | :---: |
 | 大气道肿瘤、气管狭窄/软化/增厚及哮喘 | `[DI]` 第三部分 (p.170–214, 260) | [Framework for Tracheal Disorders & Bronchiectasis](https://www.youtube.com/watch?v=Zmxw8IMDlgQ) | Radiology Frameworks | 37:42 |
+| 气管支气管异物 | 模块 3：气道阻塞与小气道改变 | 专题视频待补 | — | — |
 | 肺气肿与慢性阻塞性肺病 (COPD) | `[Webb]` 第 20 章 (p.568–607) | [Framework for Chronic Obstructive Pulmonary Disease (COPD)](https://www.youtube.com/watch?v=xQaf7Ha_SJ0) | Radiology Frameworks | 19:38 |
 | 支气管扩张与细支气管炎（小气道病变） | `[Webb]` 第 21 章 (p.608–686) | [Small Airway Disease](https://www.youtube.com/watch?v=kfGG119lbAg) <br> [Airway Disease on CT: Tracheal Stenosis, Bronchiectasis & Small Airways](https://www.youtube.com/watch?v=93fpbKhP7gE) | STR (Dr. Jeffrey Galvin) <br> Pulmonology Insights | 14:48 <br> 30:33 |
+
+**气道异物学习重点**：同时寻找管腔内异物与间接征象，如单侧或局灶性空气潴留、肺不张、阻塞性肺炎。对照黏液栓与腔内肿瘤。
 
 ---
 
@@ -88,6 +91,7 @@
 | 社区/医院肺炎、细菌、病毒（含 COVID-19）及脓毒性栓子 | `[DI]` 第四部分 (p.266–302, 312–324) | [Framework for Pneumonia & Lung Infections](https://www.youtube.com/watch?v=AjsDKMs5Dug) | Radiology Frameworks | 25:47 |
 | 结核与非结核分枝杆菌感染 (TB / NTM) | `[DI]` 第四部分 (p.304–308) | [8 TB and NTMB](https://www.youtube.com/watch?v=_1rTRQs4eaM) | Dr. Maldjian's Lectures | 1:03:22 |
 | 真菌、诺卡菌与寄生虫感染 | `[DI]` 第四部分 (p.298, 328–362) | [Aspergillosis & Opportunistic Lung Infections on CT](https://www.youtube.com/watch?v=Q_XDzedTFCs) | Pulmonology Insights | 27:00 |
+| 变应性支气管肺曲霉病（ABPA） | [ISHAM 2024 指南](https://pubmed.ncbi.nlm.nih.gov/38423624/) | [Aspergillosis & Opportunistic Lung Infections on CT](https://www.youtube.com/watch?v=Q_XDzedTFCs)（选看 ABPA 段落） | Pulmonology Insights | 27:00（全片） |
 | 免疫缺陷患者胸部并发症（移植、粒细胞减少、HIV/AIDS） | `[DI]` 第七部分 (p.592–604) | [Pulmonary manifestations of HIV- imaging review](https://www.youtube.com/watch?v=-cvtRQ_DAjU)（仅覆盖 HIV 相关表现） | radiology_defined | 06:23 |
 
 **专题补充**  
@@ -95,6 +99,8 @@
 - 结核与 NTM：比较空洞型与结节–支气管扩张型表现。树芽征可提示小气道播散，病原判断结合微生物结果。
 - 免疫受损宿主：按免疫缺陷类型、移植或治疗时相和分布模式比较 PJP、侵袭性曲霉病、隐球菌病、毛霉菌病及非感染性并发症。认识晕征、反晕征的重叠。
 - 持续局灶实变：复核气道截断、阻塞远端改变和既往片，纳入阻塞性肺炎、机化性肺炎和肺肿瘤。关联教学视频见 [STR 基础课程](https://thoracicrad.org/?page_id=2160) 的 Infections。
+
+**ABPA 学习重点**：结合支气管扩张、黏液嵌塞与高衰减黏液判断，联系临床和免疫学结果。与侵袭性曲霉病分开学习。
 
 ---
 
@@ -181,6 +187,7 @@
 | 主题 | 精选出处与页码 | 适配 YouTube 视频 | 频道 / 讲者 | 时长 |
 | :--- | :--- | :--- | :--- | :---: |
 | 纵隔分区与前/血管前纵隔肿瘤、腺体增大 | `[DI]` 第八部分 (p.626–646, 696–700) | [Mediastinal Compartments Explained (ITMIG Classification)](https://www.youtube.com/watch?v=SxBRRBFG1Gc) <br> [Framework for Anterior Mediastinal Disorders](https://www.youtube.com/watch?v=1fRcM9fqTFQ) | Radiology Tutorials <br> Radiology Frameworks | 23:43 <br> 30:28 |
+| 胸腺常见病变（胸腺增生、胸腺囊肿、胸腺瘤与胸腺癌） | 同上行胸腺相关教材章节 | [Framework for Anterior Mediastinal Disorders](https://www.youtube.com/watch?v=1fRcM9fqTFQ)（血管前纵隔概览） | Radiology Frameworks | 30:28（全片） |
 | 中/内脏纵隔（淋巴结肿大、囊肿、血管、食管及裂孔疝） | `[DI]` 第八部分 (p.656–694, 704–714, 720, 726) | [Framework for Middle Mediastinal Disorders](https://www.youtube.com/watch?v=JIhwwA_vURA) | Radiology Frameworks | 1:02:43 |
 | 后/椎旁纵隔（神经源性肿瘤、髓外造血） | `[DI]` 第八部分 (p.648–654, 724) | [Framework for Posterior Mediastinal Disorders](https://www.youtube.com/watch?v=ouOZoPsd-fM) | Radiology Frameworks | 18:56 |
 | 纵隔气肿与急/慢性纵隔炎 | `[Müller]` 第 90–91 章 (p.1175–1190) | [Pneumomediastinum from Esophageal Perforation \| Rapid Review Case 34](https://www.youtube.com/watch?v=4TjiO7ZARoY)（单病例，不能覆盖完整纵隔炎专题） | Radiology Made Easy | 01:34 |
@@ -189,6 +196,8 @@
 
 - **急性纵隔炎**：按食管穿孔、术后感染或颈部感染下行等背景读片，追踪异常气体、脂肪浸润、液体聚集及其与食管、切口和颈部间隙的关系。
 - **纤维性纵隔炎**：观察浸润性纵隔软组织、钙化，以及对肺血管、上腔静脉或气道的包绕与狭窄。结合病程与既往影像区分其他浸润性纵隔病变。教材见本模块纵隔炎条目。
+
+**胸腺常见病变学习重点**：先判断病变是弥漫增大还是局灶肿块，再观察囊实性、强化和周围受侵。认识化学位移 MRI 在评估胸腺增生中的作用，以及 MRI 对复杂胸腺囊肿的补充价值。
 
 ---
 
