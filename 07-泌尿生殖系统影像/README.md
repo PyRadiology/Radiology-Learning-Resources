@@ -16,7 +16,7 @@ Genitourinary Imaging
 | 06 | 精囊 | Seminal Vesicles | 待更新 |
 | 07 | 阴囊与睾丸 | Scrotum and Testes | 待更新 |
 | 08 | 阴茎 | Penis | 待更新 |
-| 09 | 妇科影像学 | Gynecologic Imaging | 待更新 |
+| 09 | [妇科影像学](妇科影像学/README.md) | Gynecologic Imaging | 建设中 |
 | 10 | 腹膜后 | Retroperitoneum | 待更新 |
 
 ## 参考课程体系
