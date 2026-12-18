@@ -108,6 +108,8 @@
 | 急性阴囊痛和扭转 | 彩色及频谱多普勒双侧对照，扫查精索全程并注意漩涡征。睾丸扭转可保留血流，疑似病例应尽快与泌尿外科沟通。比较附睾炎、睾丸附件扭转、节段性梗死及嵌顿疝 | [Radquarters：睾丸扭转病例](https://www.youtube.com/watch?v=EvGTPTbU33E) · [ACR 急性阴囊痛 2024](https://www.sciencedirect.com/science/article/abs/pii/S1546144024007063) |
 | 阴囊外伤与严重感染 | 外伤超声检查白膜、睾丸轮廓、实质及灌注，区分破裂、血肿与鞘膜积血。会阴坏死性软组织感染可用 CT 评估蔓延范围，必要处置不因等待影像而延迟 | [WestJEM：钝性阴囊创伤超声病例](https://www.youtube.com/watch?v=VFsn-LfKCjI) · [EAU 泌尿生殖创伤指南](https://uroweb.org/guidelines/urological-trauma/chapter/urogenital-trauma-guidelines) |
 | 新发现可触及肿块及偶发病灶 | 超声先区分睾丸内与睾丸外，再看实性和囊性成分、血流与伴随征象。超声未定性时选择性使用 MRI。微石症随访结合肿瘤危险因素，孤立微石症无其他危险因素通常不需专门超声随访 | [ACR 可触及阴囊异常](https://www.radiologyinfo.org/en/info/acs-palpable-scrotal-abnormality) · [ESUR 阴囊 MRI](https://pubmed.ncbi.nlm.nih.gov/28698942/) · [ESUR 微石症随访](https://pubmed.ncbi.nlm.nih.gov/25316054/) |
+| 常见良性睾丸外病变 | 单列鞘膜积液、附睾囊肿／精液囊肿、腹股沟阴囊疝。超声明确病变与睾丸、附睾及腹股沟管的关系。疑疝时可根据临床情况动态观察，记录内容物及其是否回纳 | [阴囊超声图谱](https://www.youtube.com/watch?v=69gsm1iMGr0)（相关病例） · [ACR–AIUM–SPR–SRU 阴囊超声规范](https://gravitas.acr.org/PPTS/GetDocumentView?docId=99) |
+| 小儿隐睾及异位睾丸 | 按可触及和不可触及理解转诊路径，区分下降不全、异位与回缩性睾丸。隐睾以体检和专科评估为主，转诊前不常规安排超声或 MRI 定位。既有图谱可用于认识影像表现 | [EAU 儿童隐睾指南](https://uroweb.org/guidelines/paediatric-urology/chapter/management-of-undescended-testes) |
 | 睾丸生殖细胞肿瘤分期与随访 | 区分阴囊病灶定性与全身分期。学习胸腹盆 CT、腹膜后淋巴结引流及转移分布。分期结合病理、肿瘤标志物与影像，随访按分期、病理及治疗路径选检。对部分患者可按规范采用腹盆 MRI 随访 | [GU Oncology Now：睾丸癌影像与分期](https://www.youtube.com/watch?v=srEcXwinHFs) · [EAU 睾丸癌诊断评估](https://uroweb.org/guidelines/testicular-cancer/chapter/diagnostic-evaluation) · [ESUR 随访影像建议](https://pubmed.ncbi.nlm.nih.gov/39862250/) |
 
 ---
