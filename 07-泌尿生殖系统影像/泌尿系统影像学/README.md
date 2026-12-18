@@ -3,7 +3,6 @@
 
 > **原著信息**：N. Reed Dunnick, Jeffrey H. Newhouse, Richard H. Cohan, Katherine E. Maturen 著；陈涓、姜蕾 主译；陈敏 主审（中国科学技术出版社 / Wolters Kluwer）
 
-
 ---
 
 ## 第1章 先天异常（Congenital Anomalies）
@@ -131,7 +130,48 @@
 | 八、恶性肿瘤（临床分期与管理） | [Upper Tract Urothelial Carcinoma](http://www.youtube.com/watch?v=q_QJIS_2KDo) | Dr. Katie Murray / EMPIRE Urology | 28:13 | 2023 | 结合临床策略讲解上尿路尿路上皮癌（UTUC，替代旧称移行细胞癌 TCC）影像分期、风险分层与保肾指征 |
 | 八、恶性肿瘤（2026 国际指南） | [EAU Guidelines on UTUC (2026 Update)](https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma)（外部前沿指南） | EAU（欧洲泌尿外科学会） | 临床指南 | 2026 | **2026 最新版**：UTUC 多期 CTU/MR 尿路造影（MRU）诊断规范与术后复发监测路径 |
 | 九、膀胱输尿管反流（P302） | [Vesicoureteric Reflux (VUR) — Grading, MCUG & Management](http://www.youtube.com/watch?v=LuyCa-GxVHE) | Dr. Junaid Bajwa | 08:06 | 2026 | **2026 更新**：国际 VUR I–V 级分级、排尿性膀胱尿道造影（VCUG/MCUG）规范及 ⁹⁹ᵐTc-DMSA 肾皮质显像评估肾瘢痕 |
-| 十、输尿管梗阻（P307）<br>十一、输尿管扩张（P315）<br>十二、输尿管走行（P315） | [Hydronephrosis and Urolithiasis: UPJ Obstruction Case](
+| 十、输尿管梗阻（P307）<br>十一、输尿管扩张（P315）<br>十二、输尿管走行（P315） | [Hydronephrosis and Urolithiasis: UPJ Obstruction Case](http://www.youtube.com/watch?v=drnAV-_E8zU) | Dr. Matthew Kruse / Radiology Espresso | 01:42 | 2023 | 病例 CT 读片示范梗阻性肾积水与输尿管全程扩张追踪技巧 |
+| 十三、炎性疾病（P316）<br>十四、其他疾病（P320） | [Ultrasound of Distal Ureteric Pathology](https://radiologyassistant.nl/abdomen/ultrasound/transvaginal-ultrasound-for-non-gynaecological-conditions)（外部权威教程） | The Radiology Assistant | 图文教程 | 持续更新 | 补足妊娠期/CT 禁忌人群远端输尿管梗阻、输尿管炎性狭窄与输尿管喷尿征（ureteral jet）超声评估 |
+
+---
+
+## 第13章 膀胱（The Urinary Bladder）
+
+| 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| 一、正常膀胱（P327）<br>二、膀胱良性疾病（P328） | [KUB Ultrasound: Normal Bladder, Cystitis, Stones & Debris](http://www.youtube.com/watch?v=sFdrEwPMzWY) | Dr. Sam's Imaging Library | 13:10 | 2021 | 定位至 `11:08` 起直观对照正常膀胱壁、膀胱炎、膀胱结石、膀胱内絮状沉积物（沉渣）与肿瘤占位 |
+| 三、膀胱肿瘤（P345，VI-RADS 权威解析） | [VI-RADS and Bladder Cancer MRI](http://www.youtube.com/watch?v=hIlq0FJlACE) | Madeline L. Stewart, MD / ACORE | 07:19 | 2025 | **2025 权威课**：拆解多参数 MRI 膀胱影像报告和数据系统（VI-RADS）扫描序列、肌层浸润预测与判读陷阱 |
+| 三、膀胱肿瘤（分期与结构化报告） | [Bladder Tumor Imaging Simplified (VI-RADS & Staging)](http://www.youtube.com/watch?v=VHIVL6QqFbA) | Dr. Zainab Vora / Conceptual Radiology | 10:13 | 2025 | 讲解非肌层浸润性（NMIBC）与肌层浸润性膀胱癌（MIBC）分期决策、区域癌变（field cancerization，同步上尿路筛查）及符合临床决策需求的结构化报告 |
+| 三、膀胱肿瘤（2026 研究前沿） | [Diagnosis of Bladder Cancer: Imaging Strategies to Reduce TURBT Burden](http://www.youtube.com/watch?v=WXmsUMfVuwU) | Jodi K. Maranchie, MD / Grand Rounds in Urology | 09:27 | 2026 | **2026 前沿大查房**：探讨 VI-RADS 减少经尿道膀胱肿瘤电切术（TURBT）负担及膀胱腔内增强 MRI（ICE-MRI，研究阶段）虚拟分期 |
+| 三、膀胱肿瘤（全序列对照图谱） | [Bladder Cancer VI-RADS 1–5 Atlas](https://radiologyassistant.nl/abdomen/bladder/bladder-cancer-vi-rads)（外部权威图谱） | The Radiology Assistant | 图文图谱 | 持续更新 | T2WI / DWI / DCE 三序列 VI-RADS 1–5 分逐级对照与 12 分区定位报告图 |
+| 四、尿流改道术（P363）<br>五、膀胱扩容术（P368）［国内规范常称：膀胱扩大术］* | [Urinary Diversions: Ileal Conduit & Studer Neobladder](http://www.youtube.com/watch?v=IKJfPF6PKF0) | Radiology Made Easy | 04:14 | 2026 | **2026 精讲**：回肠膀胱术 Bricker（分别吻合）与 Wallace（合并吻合）术式、回肠流出道造影（loopography）正常应见对比剂自由反流至双侧输尿管（无抗反流机制）、缺血性狭窄与肿瘤复发鉴别 |
+| 四、尿流改道术（术后尿漏病例） | [Ileal Conduit Leak](http://www.youtube.com/watch?v=tr_JKbOzJXQ) | Dr. Mahan Mathur / Yale University School of Medicine | 01:24 | 2023 | 耶鲁医学院病例：识别尿流改道术后吻合口尿漏 CT 排泄期征象 |
+| 六、神经源性膀胱（P368） | [Neurogenic Bladder — Causes, Diagnosis & Pathology](http://www.youtube.com/watch?v=JUk2m0Qa21g) | Osmosis from Elsevier | 08:00 | 2025 | **2025 更新**：厘清上/下运动神经元损伤机制、“圣诞树”样膀胱（壁小梁增生）与上尿路保护评估 |
+
+---
+
+## 第15章 尿道（精选自《尿道和阴茎》第一至十一节）
+
+| 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| 一、正常男性尿道（P398）<br>二、男性尿道获得性狭窄（P399）<br>三、外伤（P403）<br>四、尿道周围脓肿（P404）<br>五、尖锐湿疣（P404）<br>六、男性尿道肿瘤（P404）<br>七、女性尿道肿瘤（P406）<br>八、女性尿道憩室（P407）<br>九、尿道阴道瘘（P408）<br>十、尿道结石（P408）<br>十一、尿道术后改变（P408） | [Urethra Made EASY — Anatomy, Injuries, Strictures, Diverticulum & Cancers](http://www.youtube.com/watch?v=QAB6yasxAfM) | Medical Radiology by RADIOBITE | 06:05 | 2026 | **2026 综合精讲**：覆盖前后尿道分段、逆行尿道造影（RUG）与排尿性膀胱尿道造影（MCU/VCUG）适应证、短/长段狭窄、骑跨伤致球部尿道损伤与骨盆骨折相关尿道损伤（PFUI）、女性尿道憩室 MRI “马鞍袋征”（又称“鞍袋征”，saddlebag sign）、尿道瘘及尿道癌病理鉴别 |
+| 七~九、女性尿道憩室与下尿路高分辨影像补充 | [Female Urethral Diverticulum & Lower Urinary Tract Imaging](https://radiologyassistant.nl/abdomen/ultrasound/transvaginal-ultrasound-for-non-gynaecological-conditions)（外部权威图谱） | The Radiology Assistant | 图文图谱 | 持续更新 | 填补女性尿道憩室、尿道周围囊肿/脓肿及尿道瘘高分辨超声与盆底 MRI 细节 |
+
+---
+
+## 第20章 泌尿道创伤（Urinary Tract Trauma，精选第一至五节；国内临床惯称“泌尿系损伤”）
+
+| 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| 一、肾脏损伤（P515） | [Renal Trauma Made EASY — AAST Grading, Urine Leak & Exam Traps](http://www.youtube.com/watch?v=bZqQoM5J-jQ) | Medical Radiology by RADIOBITE | 06:58 | 2026 | **2026 精讲**：美国创伤外科学会（AAST）肾损伤分级（I–V 级）、延迟排泄期尿漏检出、活动性出血与假性动脉瘤鉴别 |
+| 一、肾脏损伤（急诊路径与介入更新） | [Imaging in Renal Trauma & AAST Grading: Recent Updates](http://www.youtube.com/watch?v=KldpsWRZ4rU) | radiology_defined | 10:28 | 2024 | 结合创伤重点超声评估（FAST）、增强 CT 分期与经导管动脉栓塞术（TAE）等非手术治疗指征 |
+| 一、肾脏损伤（2018 修订版标准原文解读） | [Review of the 2018 Revised AAST Kidney Injury Scale](https://ajronline.org/doi/10.2214/AJR.19.21486)（外部权威综述） | AJR（美国伦琴射线学杂志） | 权威综述 | 2020 | 详解 2018 年修订版相对教材旧版 AAST 的核心变更（纳入血管性损伤/活动性出血定级） |
+| 二、肾盂输尿管结合部损伤（P529）［常称：肾盂输尿管连接部（UPJ）损伤］<br>三、输尿管损伤（P530） | [Blunt Abdominal Trauma Part 4: Renal & Collecting System Injury](http://www.youtube.com/watch?v=BFabbfrTexc) | Joseph W. Owen, MD / Univ. of Kentucky | 07:58 | 2021 | 聚焦集合系统与 UPJ 损伤延迟期对比剂外渗识别及支架置入/手术决策 |
+| 二~三、延迟期 CT 扫描规范补充 | [Abdominal Trauma CT & Excretory Phase Protocol](https://radiologyassistant.nl/abdomen/acute-abdomen/ct-in-trauma)（外部权威规范） | The Radiology Assistant | 图文规范 | 持续更新 | 明确何时加扫 7–10 分钟排泄期以鉴别 UPJ 损伤（内侧肾周外渗+远端不显影）与输尿管断裂 |
+| 四、膀胱损伤（P531） | [Urinary Bladder Rupture (Extraperitoneal vs Intraperitoneal)](http://www.youtube.com/watch?v=sFLvfbWK6YU) | Radiology Masters | 06:16 | 2021 | 对照腹膜外破裂（“臼齿征”/“磨牙征”，molar tooth sign；注意勿与 Joubert 综合征中脑“臼齿征”混淆）与腹膜内破裂（对比剂分布于肠袢间），以及留置导尿管充分引流（非手术治疗）与手术修补适应证 |
+| 四、膀胱损伤（逆行造影读片规范） | [How to Read a CT Cystogram](http://www.youtube.com/watch?v=0qo4hA3xm0k) | Neil Hansen, MD | 04:00 | 2019 | 演示逆行 CT 膀胱造影充分充盈规范，避免仅凭常规排泄期漏诊膀胱破裂 |
+| 五、尿道损伤（P540） | [Urethra Made EASY — Straddle vs Pelvic Fracture Injuries](http://www.youtube.com/watch?v=QAB6yasxAfM) | Medical Radiology by RADIOBITE | 06:05 | 2026 | 强调“尿道外口滴血先行逆行尿道造影（RUG），禁忌盲目导尿”原则，对比球部尿道骑跨伤与骨盆骨折相关后尿道损伤 |
+| 一~五、泌尿系损伤（上、下尿路综合指南） | [EAU Guidelines on Urological Trauma (2026 Restructured Update)](https://uroweb.org/guidelines/urological-trauma)（外部前沿指南） | EAU（欧洲泌尿外科学会） | 临床指南 | 2026 | **2026 全面重构版**：系统更新肾、UPJ、输尿管、膀胱及尿道损伤的影像学评估与微创修复规范 |
 ---
 
 [返回总目录](../../README.md) · [返回二级目录](../README.md)
