@@ -1,260 +1,179 @@
 # 泌尿系统影像学
+# 《泌尿生殖系统影像诊断学（原书第6版）》纯泌尿系统前沿影像学习总表
 
-# 《泌尿生殖系统影像诊断学（第6版）》泌尿系统前沿影像学习与视频适配目录
-
-> **原著信息**：N. Reed Dunnick, Jeffrey H. Newhouse, Richard H. Cohan, Katherine E. Maturen 著；陈涓、姜蕾 主译；陈敏 主审（中国科学技术出版社 / Wolters Kluwer）
-
-
-
-
-## 学科前沿核心更新速览
-
-| 对应章节 | 教材传统重点 | 2024–2026 学科前沿升级要点 |
-| :--- | :--- | :--- |
-| 第2章 对比剂 | 对比剂肾病（CIN）、传统过敏处理 | **ESUR 2026 指南** & **ACR 最新手册**：区分 CA-AKI 与 CI-AKI、II 组大环类 GBCA 肾功能筛查豁免、累积钆负荷概念 |
-| 第5章 肾囊性病变 | 经典 Bosniak 分级（CT为主） | **Bosniak v2019**：正式纳入 MRI 标准、壁/分隔厚度毫米量化（≤2mm / 3mm / ≥4mm）、明确“囊性病变”实性强化占比≤25% |
-| 第6章 肾脏肿瘤 | 常规 CT/MRI 形态鉴别 | **MRI 透明细胞癌可能性评分（ccLS）**、WHO 2022 肾肿瘤分子分型、**EAU 2026 RCC 指南** |
-| 第9章 肾移植 | 灰阶及常规多普勒 | 移植肾血管急症多普勒精细化诊断、造影增强超声（CEUS）无肾毒性微循环评估 |
-| 第11章 尿石症 | 平扫 CT 检出结石 | **双能 CT（DECT）**物质分离无创鉴别尿酸/含钙结石、超低剂量 CT 与 **EAU 2026 尿石症指南** |
-| 第12章 集合系统与输尿管 | IVU / 常规多期 CTU | **分次团注 CTU（Split-Bolus CTU）**降辐射方案、UTUC 影像征象与 **EAU 2026 UTUC 指南** |
-| 第13章 膀胱 | CT/MRI 常规分期 | **VI-RADS 多参数 MRI 评分（TURBT 术前标准化分期）**、膀胱腔内增强 MRI（ICE-MRI）新探索 |
-| 第20章 泌尿道创伤 | 1989 版 AAST 分级 | **2018 修订版 AAST 肾损伤分级**（纳入血管性损伤/活动性出血分期）、**EAU 2026 重构版泌尿创伤指南** |
+> **教材信息**：N. Reed Dunnick, Jeffrey H. Newhouse, Richard H. Cohan, Katherine E. Maturen 著；陈涓、姜蕾 主译；陈敏 主审（中国科学技术出版社 / Wolters Kluwer）
+> **筛选范围**：严格保留**泌尿系统（肾脏、集合系统、输尿管、膀胱、尿道）**共 13 章；已剔除第3章（肾上腺）、第4章（腹膜后）、第14章（前列腺和精囊）、第15章第十二节（阴茎）、第16–19章（男女生殖系统）及第20章第六节（阴茎损伤）。
+> **前沿标准（更新至 2026 年）**：同步对标 **ESUR 2026** 对比剂指南、**ACR** 对比剂手册、**EAU 2026** 临床指南、**Bosniak v2019**、**MRI ccLS 评分**、**双能 CT（DECT）**、**分次团注 CTU**、**VI-RADS / ICE-MRI** 及 **2018 修订版 AAST 分级**。
 
 ---
 
-## 一、第1章 先天异常（Congenital Anomalies）
+## 第1章 先天异常（Congenital Anomalies）
 
-### 教材核心目录
-- [ ] 一、上尿路异常（P001）
-- [ ] 二、梅干腹综合征（P017）
-- [ ] 三、下尿路异常（P018）
-
-### 适配视频与前沿资源
-- **YouTube 视频**：
-  - [Imaging in Congenital Renal Lesions — Dr. Siddhi Chawla (Conceptual Radiology, 2024)](http://www.youtube.com/watch?v=AL1C9jDhJUY)（系统梳理肾脏胚胎发育、数目/旋转/融合异常及产前超声评估）
-  - [Radiology Rapid Review: Renal Pathology (Learn Abdominal Radiology, 2024)](http://www.youtube.com/watch?v=LQovfmSCOwQ)（高密度腹部 CT 病例精讲，含先天变异与肾脏病变快速鉴别）
-  - [Pediatric Urethral Anomalies Imaging (MedImaging)](http://www.youtube.com/watch?v=xAYlcg8ck2Q)（补充下尿路及后尿道瓣膜等先天异常影像）
-- **外部权威网站**：
-  - [The Radiology Assistant — Kidney Imaging Index](https://radiologyassistant.nl/abdomen/kidney)（图文并茂的肾脏影像系统教学库）
+| 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| 一、上尿路异常（P001） | [Imaging in Congenital Renal Lesions](http://www.youtube.com/watch?v=AL1C9jDhJUY) | Dr. Siddhi Chawla / Conceptual Radiology | 12:20 | 2024 | 系统梳理肾脏胚胎发育、数目/旋转异常与产前超声评估 |
+| 一、上尿路异常（融合/异位专项） | [Renal Migration Anomaly (Horseshoe & Cross-Fused Ectopia)](http://www.youtube.com/watch?v=--0LiqU4iI4) | Radiology Made Easy | 01:27 | 2026 | 马蹄肾、交叉融合异位肾与盆腔异位肾 CT 速览及外伤易损提示 |
+| 一、上尿路异常（重复集合系统专项） | [Duplicated Collecting System (VCUG & Ultrasound)](http://www.youtube.com/watch?v=vBIr2GDx1OY) | Dr. Daniel J. Kowal / Radquarters | 05:45 | 2021 | 精准解析 Weigert-Meyer 法则、异位输尿管囊肿与“垂莲征” |
+| 二、梅干腹综合征（P017） | [Renal Trauma & Congenital Anomalies Cases](http://www.youtube.com/watch?v=mA94RCquNT4) | Dr. Benjamin W. Strong / vRad Radiology Education | 12:31 | 2019 | 实战 CT 病例涵盖梅干腹综合征（Prune Belly）、马蹄肾及先天 UPJO 合并损伤表现 |
+| 三、下尿路异常（P018） | [Pediatric Urethral Anomalies Imaging](http://www.youtube.com/watch?v=xAYlcg8ck2Q) | MedImaging | 10:15 | 2020 | 聚焦后尿道瓣膜（PUV）等先天性下尿路梗阻的造影与超声特征 |
 
 ---
 
-## 二、第2章 功能性肾脏解剖、肾生理学与对比剂（Functional Renal Anatomy, Renal Physiology, and Contrast Media）
+## 第2章 功能性肾脏解剖、肾生理学与对比剂（Functional Renal Anatomy, Renal Physiology, and Contrast Media）
 
-### 教材核心目录
-- [ ] 一、功能性肾解剖（P030） / 二、基础肾生理（P031）
-- [ ] 三、对比剂：历史背景（P032） / 四、对比剂排泌生理学（P034） / 五、对比剂：包装（P035）
-- [ ] 六、对比剂急性不良反应（P035） / 七、急性过敏样反应（P036） / 八、迟发反应（P039）
-- [ ] 九、急性生理性/化学毒性不良反应（P039） / 十、增强后急性肾损伤（P039）
-- [ ] 十一、二甲双胍（P042） / 十二、含碘对比剂外渗（P042） / 十三、罕见的含碘对比剂不良反应（P043）
-- [ ] 十四、磁共振对比剂（P043） / 十五、对比剂不良反应的治疗（P045）
-
-### 适配视频与前沿资源
-- **YouTube 视频**：
-  - [Normal Renal Anatomy — Dr. Mahan Mathur (Yale Radiology and Biomedical Imaging)](http://www.youtube.com/watch?v=AZxgHXnzGy4)（耶鲁大学医学院正常肾脏断层影像解剖精讲）
-  - [MRI Contrast Media — Dr. Zainab Vora (Conceptual Radiology, 2024)](http://www.youtube.com/watch?v=69zslJGy5Ek)（MRI 钆对比剂分类、大环类与线型安全性及 NSF 风险更新）
-  - [Contrast Agents in X-ray and CT Scans: What You Need to Know (How Radiology Works, 2023)](http://www.youtube.com/watch?v=yBY4a3UnOqk)（含碘对比剂渗透压机制、CA-AKI 争议及常见误区厘清）
-  - [Contrast Media and Contrast Reactions — Dr. Muinov (Health4TheWorld Academy)](http://www.youtube.com/watch?v=luG1gXd5mBE)（1 小时完整课程：急/迟发反应分级、术前预防与急救处理）
-- **外部前沿指南（必读更新）**：
-  - [ESUR Contrast Media Safety Committee Guidelines 2026](https://www.esur.org/esur-guidelines-2026/)（欧洲泌尿生殖放射学会 **2026 最新版**对比剂安全指南，涵盖过敏管理、二甲双胍与 CA-AKI 最新规范）
-  - [ACR Manual on Contrast Media (American College of Radiology)](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual)（美国放射学会对比剂官方手册，含最新 Group II GBCA 分级与 ACR-NKF 肾病共识）
+| 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| 一、功能性肾解剖（P030）<br>二、基础肾生理（P031） | [Normal Renal Anatomy](http://www.youtube.com/watch?v=AZxgHXnzGy4) | Dr. Mahan Mathur / Yale University School of Medicine | 05:49 | 2018 | 耶鲁医学院精讲肾脏正常断层解剖及皮髓质增强时相生理基础 |
+| 三、对比剂：历史背景（P032）<br>四、对比剂排泌生理学（P034）<br>五、对比剂：包装（P035） | [Contrast Agents in X-ray and CT Scans: What You Need to Know](http://www.youtube.com/watch?v=yBY4a3UnOqk) | How Radiology Works | 14:02 | 2023 | 厘清离子/非离子型与高/低渗透压碘对比剂机制、肾脏排泌及海鲜过敏误区 |
+| 六、急性不良反应（P035）<br>七、急性过敏样反应（P036）<br>八、迟发反应（P039）<br>九、急性生理性/化学毒性反应（P039）<br>十二、含碘对比剂外渗（P042）<br>十三、罕见不良反应（P043）<br>十五、不良反应的治疗（P045） | [Contrast Media and Contrast Reactions](http://www.youtube.com/watch?v=luG1gXd5mBE) | Dr. Muinov / Health4TheWorld Academy | 01:04:45 | 2021 | 完整长课覆盖急/迟发反应分级、高危患者术前用药、外渗处理与急诊抢救流程 |
+| 十、增强后急性肾损伤（P039）<br>十一、二甲双胍（P042） | [ESUR Contrast Media Safety Guidelines 2026](https://www.esur.org/esur-guidelines-2026/)（外部权威指南） | ESUR（欧洲泌尿生殖放射学会） | 图文指南 | 2026 | **2026 最新版指南**：更新 CA-AKI vs CI-AKI 概念、eGFR 截断值与二甲双胍停药最新规范 |
+| 十、增强后急性肾损伤（北美对照） | [ACR Manual on Contrast Media](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual)（外部权威手册） | ACR（美国放射学会） | 图文手册 | 持续更新 | 含 ACR-NKF 联合共识，界定静脉含碘对比剂真实肾损伤风险与水化指征 |
+| 十四、磁共振对比剂（P043） | [MRI Contrast Media](http://www.youtube.com/watch?v=69zslJGy5Ek) | Dr. Zainab Vora / Conceptual Radiology | 09:46 | 2024 | 详析线性 vs 大环类钆对比剂（Group I/II/III）分类、NSF 安全性及肾衰患者选药前沿 |
 
 ---
 
-## 三、第5章 肾囊性病变（Renal Cystic Disease）
+## 第5章 肾囊性病变（Renal Cystic Disease）
 
-### 教材核心目录
-- [ ] 一、皮质囊肿（P095） / 二、肾髓质囊性病（P102） / 三、多囊肾病（P102）
-- [ ] 四、肾小球囊性病（P105） / 五、多囊性发育不良肾（P106） / 六、多囊性肾瘤（P106）
-- [ ] 七、锂诱发肾中毒（P108） / 八、系统性疾病相关肾囊肿（P108） / 九、获得性肾囊性病变（P111）
-- [ ] 十、肾脏淋巴管瘤（P112） / 十一、其他类型肾囊肿（P112） / 十二、实质外囊肿（P114）
-
-### 适配视频与前沿资源
-- **YouTube 视频**：
-  - [Bosniak Classification of Renal Cysts in under 3 Minutes (Radiology Clips, 2026)](http://www.youtube.com/watch?v=1a8x0Vyus5I)（凝练解读 Bosniak v2019 量化阈值与随访管理）
-  - [Bosniak Cystic Renal Mass Classification: 2019 CT & MRI Update (Radiology Made Easy, 2026)](http://www.youtube.com/watch?v=YlvfahcHRCo)（深度覆盖 CT 伪强化陷阱、囊性肾瘤/MEST 鉴别及 MRI 标准）
-  - [MRI-based Bosniak Classification of Cystic Renal Masses, Version 2019 (RadiologyRSNA)](http://www.youtube.com/watch?v=rlAlQ8jk2cw)（RSNA 官方期刊精要解读）
-  - [Diagnostic Imaging & Total Kidney Volume in ADPKD — Arlene Chapman, MD (UCLA Health)](http://www.youtube.com/watch?v=lGEP93BXpcM)（常染色体显性多囊肾 ADPKD 总肾体积 TKV 影像定量前沿）
-- **外部权威网站**：
-  - [The Radiology Assistant — Bosniak Classification 2019](https://radiologyassistant.nl/abdomen/kidney)（Bosniak v2019 分级图谱与 MRI 序列判断流程图）
+| 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| 一、皮质囊肿（P095） | [Bosniak Classification of Renal Cysts in under 3 Minutes](http://www.youtube.com/watch?v=1a8x0Vyus5I) | Radiology Clips | 02:26 | 2026 | 速览 **Bosniak v2019** 毫米量化定义（≤2mm / 3mm / ≥4mm）与各级别随访管理 |
+| 一、皮质囊肿（MRI 前沿标准） | [MRI-based Bosniak Classification, Version 2019](http://www.youtube.com/watch?v=rlAlQ8jk2cw) | RadiologyRSNA（北美放射学会官方） | 02:13 | 2020 | RSNA 官方期刊精讲 Bosniak v2019 正式纳入 MRI 判定标准的临床价值 |
+| 二、肾髓质囊性病（P102）<br>四、肾小球囊性病（P105）<br>五、多囊性发育不良肾（P106）<br>八、系统性疾病相关肾囊肿（P108） | [Pediatric Uroradiology (Part 2: Cystic Renal Disease)](http://www.youtube.com/watch?v=1R84L_oG64E) | Prof. Mohamed Eltomey / Tanta University | 56:42 | 2023 | 带清晰时间轴：系统覆盖 MCDK、髓质海绵肾、ARPKD/ADPKD、肾消耗病及结节性硬化 |
+| 三、多囊肾病（P102） | [Diagnostic Imaging & Total Kidney Volume in ADPKD](http://www.youtube.com/watch?v=lGEP93BXpcM) | Arlene Chapman, MD / UCLA Health | 01:11:55 | 2019 | 前沿定量评估：MRI 总肾体积（htTKV）与 Mayo 影像分级预测 ADPKD 进展及托伐普坦疗效 |
+| 六、多囊性肾瘤（P106） | [Bosniak Cystic Renal Mass Classification (2019 CT & MRI Update)](http://www.youtube.com/watch?v=YlvfahcHRCo) | Radiology Made Easy | 03:59 | 2026 | 重点解析囊性肾瘤/MEST 疝入肾盂特征、CT 伪强化陷阱及与 Bosniak III/IV 囊性肾癌鉴别 |
+| 七、锂诱发肾中毒（P108）<br>九、获得性肾囊性病变（P111） | [Medullary Sponge Kidney & Acquired Cystic Kidney Disease (ACKD)](http://www.youtube.com/watch?v=4xx4tHviD78) | Radiology Made Easy | 04:17 | 2026 | 紧扣透析相关 ACKD 与 ADPKD 鉴别要点、自发出血并发症及恶变监测（乳头状/ACD-RCC） |
+| 十、肾脏淋巴管瘤（P112）<br>十一、其他类型肾囊肿（P112）<br>十二、实质外囊肿（P114） | [Imaging Renal Cystic Masses](http://www.youtube.com/watch?v=3sdNpO_tn64) | Radiology Video | 28:59 | 2021 | 涵盖肾窦旁/肾周实质外囊肿、肾淋巴管扩张症及复杂囊性占位的系统鉴别 |
 
 ---
 
-## 四、第6章 肾脏肿瘤（Renal Tumors）
+## 第6章 肾脏肿瘤（Renal Tumors）
 
-### 教材核心目录
-- [ ] 一、概述（P119） / 二、未定性的非常小的肾脏肿块（P119） / 三、肾脏实性肿块（P120）
-- [ ] 四、少见的原发性肾脏肿瘤（P154） / 五、继发性肾脏肿瘤（P155） / 六、肾脏和肾周间叶组织肿瘤（P160）
-- [ ] 七、肾盂肿瘤（P161） / 八、易与肾脏肿瘤混淆的良性病变（P161） / 九、儿童实性肾脏肿块（P163）
-
-### 适配视频与前沿资源
-- **YouTube 视频**：
-  - [Imaging of Renal Masses [ALL YOU NEED TO KNOW] — Dr. Daniel J. Kowal (RadioGyan / RadiologistHQ)](http://www.youtube.com/watch?v=EReJgpeTukg)（系统覆盖小肾肿块、乏脂性 AML、嗜酸细胞瘤及各亚型 RCC 影像鉴别）
-  - [Imaging in Renal Tumors — Dr. Zainab Vora (Conceptual Radiology)](http://www.youtube.com/watch?v=9Q7Yu-lPaFk)（结合最新分型讲解原发/继发及儿童肾脏实性肿瘤）
-  - [Treatment of Kidney and Upper Tract Urothelial Cancers (Grand Rounds in Urology, 2026)](http://www.youtube.com/watch?v=izdlk_Kr58g)（2026 年临床与影像分期联动视角）
-  - [Puntuación Clear Cell Likelihood Score (ccLS) (RadioLili, 2025)](http://www.youtube.com/watch?v=Ik17PnEvcrY)（MRI 透明细胞癌可能性评分专题解析；注：西语讲解，建议开启自动翻译字幕并结合下方 RSNA 英文原版指南）
-- **外部前沿文献与指南（填补英文深度视频空缺）**：
-  - [RSNA RadioGraphics: Renal Mass Imaging with MRI Clear Cell Likelihood Score (ccLS): A User's Guide](https://pubs.rsna.org/doi/abs/10.1148/rg.220209?journalCode=radiographics)（当前小肾肿块 MRI 无创组织学预测的最核心实操指南）
-  - [EAU Guidelines on Renal Cell Carcinoma (2026 Update)](https://uroweb.org/guidelines/renal-cell-carcinoma)（2026 版肾细胞癌影像诊断、活检指征、遗传性 RCC 与随访策略）
+| 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| 一、概述（P119）<br>二、未定性的非常小的肾脏肿块（P119） | [Imaging in Renal Tumors](http://www.youtube.com/watch?v=9Q7Yu-lPaFk) | Dr. Zainab Vora / Conceptual Radiology | 10:13 | 2025 | 精讲肾肿块四期 CT 方案、双能 CT 虚拟平扫、20 HU 真强化阈值与小肿块伪强化避坑 |
+| 三、肾脏实性肿块（P120）<br>四、少见原发性肾脏肿瘤（P154）<br>八、易与肾脏肿瘤混淆的良性病变（P161） | [Imaging of Renal Masses [ALL YOU NEED TO KNOW]](http://www.youtube.com/watch?v=EReJgpeTukg) | Dr. Daniel J. Kowal / RadioGyan (RadiologistHQ) | 01:08:48 | 2022 | 金牌大课：透明/乳头/嫌色细胞癌 MRI 化学位移鉴别、嗜酸细胞瘤、乏脂 AML 与假瘤鉴别 |
+| 三、肾脏实性肿块（MRI 前沿评分） | [Puntuación Clear Cell Likelihood Score (ccLS)](http://www.youtube.com/watch?v=Ik17PnEvcrY) | Dra. Daniela Flórez / RadioLili | 07:16 | 2025 | 前沿 **ccLS** 评分算法拆解（西语讲解，可开自动字幕），建议配合下方 RSNA 英文指南 |
+| 三、肾脏实性肿块（英文权威实操） | [MRI Clear Cell Likelihood Score (ccLS): A User's Guide](https://pubs.rsna.org/doi/abs/10.1148/rg.220209?journalCode=radiographics)（外部前沿文献） | RSNA RadioGraphics | 权威综述 | 2023+ | 当前小肾实性肿块 MRI 无创预测透明细胞癌最核心的标准化操作指南 |
+| 五、继发性肾脏肿瘤（P155）<br>六、肾脏和肾周间叶组织肿瘤（P160） | [Radiology Rapid Review: Renal Pathology](http://www.youtube.com/watch?v=LQovfmSCOwQ) | Dr. Michael Hartung / Learn Abdominal Radiology | 46:44 | 2024 | 高密度实战 CT 读片：涵盖肾淋巴瘤、转移瘤、血管平滑肌脂肪瘤（AML）及罕见间叶肿瘤 |
+| 三~六、肾细胞癌最新临床分期与随访 | [EAU Guidelines on Renal Cell Carcinoma (2026 Update)](https://uroweb.org/guidelines/renal-cell-carcinoma)（外部前沿指南） | EAU（欧洲泌尿外科学会） | 临床指南 | 2026 | **2026 最新版**：涵盖 WHO 分子分型对应、小肾肿块活检指征与术后影像随访路径 |
+| 七、肾盂肿瘤（P161） | [Upper Tract Urothelial Carcinoma ('Faceless Kidney & Goblet Signs')](http://www.youtube.com/watch?v=pnXKd6ZHAjQ) | Radiology Made Easy | 03:59 | 2026 | 聚焦肾盂浸润性尿路上皮癌“无面肾征”及“豆形 vs 球形”与 RCC 核心鉴别 |
+| 九、儿童实性肾脏肿块（P163） | [Pediatrics: Wilms Tumors — Interactive Case Review](http://www.youtube.com/watch?v=hObpLRp8ht0) | Dr. Mason Vaillancourt / Zauron Labs Radiology | 06:24 | 2026 | **2026 交互读片**：肾母细胞瘤（Wilms 瘤）“爪征”、神经母细胞瘤鉴别及多模态分期 |
+| 九、儿童实性肾脏肿块（指南对比） | [Tale of Two Tumors: Wilms Tumor Management](http://www.youtube.com/watch?v=sMY-ez3f5mM) | Taylor Hughes, MD / Stanford CME | 29:11 | 2024 | 斯坦福大学大查房：对比北美 COG 与欧洲 SIOP 指南对儿童肾肿瘤影像评估与术前活检策略 |
 
 ---
 
-## 五、第7章 肾脏炎性疾病（Renal Inflammatory Disease）
+## 第7章 肾脏炎性疾病（Renal Inflammatory Disease）
 
-### 教材核心目录
-- [ ] 一、细菌性感染（P170） / 二、肾结核（P183） / 三、肾脏少见感染性疾病（P186）
-- [ ] 四、结节病（P188） / 五、艾滋病的肾脏表现（P188）
-
-### 适配视频与前沿资源
-- **YouTube 视频**：
-  - [Pyelonephritis Made EASY — Imaging Signs, Striated Nephrogram & Exam Traps (RADIOBITE, 2026)](http://www.youtube.com/watch?v=nvbQoOzwmA0)（条纹状肾实质强化、肾盂积脓、气肿性肾盂肾炎、黄色肉芽肿性肾盂肾炎及肾结核油灰肾/虫蚀状肾盏一网打尽）
-  - [Bear Paw and Beyond: Imaging Features of Xanthogranulomatous Pyelonephritis — Anup Shetty, MD (ARRS, 2025)](http://www.youtube.com/watch?v=X98eLcVMX-w)（美国伦琴射线学会 2025 年会病例精要）
-  - [Abdominal CT Tutorials — Pyelonephritis (Learn Abdominal Radiology, 2024)](http://www.youtube.com/watch?v=rJQRNzvCvgo)（实战 CT 连续层面判读要点）
-  - [Renal Infections | Interesting Radiology Cases (vRad Radiology Education)](http://www.youtube.com/watch?v=K3L3dVmJ8_M)（疑难病例集：涵盖肾结核、HIV 肾病、血吸虫病及 XGP）
+| 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| 一、细菌性感染（P170） | [Pyelonephritis Made EASY — Imaging Signs & Exam Traps](http://www.youtube.com/watch?v=nvbQoOzwmA0) | Medical Radiology by RADIOBITE | 07:09 | 2026 | 一网打尽条纹状肾实质、肾脓肿、肾盂积脓、气肿性肾盂肾炎及与肾梗死“皮质环征”鉴别 |
+| 一、细菌性感染（XGP 专项） | [Bear Paw and Beyond: Imaging Features of Xanthogranulomatous Pyelonephritis](http://www.youtube.com/watch?v=X98eLcVMX-w) | Anup Shetty, MD / ARRS | 01:16 | 2025 | 美国伦琴射线学会 2025 年会病例精要：黄色肉芽肿性肾盂肾炎“熊掌征”与肾癌鉴别 |
+| 一、细菌性感染（复杂 CT 深度解析） | [Renal Infection Thru Infarction: What You Need to Know - Part 1](http://www.youtube.com/watch?v=TbsDFOkr6J0) | Elliot K. Fishman, MD / CTisus | 19:08 | 2025 | 约翰·霍普金斯 Fishman 教授 2025 最新专题，精析复杂肾感染 CT 演进及急诊漏诊陷阱 |
+| 二、肾结核（P183）<br>三、肾脏少见感染性疾病（P186）<br>四、结节病（P188）<br>五、艾滋病的肾脏表现（P188） | [Renal Infections \| Interesting Radiology Cases](http://www.youtube.com/watch?v=K3L3dVmJ8_M) | Dr. Benjamin W. Strong / vRad Radiology Education | 11:50 | 2020 | 高难度实战病例集：精准涵盖肾结核（油灰肾/虫蚀状肾盏）、HIV 肾病、血吸虫病及 XGP |
 
 ---
 
-## 六、第8章 肾衰竭（Renal Failure）
+## 第8章 肾衰竭（Renal Failure）
 
-### 教材核心目录
-- [ ] 一、肾衰竭（P192） / 二、肾衰竭的影像学检查（P193） / 三、内科肾脏疾病（P198）
-
-### 适配视频与前沿资源
-- **YouTube 视频**：
-  - [Kidney Ultrasound Normal Vs Chronic Kidney Disease (CKD) Imaging Findings (Dr. Sam's Imaging Library)](http://www.youtube.com/watch?v=bMQjWxDAPaI)（正常肾脏与不同分期 CKD 皮质回声分级、皮髓质分界丧失超声对比）
-  - [Kidney, Ureter and Bladder (KUB) Ultrasound Normal Vs Abnormal Comparison (Dr. Sam's Imaging Library)](http://www.youtube.com/watch?v=sFdrEwPMzWY)（系统覆盖内科肾病、肾衰及梗阻性肾病超声表现）
-- **外部前沿规范（肾功能不全患者安全影像决策）**：
-  - [ACR Manual on Contrast Media — ACR-NKF Consensus Statement](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual)（肾衰竭/CKD 患者行增强 CT 与 MRI 的最新循证安全边界）
+| 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| 一、肾衰竭（P192）<br>二、肾衰竭的影像学检查（P193） | [Kidney Ultrasound Normal Vs Chronic Kidney Disease (CKD)](http://www.youtube.com/watch?v=bMQjWxDAPaI) | Dr. Sam's Imaging Library | 03:52 | 2024 | 直观对比正常与 CKD 各期皮质厚度（<6mm）、回声增强、皮髓质分界消失及阻力指数（RI>0.7） |
+| 三、内科肾脏疾病（P198） | [KUB Ultrasound Normal Vs Abnormal Image Appearances Comparison](http://www.youtube.com/watch?v=sFdrEwPMzWY) | Dr. Sam's Imaging Library | 13:10 | 2021 | 覆盖内科肾病皮质回声分级、镰状细胞肾病、肾钙盐沉着与梗阻性肾衰超声鉴别 |
+| 二~三、肾衰患者安全影像选择前沿 | [ESUR Contrast Media Safety Guidelines 2026](https://www.esur.org/esur-guidelines-2026/)（外部权威指南） | ESUR（欧洲泌尿生殖放射学会） | 图文指南 | 2026 | 指导肾衰竭/透析患者安全决策非增强 MRI、造影增强超声（CEUS）及对比剂风险控制 |
 
 ---
 
-## 七、第9章 肾移植（Renal Transplantation）
+## 第9章 肾移植（Renal Transplantation）
 
-### 教材核心目录
-- [ ] 一、移植前评估（P207） / 二、肾移植并发症（P210）
-
-### 适配视频与前沿资源
-- **YouTube 视频**：
-  - [Ultrasound of Renal Transplant Vascular Complications: What to Know — Dr. Kimberly Shampain (Michigan Medicine, 2025)](http://www.youtube.com/watch?v=eNsLjk2fJxc)（密歇根大学医学院 **2025 年**最新教程：移植肾手术解剖变异及血管急症多普勒识别）
-  - [Renal Transplant Doppler Ultrasound Normal Vs Abnormal Images (Dr. Sam's Imaging Library, 2023)](http://www.youtube.com/watch?v=7d4luvgDnnU)（逐一对比肾积水、淋巴囊肿、血肿、动脉狭窄、静脉血栓、假性动脉瘤与排斥反应）
-  - [Renal Transplant Ultrasound — Ghaneh Fananapazir, MD (SRU / Meetings By Mail)](http://www.youtube.com/watch?v=POslnJwX828)（北美超声放射学会权威专题讲座）
-  - [Complete Kidney Transplant Doppler Protocol (Sonographic Tendencies)](http://www.youtube.com/watch?v=KGFphcefwXA)（标准扫查流程、吻合口流速、阻力指数 RI 与加速时间规范测量）
-- **外部权威综述**：
-  - [PMC: Radiological Imaging in Renal Transplantation](https://pmc.ncbi.nlm.nih.gov/articles/PMC6544089/)（移植前 CTA 供体血管评估及术后多模态并发症系统综述）
+| 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| 一、移植前评估（P207） | [Radiological Imaging in Renal Transplantation](https://pmc.ncbi.nlm.nih.gov/articles/PMC6544089/)（外部权威综述） | PMC / Peer-Reviewed Review | 学术综述 | 开放获取 | 详述活体供肾术前 CTA/MRA 血管变异（副肾动脉/早期分支/静脉变异）与尿路解剖评估 |
+| 二、肾移植并发症（血管急症前沿） | [Ultrasound of Renal Transplant Vascular Complications: What to Know](http://www.youtube.com/watch?v=eNsLjk2fJxc) | Dr. Kimberly Shampain / Michigan Medicine | 07:28 | 2025 | 密歇根大学医学院 **2025 最新指南课**：移植肾吻合解剖变异及血管急症多普勒精准识别 |
+| 二、肾移植并发症（全谱对照） | [Renal Transplant Doppler Ultrasound Normal Vs Abnormal Images](http://www.youtube.com/watch?v=7d4luvgDnnU) | Dr. Sam's Imaging Library | 09:24 | 2023 | 逐一对照肾积水、淋巴囊肿、血肿、脓肿、动脉狭窄、静脉血栓、假性动脉瘤与排斥反应 |
+| 二、肾移植并发症（标准扫查与高阶陷阱） | [Renal Transplant Ultrasound (SRU Lecture)](http://www.youtube.com/watch?v=POslnJwX828) | Ghaneh Fananapazir, MD / SRU (Meetings By Mail) | 25:10 | 2022 | 北美超声放射学会年会权威长课：深度解析移植肾动静脉瘘、阻力指数陷阱与疑难病例 |
+| 二、肾移植并发症（规范测量协议） | [Complete Kidney Transplant Doppler Protocol](http://www.youtube.com/watch?v=KGFphcefwXA) | Henry Suarez / Sonographic Tendencies | 09:25 | 2021 | 实操标准流程：吻合口流速、角度校正、加速时间及肾周积液规范扫查 |
 
 ---
 
-## 八、第10章 肾脏血管性疾病（Vascular Diseases）
+## 第10章 肾脏血管性疾病（Vascular Diseases）
 
-### 教材核心目录
-- [ ] 一、解剖（P230） / 二、肾内动脉疾病（P234） / 三、栓塞和梗死（P237）
-- [ ] 四、动脉瘤（P240） / 五、动静脉瘘（P241） / 六、肾性高血压（P243）
-- [ ] 七、儿童肾血管性高血压（P252） / 八、肾静脉血栓形成（P253）
-- [ ] 九、性腺静脉血栓形成（P254，注：原书归于本章，临床多关联盆腔/生殖静脉） / 十、肾淋巴管瘤（P254）
-
-### 适配视频与前沿资源
-- **YouTube 视频**：
-  - [Renal Artery Doppler Ultrasound Normal Vs Abnormal | Stenosis/Occlusion/AVM (Dr. Sam's Imaging Library)](http://www.youtube.com/watch?v=HBmLsFhGO7Y)（肾动脉狭窄小慢波、闭塞与动静脉畸形频谱特征）
-  - [Nutcracker Syndrome vs. Phenomenon | Left Renal Vein Compression Ultrasound (Sonographic Tendencies)](http://www.youtube.com/watch?v=CzNpBO8Ti3I)（胡桃夹现象/综合征及继发性性腺静脉曲张解剖与超声判读）
-  - [Uroradiology - I | Renovascular Hypertension & Urinary Tract CTA/Doppler (sqadia.com, 2025)](http://www.youtube.com/watch?v=YAN40ANvneI)（结合 CTA MIP 重建与多普勒讲解肾血管性高血压）
-  - [Renal Artery Stenosis — Pathology & Diagnosis (Osmosis from Elsevier)](http://www.youtube.com/watch?v=Chw9h6bBXiU)（动脉粥样硬化 vs 纤维肌性发育不良 FMD 影像特征回顾）
+| 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| 一、解剖（P230）<br>二、肾内动脉疾病（P234）<br>四、动脉瘤（P240）<br>五、动静脉瘘（P241） | [Renal Artery Doppler Ultrasound: Stenosis/Occlusion/AVM](http://www.youtube.com/watch?v=HBmLsFhGO7Y) | Dr. Sam's Imaging Library | 05:10 | 2022 | 清晰示范肾动脉狭窄“小慢波”、动脉闭塞与肾动静脉畸形（AVM）多普勒频谱特征 |
+| 三、栓塞和梗死（P237） | [Renal Infection Thru Infarction: What You Need to Know - Part 3](http://www.youtube.com/watch?v=GQkPmCmLhuM) | Elliot K. Fishman, MD / CTisus | 22:57 | 2025 | Fishman 教授 2025 年 CT 专题：楔形肾梗死、皮质环征及与局灶性肾盂肾炎精准鉴别 |
+| 三、栓塞和梗死（临床-影像联动） | [Renal Infarction: Etiology, Diagnosis & Management](http://www.youtube.com/watch?v=_pNPDPtSWSA) | Nephro HighYield | 05:54 | 2026 | **2026 更新**：心源性栓塞/动脉夹层 CTA 诊断、LDH 线索及血管内溶栓/取栓时间窗 |
+| 六、肾性高血压（P243）<br>七、儿童肾血管性高血压（P252） | [Uroradiology - I \| Renovascular Hypertension & CTA/Doppler](http://www.youtube.com/watch?v=YAN40ANvneI) | sqadia.com | 44:23 | 2025 | 结合 CTA MIP 重建、动脉造影与多普勒精讲动脉粥样硬化及纤维肌性发育不良（FMD） |
+| 八、肾静脉血栓形成（P253）<br>九、性腺静脉血栓形成（P254） | [Renal Vascular Emergencies \| Interesting Radiology Cases](http://www.youtube.com/watch?v=7Xm7YTYXq-8) | Dr. Benjamin W. Strong / vRad Radiology Education | 13:13 | 2019 | 实战急诊 CT 病例直接覆盖肾静脉血栓、卵巢/性腺静脉血栓及肾动脉瘤破裂 |
+| 八~九、静脉压迫延伸（胡桃夹综合征） | [Nutcracker Syndrome vs. Phenomenon \| Left Renal Vein Compression](http://www.youtube.com/watch?v=CzNpBO8Ti3I) | Henry Suarez / Sonographic Tendencies | 03:37 | 2021 | 补充左肾静脉受压（胡桃夹现象/综合征）与继发性性腺静脉曲张的多普勒评估要点 |
+| 十、肾淋巴管瘤（P254） | [Imaging Renal Cystic Masses](http://www.youtube.com/watch?v=3sdNpO_tn64) | Radiology Video | 28:59 | 2021 | 衔接第5章对比肾周/肾窦淋巴管瘤多房囊性无强化 CT/MRI 鉴别特征 |
 
 ---
 
-## 九、第11章 尿石症和肾钙盐沉着症（Urolithiasis and Nephrocalcinosis）
+## 第11章 尿石症和肾钙盐沉着症（Urolithiasis and Nephrocalcinosis）
 
-### 教材核心目录
-- [ ] 一、尿石症（P260） / 二、肾盏憩室内结石和钙乳症（P278） / 三、肾钙盐沉着症（P279）
-
-### 适配视频与前沿资源
-- **YouTube 视频**：
-  - [Kidney Stones Made EASY — Types, Tricks & High-Yield Exam Points (RADIOBITE, 2026)](http://www.youtube.com/watch?v=4Cz4_HsOa5k)（全面涵盖结石 CT 值、双能 CT 鉴别尿酸与含钙结石、钙乳症、皮质/髓质肾钙盐沉着症）
-  - [Dual Energy CT Explained, DECT Physics & Clinical Examples (Radiology Tutorials, 2025)](http://www.youtube.com/watch?v=sDwK8g_bkkQ)（深度解析双能 CT 物质分解物理原理及肾结石成分分析实战）
-  - [Dual-Energy CT Explained Simply | Kidney Stones & Material Decomposition (DICOM Code & Cure, 2026)](http://www.youtube.com/watch?v=FrlZZOQBH5o)（2026 年双能 CT 临床应用快速上手）
-  - [Hydronephrosis and Urolithiasis: Case Example — Dr. Matthew Kruse (Radiology Espresso)](http://www.youtube.com/watch?v=drnAV-_E8zU)（UPJ 梗阻性结石伴肾积水 CT 读片示范）
-- **外部前沿指南**：
-  - [EAU Guidelines on Urolithiasis (2026 Update)](https://uroweb.org/guidelines/urolithiasis)（2026 最新版尿石症指南：涵盖超低剂量 CT 路径、结石成分更新表与腔内手术辐射防护）
+| 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| 一、尿石症（P260） | [Kidney Stones Made EASY — Types, Tricks & Dual-Energy CT](http://www.youtube.com/watch?v=4Cz4_HsOa5k) | Medical Radiology by RADIOBITE | 05:07 | 2026 | **2026 高效课**：全种类结石 CT 值、双能 CT 区分尿酸/含钙结石、鹿角结石及茚地那韦阴性结石 |
+| 一、尿石症（双能 CT 前沿技术） | [Dual Energy CT Explained, DECT Physics & Stone Composition](http://www.youtube.com/watch?v=sDwK8g_bkkQ) | Michael / Radiology Tutorials | 21:50 | 2025 | 深度拆解双能 CT（DECT）物质分解物理机制及其在无创鉴定尿路结石成分中的实战应用 |
+| 一、尿石症（最新国际临床指南） | [EAU Guidelines on Urolithiasis (2026 Update)](https://uroweb.org/guidelines/urolithiasis)（外部前沿指南） | EAU（欧洲泌尿外科学会） | 临床指南 | 2026 | **2026 最新版**：超低剂量平扫 CT 诊断路径、结石成分更新表及腔内碎石影像随访标准 |
+| 二、肾盏憩室内结石和钙乳症（P278）<br>三、肾钙盐沉着症（P279） | [Medullary Sponge Kidney & Medullary Nephrocalcinosis (US & CT)](http://www.youtube.com/watch?v=JGBLP3XMda4) | Dr. Daniel J. Kowal / Radquarters | 06:27 | 2021 | 系统鉴别髓质/皮质肾钙盐沉着症（甲旁亢、1型 RTA、MSK）及钙乳症体位分层征象 |
 
 ---
 
-## 十、第12章 肾盂肾盏系统和输尿管（Pelvicalyceal System and Ureter）
+## 第12章 肾盂肾盏系统和输尿管（Pelvicalyceal System and Ureter）
 
-### 教材核心目录
-- [ ] 一、生理（P287） / 二、肾乳头坏死（P288） / 三、髓质海绵肾（良性肾小管扩张症）（P290）
-- [ ] 四、肾盏憩室（P290） / 五、肾窦（P292） / 六、血管压迹/骑跨（P293）
-- [ ] 七、集合系统和输尿管良性肿块（P294） / 八、恶性肿瘤（P296） / 九、膀胱输尿管反流（P302）
-- [ ] 十、输尿管梗阻（P307） / 十一、输尿管扩张（P315） / 十二、输尿管走行（P315）
-- [ ] 十三、炎性疾病（P316） / 十四、其他疾病（P320）
-
-### 适配视频与前沿资源
-- **YouTube 视频**：
-  - [Upper Tract Urothelial Carcinoma: Faceless Kidney & Goblet Signs on Split-Bolus CTU (Radiology Made Easy, 2026)](http://www.youtube.com/watch?v=pnXKd6ZHAjQ)（前沿分次团注 CTU 扫描方案、高脚杯征、无面肾征及 Lynch 综合征关联警示）
-  - [Upper Tract Urothelial Carcinoma — Dr. Katie Murray (EMPIRE Urology)](http://www.youtube.com/watch?v=q_QJIS_2KDo)（上尿路尿路上皮癌影像分期、风险分层与保肾策略）
-  - [All About Uroradiology — Dr. Khaleel Ahmed (DocTutorials)](http://www.youtube.com/watch?v=P_kRLrdftZ0)（长篇系统课：涵盖肾乳头坏死、髓质海绵肾、输尿管走行异常及反流分级）
-- **外部前沿指南与网站**：
-  - [EAU Guidelines on Upper Urinary Tract Urothelial Carcinoma (2026 Update)](https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma)（2026 版 UTUC CTU/MRU 影像诊断规范与多学科决策流程）
-  - [The Radiology Assistant — Ultrasound of Distal Ureteric Pathology](https://radiologyassistant.nl/abdomen/ultrasound/transvaginal-ultrasound-for-non-gynaecological-conditions)（妊娠期等 CT 禁忌人群远端输尿管病变及喷尿征超声评估）
+| 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| 一、生理（P287）<br>五、肾窦（P292）<br>六、血管压迹/骑跨（P293） | [All About Uroradiology](http://www.youtube.com/watch?v=P_kRLrdftZ0) | Dr. Khaleel Ahmed / DocTutorials | 01:23:43 | 2021 | 尿路系统造影/CTU 解剖总览，全面覆盖集合系统生理、肾窦病变及血管压迹/异常走行 |
+| 二、肾乳头坏死（P288） | [Renal Papillary Necrosis ('Lobster-Claw & Ball-on-Tee Signs')](http://www.youtube.com/watch?v=Uj4kzrwz8TQ) | Radiology Made Easy | 03:39 | 2026 | **2026 精讲**：“高尔夫球座征”“龙虾钳征”“印戒影”、脱落乳头致输尿管梗阻及排泄期 CTU 检出要点 |
+| 二、肾乳头坏死（3D CTU 案例） | [Classic Papillary Necrosis Right Kidney](http://www.youtube.com/watch?v=9GhEvFr8vP4) | Elliot K. Fishman, MD / CTisus | 00:44 | 2024 | CTisus 经典 3D/CTU 实景演示肾乳头坏死典型征象 |
+| 三、髓质海绵肾（P290）<br>四、肾盏憩室（P290） | [Medullary Sponge Kidney ('Bouquet-of-Flowers / Paintbrush Papillae')](http://www.youtube.com/watch?v=4xx4tHviD78) | Radiology Made Easy | 04:17 | 2026 | 排泄期 CTU“花束征/画笔征”及与肾乳头坏死、肾盏憩室的精准鉴别 |
+| 七、集合系统和输尿管良性肿块（P294）<br>八、恶性肿瘤（P296） | [Upper Tract Urothelial Carcinoma (Split-Bolus CTU)](http://www.youtube.com/watch?v=pnXKd6ZHAjQ) | Radiology Made Easy | 03:59 | 2026 | 前沿**分次团注 CTU** 降辐射方案、“高脚杯征”、血块/良性充盈缺损鉴别及 Lynch 综合征警示 |
+| 八、恶性肿瘤（临床分期与管理） | [Upper Tract Urothelial Carcinoma](http://www.youtube.com/watch?v=q_QJIS_2KDo) | Dr. Katie Murray / EMPIRE Urology | 28:13 | 2023 | 深度结合临床策略讲解上尿路尿路上皮癌（UTUC）影像分期、风险分层与保肾指征 |
+| 八、恶性肿瘤（2026 国际指南） | [EAU Guidelines on UTUC (2026 Update)](https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma)（外部前沿指南） | EAU（欧洲泌尿外科学会） | 临床指南 | 2026 | **2026 最新版**：UTUC 多期 CTU/MRU 诊断规范与术后复发监测路径 |
+| 九、膀胱输尿管反流（P302） | [Vesicoureteric Reflux (VUR) — Grading, MCUG & Management](http://www.youtube.com/watch?v=LuyCa-GxVHE) | Dr. Junaid Bajwa | 08:06 | 2026 | **2026 更新**：国际 VUR I–V 级影像分级、MCUG/VCUG 规范及 DMSA 肾瘢痕评估 |
+| 十、输尿管梗阻（P307）<br>十一、输尿管扩张（P315）<br>十二、输尿管走行（P315） | [Hydronephrosis and Urolithiasis: UPJ Obstruction Case](http://www.youtube.com/watch?v=drnAV-_E8zU) | Dr. Matthew Kruse / Radiology Espresso | 01:42 | 2023 | 实战 CT 读片示范梗阻性肾积水与输尿管全程扩张追踪技巧 |
+| 十三、炎性疾病（P316）<br>十四、其他疾病（P320） | [Ultrasound of Distal Ureteric Pathology](https://radiologyassistant.nl/abdomen/ultrasound/transvaginal-ultrasound-for-non-gynaecological-conditions)（外部权威教程） | The Radiology Assistant | 图文教程 | 持续更新 | 补足妊娠期/CT 禁忌人群远端输尿管梗阻、输尿管炎性狭窄与喷尿征超声评估 |
 
 ---
 
-## 十一、第13章 膀胱（The Urinary Bladder）
+## 第13章 膀胱（The Urinary Bladder）
 
-### 教材核心目录
-- [ ] 一、正常膀胱（P327） / 二、膀胱良性疾病（P328） / 三、膀胱肿瘤（P345）
-- [ ] 四、尿流改道术（P363） / 五、膀胱扩容术（P368） / 六、神经源性膀胱（P368）
-
-### 适配视频与前沿资源
-- **YouTube 视频**：
-  - [VI-RADS and Bladder Cancer MRI — Madeline L. Stewart, MD (ACORE, 2025)](http://www.youtube.com/watch?v=hIlq0FJlACE)（深度解析 VI-RADS 扫描序列、评分流程、临床获益及常见判读陷阱）
-  - [Bladder Tumor Imaging Simplified | VI-RADS, Staging & Key Concepts — Dr. Zainab Vora (Conceptual Radiology, 2025)](http://www.youtube.com/watch?v=VHIVL6QqFbA)（肌层浸润 vs 非肌层浸润分期及结构化报告撰写）
-  - [VI-RADS using Multiparametric MRI Imaging for Bladder Carcinoma (Indian Radiologist, 2026)](http://www.youtube.com/watch?v=2N6jK-DhBcs)（2026 年多参数 MRI 膀胱癌分期实操演示）
-  - [Diagnosis of Bladder Cancer: Imaging Strategies to Reduce TURBT Burden — Dr. Jodi K. Maranchie (Grand Rounds in Urology, 2026)](http://www.youtube.com/watch?v=WXmsUMfVuwU)（2026 学科最前沿：VI-RADS 与膀胱腔内增强 MRI [ICE-MRI] 虚拟分期研究）
-  - [Urinary Bladder Urothelial Carcinoma: VI-RADS 1–5 & Exam Traps (Radiology Made Easy, 2026)](http://www.youtube.com/watch?v=WgNdNXwLqIQ)（尺蠖征、TURBT 术后假阳性陷阱与憩室癌直接 T3b 分期要点）
-- **外部前沿网站与综述**：
-  - [The Radiology Assistant — Bladder Cancer VI-RADS](https://radiologyassistant.nl/abdomen/bladder/bladder-cancer-vi-rads)（VI-RADS 1–5 分全序列对照图谱与 12 分区定位图）
-  - [PMC: What's Next for VI-RADS? Updates and Future Perspectives](https://pmc.ncbi.nlm.nih.gov/articles/PMC13435428/)（VI-RADS 演进、双参数 MRI 趋势与未来临床试验方向）
+| 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| 一、正常膀胱（P327）<br>二、膀胱良性疾病（P328） | [KUB Ultrasound: Normal Bladder, Cystitis, Stones & Debris](http://www.youtube.com/watch?v=sFdrEwPMzWY) | Dr. Sam's Imaging Library | 13:10 | 2021 | 定位至 `11:08` 起直观对照正常膀胱壁、膀胱炎、膀胱结石、碎屑与肿瘤占位 |
+| 三、膀胱肿瘤（P345，VI-RADS 权威解析） | [VI-RADS and Bladder Cancer MRI](http://www.youtube.com/watch?v=hIlq0FJlACE) | Madeline L. Stewart, MD / ACORE | 07:19 | 2025 | **2025 权威课**：全面拆解多参数 MRI **VI-RADS** 扫描序列、肌层浸润预测与判读陷阱 |
+| 三、膀胱肿瘤（分期与结构化报告） | [Bladder Tumor Imaging Simplified (VI-RADS & Staging)](http://www.youtube.com/watch?v=VHIVL6QqFbA) | Dr. Zainab Vora / Conceptual Radiology | 10:13 | 2025 | 精讲 NMIBC vs MIBC 分期决策、区域癌化（同步上尿路筛查）及临床友好型结构化报告 |
+| 三、膀胱肿瘤（2026 最前沿探索） | [Diagnosis of Bladder Cancer: Imaging Strategies to Reduce TURBT Burden](http://www.youtube.com/watch?v=WXmsUMfVuwU) | Jodi K. Maranchie, MD / Grand Rounds in Urology | 09:27 | 2026 | **2026 前沿大查房**：探讨 VI-RADS 临床降负与膀胱腔内增强 MRI（ICE-MRI）虚拟分期研究 |
+| 三、膀胱肿瘤（全序列对照图谱） | [Bladder Cancer VI-RADS 1–5 Atlas](https://radiologyassistant.nl/abdomen/bladder/bladder-cancer-vi-rads)（外部权威图谱） | The Radiology Assistant | 图文图谱 | 持续更新 | T2WI / DWI / DCE 三序列 1–5 分逐级对照与 12 分区定位报告图 |
+| 四、尿流改道术（P363）<br>五、膀胱扩容术（P368） | [Urinary Diversions: Ileal Conduit & Studer Neobladder](http://www.youtube.com/watch?v=IKJfPF6PKF0) | Radiology Made Easy | 04:14 | 2026 | **2026 精讲**：Bricker vs Wallace 吻合、袢造影必有反流原则、缺血狭窄 vs 肿瘤复发鉴别 |
+| 四、尿流改道术（术后漏实景） | [Ileal Conduit Leak](http://www.youtube.com/watch?v=tr_JKbOzJXQ) | Dr. Mahan Mathur / Yale University School of Medicine | 01:24 | 2023 | 耶鲁医学院简明实战病例：精准识别尿流改道术后吻合口尿漏 CT 排泄期征象 |
+| 六、神经源性膀胱（P368） | [Neurogenic Bladder — Causes, Diagnosis & Pathology](http://www.youtube.com/watch?v=JUk2m0Qa21g) | Osmosis from Elsevier | 08:00 | 2025 | **2025 更新**：厘清上/下运动神经元损伤机制、“圣诞树样”小梁膀胱与上尿路保护评估 |
 
 ---
 
-## 十二、第15章 尿道（精选自《尿道和阴茎》第一至十一节）
+## 第15章 尿道（精选自《尿道和阴茎》第一至十一节）
 
-### 教材核心目录（已剔除第十二节“阴茎”）
-- [ ] 一、正常男性尿道（P398） / 二、男性尿道获得性狭窄（P399） / 三、外伤（P403）
-- [ ] 四、尿道周围脓肿（P404） / 五、尖锐湿疣（P404） / 六、男性尿道肿瘤（P404）
-- [ ] 七、女性尿道肿瘤（P406） / 八、女性尿道憩室（P407） / 九、尿道阴道瘘（P408）
-- [ ] 十、尿道结石（P408） / 十一、尿道术后改变（P408）
-
-### 适配视频与前沿资源
-- **YouTube 视频**：
-  - [Urethra Made EASY — Anatomy, Injuries, Strictures, Diverticulum & Cancers (RADIOBITE, 2026)](http://www.youtube.com/watch?v=QAB6yasxAfM)（精准覆盖前后尿道解剖、RUG/MCU 适应证、狭窄形态、女性尿道憩室 MRI “马鞍袋征”、尿道瘘及尿道癌鉴别）
-  - [Pediatric Urethral Anomalies Imaging (MedImaging)](http://www.youtube.com/watch?v=xAYlcg8ck2Q)（补充尿道造影解剖判读基础）
-- **外部权威网站（填补高分辨盆底/女性尿道 MRI 与尿道重建视频缺口）**：
-  - [The Radiology Assistant — Transvaginal Ultrasound for Urethral Diverticulum & Urological Pathology](https://radiologyassistant.nl/abdomen/ultrasound/transvaginal-ultrasound-for-non-gynaecological-conditions)（女性尿道憩室等下尿路病变高分辨超声图谱）
-  - [EAU Guidelines on Urological Trauma (2026 Update)](https://uroweb.org/guidelines/urological-trauma)（含最新尿道损伤 RUG / MRI 术前长度评估与重建策略）
+| 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| 一、正常男性尿道（P398）<br>二、男性尿道获得性狭窄（P399）<br>三、外伤（P403）<br>四、尿道周围脓肿（P404）<br>五、尖锐湿疣（P404）<br>六、男性尿道肿瘤（P404）<br>七、女性尿道肿瘤（P406）<br>八、女性尿道憩室（P407）<br>九、尿道阴道瘘（P408）<br>十、尿道结石（P408）<br>十一、尿道术后改变（P408） | [Urethra Made EASY — Anatomy, Injuries, Strictures, Diverticulum & Cancers](http://www.youtube.com/watch?v=QAB6yasxAfM) | Medical Radiology by RADIOBITE | 06:05 | 2026 | **2026 全谱精讲**：一站式覆盖前后尿道分段、RUG vs MCU 适应证、短/长段狭窄、骑跨伤/骨盆骨折分型、女性尿道憩室 MRI “马鞍袋征”、尿道瘘及尿道癌病理鉴别 |
+| 七~九、女性尿道憩室与下尿路高分辨影像补充 | [Female Urethral Diverticulum & Lower Urinary Tract Imaging](https://radiologyassistant.nl/abdomen/ultrasound/transvaginal-ultrasound-for-non-gynaecological-conditions)（外部权威图谱） | The Radiology Assistant | 图文图谱 | 持续更新 | 填补女性尿道憩室、尿道周围囊肿/脓肿及尿道瘘高分辨超声与盆底 MRI 细节 |
 
 ---
 
-## 十三、第20章 泌尿道创伤（Urinary Tract Trauma，精选第一至五节）
+## 第20章 泌尿道创伤（Urinary Tract Trauma，精选第一至五节）
 
-### 教材核心目录（已剔除第六节“阴茎损伤”）
-- [ ] 一、肾脏损伤（P515）
-- [ ] 二、肾盂输尿管结合部损伤（P529）
-- [ ] 三、输尿管损伤（P530）
-- [ ] 四、膀胱损伤（P531）
-- [ ] 五、尿道损伤（P540）
-
-### 适配视频与前沿资源
-- **YouTube 视频**：
-  - [Renal Trauma Made EASY — AAST Grading, Urine Leak & Exam Traps (RADIOBITE, 2026)](http://www.youtube.com/watch?v=bZqQoM5J-jQ)（AAST 1–5 级、排泄延迟期尿漏检出、活动性出血 vs 假性动脉瘤鉴别）
-  - [Imaging in Renal Trauma & AAST Grading: Recent Updates (radiology_defined, 2024)](http://www.youtube.com/watch?v=KldpsWRZ4rU)（急诊分诊、FAST 超声、增强 CT 分期与介入栓塞指征）
-  - [Blunt Abdominal Trauma Part 4: Renal Injury — Joseph W. Owen, MD](http://www.youtube.com/watch?v=BFabbfrTexc)（集合系统损伤识别及基于影像分级的临床处理路径）
-  - [Urinary Bladder Rupture: Extraperitoneal vs Intraperitoneal (Radiology Masters)](http://www.youtube.com/watch?v=sFLvfbWK6YU)（腹膜外 vs 腹膜内膀胱破裂鉴别精讲）
-  - [How to Read a CT Cystogram — Neil Hansen, MD](http://www.youtube.com/watch?v=0qo4hA3xm0k)（逆行 CT 膀胱造影读片规范，避免漏诊膀胱裂伤）
-- **外部前沿指南与经典综述**：
-  - [EAU Guidelines on Urological Trauma (2026 Restructured Update)](https://uroweb.org/guidelines/urological-trauma)（**2026 全面重构版**，覆盖肾、输尿管、膀胱及尿道创伤的最新影像分级与保守/微创治疗路径）
-  - [AJR: Review of the 2018 Revised AAST Kidney Injury Scale](https://ajronline.org/doi/10.2214/AJR.19.21486)（详解 2018 修订版 AAST 肾损伤分级相对 1989 版的全部核心变更与 CT 图解）
-  - [The Radiology Assistant — Abdominal Trauma CT & Excretory Phase Protocol](https://radiologyassistant.nl/abdomen/acute-abdomen/ct-in-trauma)（何时加扫 7–10 分钟排泄期以排查肾盂/UPJ/输尿管及膀胱损伤的急诊标准流程）
-
+| 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| 一、肾脏损伤（P515） | [Renal Trauma Made EASY — AAST Grading, Urine Leak & Exam Traps](http://www.youtube.com/watch?v=bZqQoM5J-jQ) | Medical Radiology by RADIOBITE | 06:58 | 2026 | **2026 精讲**：AAST 1–5 级、排泄延迟期尿漏检出、活动性出血 vs 假性动脉瘤鉴别 |
+| 一、肾脏损伤（急诊路径与介入更新） | [Imaging in Renal Trauma & AAST Grading: Recent Updates](http://www.youtube.com/watch?v=KldpsWRZ4rU) | radiology_defined | 10:28 | 2024 | 结合急诊 FAST 超声、增强 CT 分期与血管介入栓塞（IR）保守治疗指征更新 |
+| 一、肾脏损伤（2018 修订版标准原文解读） | [Review of the 2018 Revised AAST Kidney Injury Scale](https://ajronline.org/doi/10.2214/AJR.19.21486)（外部权威综述） | AJR（美国伦琴射线学杂志） | 权威综述 | 2020 | 详解 2018 修订版相对教材旧版 AAST 的核心升级（纳入血管性损伤/活动性出血定级） |
+| 二、肾盂输尿管结合部损伤（P529）<br>三、输尿管损伤（P530） | [Blunt Abdominal Trauma Part 4: Renal & Collecting System Injury](http://www.youtube.com/watch?v=BFabbfrTexc) | Joseph W. Owen, MD / Univ. of Kentucky | 07:58 | 2021 | 聚焦集合系统与 UPJ 撕裂延迟期外渗识别及基于影像分级的支架置入/手术决策 |
+| 二~三、延迟期 CT 扫描规范补充 | [Abdominal Trauma CT & Excretory Phase Protocol](https://radiologyassistant.nl/abdomen/acute-abdomen/ct-in-trauma)（外部权威规范） | The Radiology Assistant | 图文规范 | 持续更新 | 明确何时加扫 7–10 分钟排泄期以鉴别 UPJ 撕裂（内侧肾周外渗+远端不显影）与输尿管断裂 |
+| 四、膀胱损伤（P531） | [Urinary Bladder Rupture (Extraperitoneal vs Intraperitoneal)](http://www.youtube.com/watch?v=sFLvfbWK6YU) | Radiology Masters | 06:16 | 2021 | 清晰对照腹膜外（臼齿征）与腹膜内（肠袢间造影剂）破裂表现及手术 vs 导尿管保守分流 |
+| 四、膀胱损伤（逆行造影读片规范） | [How to Read a CT Cystogram](http://www.youtube.com/watch?v=0qo4hA3xm0k) | Neil Hansen, MD | 04:00 | 2019 | 演示逆行 CT 膀胱造影充分充盈规范，避免仅凭常规排泄期漏诊膀胱破裂 |
+| 五、尿道损伤（P540） | [Urethra Made EASY — Straddle vs Pelvic Fracture Injuries](http://www.youtube.com/watch?v=QAB6yasxAfM) | Medical Radiology by RADIOBITE | 06:05 | 2026 | 强化“尿道口滴血先做 RUG 再插尿管”临床铁律及球部/后尿道撕裂造影分型 |
+| 一~五、全段泌尿创伤 2026 国际总指南 | [EAU Guidelines on Urological Trauma (2026 Restructured Update)](https://uroweb.org/guidelines/urological-trauma)（外部前沿指南） | EAU（欧洲泌尿外科学会） | 临床指南 | 2026 | **2026 全面重构版**：一站式更新肾、UPJ、输尿管、膀胱及尿道创伤影像评估与微创修复规范 |
 ---
 
 [返回总目录](../../README.md) · [返回二级目录](../README.md)
