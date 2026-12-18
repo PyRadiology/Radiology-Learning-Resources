@@ -171,7 +171,7 @@
 | 四、膀胱损伤（P531） | [Urinary Bladder Rupture (Extraperitoneal vs Intraperitoneal)](http://www.youtube.com/watch?v=sFLvfbWK6YU) | Radiology Masters | 06:16 | 2021 | 清晰对照腹膜外（臼齿征）与腹膜内（肠袢间造影剂）破裂表现及手术 vs 导尿管保守分流 |
 | 四、膀胱损伤（逆行造影读片规范） | [How to Read a CT Cystogram](http://www.youtube.com/watch?v=0qo4hA3xm0k) | Neil Hansen, MD | 04:00 | 2019 | 演示逆行 CT 膀胱造影充分充盈规范，避免仅凭常规排泄期漏诊膀胱破裂 |
 | 五、尿道损伤（P540） | [Urethra Made EASY — Straddle vs Pelvic Fracture Injuries](http://www.youtube.com/watch?v=QAB6yasxAfM) | Medical Radiology by RADIOBITE | 06:05 | 2026 | 强化“尿道口滴血先做 RUG 再插尿管”临床铁律及球部/后尿道撕裂造影分型 |
-| 一~五、全段泌尿创伤 2026 国际总指南 | [EAU Guidelines on Urological Trauma (2026 Restructured Update)](https://uroweb.org/guidelines/urological-trauma)（外部前沿指南） | EAU（欧洲泌尿外科学会） | 临床指南 | 2026 | **2026 全面重构版**：一站式更新肾、UPJ、输尿管、膀胱及尿道创伤影像评估与微创修复规范 |
+| 一~五、泌尿创伤 2026 国际总指南 | [EAU Guidelines on Urological Trauma (2026 Restructured Update)](https://uroweb.org/guidelines/urological-trauma)（外部前沿指南） | EAU（欧洲泌尿外科学会） | 临床指南 | 2026 | **2026 全面重构版**：一站式更新肾、UPJ、输尿管、膀胱及尿道创伤影像评估与微创修复规范 |
 ---
 
 [返回总目录](../../README.md) · [返回二级目录](../README.md)
