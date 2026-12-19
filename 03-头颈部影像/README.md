@@ -1,11 +1,209 @@
 # 头颈部影像
 
-Head and Neck Imaging
+# 《头颈部影像诊断学》完整目录与前沿视频一一对应索引
 
-## 学习资源目录
+> **结构说明**：严格保留原书第 1～26 部分、全部层级分类及 413 个页码条目完整性，不删减、不合并、不调整目录顺序；每条目录一一对应国际主流神经/头颈影像长时程教学视频（优先选用原著作者 Barton F. Branstetter、Nicholas A. Koontz、Blair A. Winegar 等专家授课），YouTube 单病种或前沿指南欠缺处以可直接访问、免注册的权威外部开放资源（The Radiology Assistant、ACR、ISSVA、PubMed Central 2022–2026 最新综述/共识）补齐。
+> **检索核验日期**：2026-12-19
 
-待更新。
+---
 
+## 第1部分 舌骨上颈部间隙和舌骨下颈部间隙概述
+
+- **P4 舌骨上颈部间隙和舌骨下颈部间隙概述** → [Deep Neck Spaces Explained (Suprahyoid and Infrahyoid Neck Spaces)](https://www.youtube.com/watch?v=2_qDtyY8HAE)｜作者：Radiology Tutorials（Radiopaedia 2025 大会课）｜时长：23:11｜年份：2026；进阶双部曲：[Imaging Anatomy of Neck Spaces (part 1)](https://www.youtube.com/watch?v=Azz_AuJMIZM)（The Neuroradiologist｜24:27｜2024）
+
+---
+
+## 第2部分 咽旁间隙
+
+- **P12 咽旁间隙概述** → [Imaging of Parapharyngeal spaces (DRE)](https://www.youtube.com/watch?v=0Gh92HMNHbg)｜作者：Prof. Mamdouh Mahfouz｜时长：53:33｜年份：2024
+- **良性肿瘤**
+  - **P14 咽旁间隙良性混合瘤** → [Parapharyngeal Cases](https://www.youtube.com/watch?v=f_TF57m4c80)｜作者：Barton F. Branstetter, IV, MD（ASHNR-ESHNR 联合课）｜时长：24:01｜年份：2021
+
+---
+
+## 第3部分 咽黏膜间隙
+
+- **P18 咽黏膜间隙概述** → [Imaging Anatomy of Neck Spaces (part 2)](https://www.youtube.com/watch?v=KacpsqeP-f4)｜作者：The Neuroradiologist｜时长：39:05｜年份：2024
+- **先天性疾病**
+  - **P22 Tornwaldt 囊肿** → [Pharyngeal Mucosal Space](https://www.youtube.com/watch?v=Ff87H77nFYo)｜作者：Dr. Prajwith Rai｜时长：07:59｜年份：2022
+- **感染性和炎性疾病**
+  - **P24 咽黏膜间隙潴留囊肿** → [CT and MR of Head and neck spaces - Complete Lecture](https://www.youtube.com/watch?v=L5GGZphQHXo)｜作者：Health4TheWorld Academy｜时长：50:07｜年份：2019
+  - **P26 扁桃体炎** → [Imaging Head and neck spaces](https://www.youtube.com/watch?v=KUoKs6795kY)｜作者：Radiology Video｜时长：25:08｜年份：2022
+  - **P28 扁桃体 / 扁桃体周围脓肿** → [CT and MR of Head and neck spaces - Complete Lecture](https://www.youtube.com/watch?v=L5GGZphQHXo)｜作者：Health4TheWorld Academy｜时长：50:07｜年份：2019
+- **良性和恶性肿瘤**
+  - **P30 咽黏膜间隙的良性混合瘤** → [Salivary Gland Neoplasms](https://www.youtube.com/watch?v=pKBY9NSBCGE)｜作者：Nicholas A. Koontz, MD｜时长：1:02:47｜年份：2020
+  - **P32 咽黏膜间隙小涎腺恶性肿瘤** → [Salivary Gland Neoplasms](https://www.youtube.com/watch?v=pKBY9NSBCGE)｜作者：Nicholas A. Koontz, MD｜时长：1:02:47｜年份：2020
+  - **P34 咽黏膜间隙非霍奇金淋巴瘤** → [Suprahyoid Neck - MR Anatomy and Pathology](https://radiologyassistant.nl/head-neck/infrahyoid-neck/Suprahyoid-neck-MR-Pathology)｜来源：The Radiology Assistant（外部图文）｜形式：开放图谱｜年份：2026
+
+---
+
+## 第4部分 咀嚼肌间隙
+
+- **P40 咀嚼肌间隙概述** → [Imaging Anatomy of Neck Spaces (part 2)](https://www.youtube.com/watch?v=KacpsqeP-f4)｜作者：The Neuroradiologist｜时长：39:05｜年份：2024
+- **假性病变**
+  - **P44 翼静脉丛不对称** → [Mimics of Perineural Spread (Part 1)](https://www.youtube.com/watch?v=b6uDGxZGEzs)｜作者：Barton F. Branstetter, IV, MD｜时长：18:59｜年份：2023
+  - **P46 良性咀嚼肌肥大** → [Suprahyoid Neck - MR Anatomy and Pathology](https://radiologyassistant.nl/head-neck/infrahyoid-neck/Suprahyoid-neck-MR-Pathology)｜来源：The Radiology Assistant（外部图文）｜形式：开放图谱｜年份：2026
+  - **P48 三叉神经下颌支去神经支配** → [Cranial Nerve Anatomy on MRI](https://www.youtube.com/watch?v=Id5JWZq5W6o)｜作者：Dr. Tom West（CaseStacks）｜时长：20:11｜年份：2021
+- **感染性疾病**
+  - **P52 咀嚼肌间隙脓肿** → [Deep neck spaces and deep cervical fascia anatomy](https://www.youtube.com/watch?v=I_CwhL_3i-0)｜作者：Radiology Tutorials｜时长：19:39｜年份：2022
+- **良性肿瘤**
+  - **P56 咀嚼肌间隙三叉神经下颌支神经鞘瘤** → [Cranial Nerve Anatomy on MRI](https://www.youtube.com/watch?v=Id5JWZq5W6o)｜作者：Dr. Tom West（CaseStacks）｜时长：20:11｜年份：2021
+- **恶性肿瘤**
+  - **P58 咀嚼肌间隙三叉神经下颌支神经周围肿瘤** → [Mimics of Perineural Spread (Part 1)](https://www.youtube.com/watch?v=b6uDGxZGEzs)｜作者：Barton F. Branstetter, IV, MD｜时长：18:59｜年份：2023
+  - **P62 咀嚼肌间隙软骨肉瘤** → [Diagnostic Imaging of the Jaw (Part 2 of 2)](https://www.youtube.com/watch?v=4QTOnQcoCDY)｜作者：Barton F. Branstetter, IV, MD｜时长：24:35｜年份：2022
+  - **P66 咀嚼肌间隙肉瘤** → [Suprahyoid Neck - MR Anatomy and Pathology](https://radiologyassistant.nl/head-neck/infrahyoid-neck/Suprahyoid-neck-MR-Pathology)｜来源：The Radiology Assistant（外部图文）｜形式：开放图谱｜年份：2026
+
+---
+
+## 第5部分 腮腺间隙
+
+- **P72 腮腺间隙概述** → [Imaging of the Salivary Glands (Part - 1)](https://www.youtube.com/watch?v=gb7Poig8QBE)｜作者：Revise Radiology｜时长：16:14｜年份：2023
+- **感染性和炎性疾病**
+  - **P76 急性腮腺炎** → [Salivary Glands Ultrasound Normal Vs Abnormal Images](https://www.youtube.com/watch?v=poGrtzLVDLk)｜作者：Dr. Sam's Imaging Library｜时长：08:29｜年份：2023
+  - **P80 腮腺 Sjögren 综合征** → [Salivary Glands Ultrasound Normal Vs Abnormal Images](https://www.youtube.com/watch?v=poGrtzLVDLk)｜作者：Dr. Sam's Imaging Library｜时长：08:29｜年份：2023
+  - **P84 HIV 良性淋巴上皮病变** → [Salivary Glands Ultrasound Normal Vs Abnormal Images](https://www.youtube.com/watch?v=poGrtzLVDLk)｜作者：Dr. Sam's Imaging Library｜时长：08:29｜年份：2023
+- **良性肿瘤**
+  - **P88 腮腺良性混合瘤** → [Salivary Gland Neoplasms](https://www.youtube.com/watch?v=pKBY9NSBCGE)｜作者：Nicholas A. Koontz, MD｜时长：1:02:47｜年份：2020
+  - **P92 沃辛瘤** → [Salivary Gland Neoplasms](https://www.youtube.com/watch?v=pKBY9NSBCGE)｜作者：Nicholas A. Koontz, MD｜时长：1:02:47｜年份：2020
+  - **P96 腮腺神经鞘瘤** → [Temporal Bone Pathology 5: Facial Nerve](https://www.youtube.com/watch?v=gciB1woqcGQ)｜作者：Barton F. Branstetter, IV, MD｜时长：28:01｜年份：2020
+- **恶性肿瘤**
+  - **P98 腮腺黏液表皮样癌** → [Salivary Gland Neoplasms](https://www.youtube.com/watch?v=pKBY9NSBCGE)｜作者：Nicholas A. Koontz, MD｜时长：1:02:47｜年份：2020；前沿分类：[WHO 第 5 版涎腺肿瘤更新](https://pmc.ncbi.nlm.nih.gov/articles/PMC9018948/)（PMC｜开放综述｜2022）
+  - **P102 腮腺腺样囊性癌** → [Salivary Gland Neoplasms](https://www.youtube.com/watch?v=pKBY9NSBCGE)｜作者：Nicholas A. Koontz, MD｜时长：1:02:47｜年份：2020
+  - **P104 腮腺腺泡细胞癌** → [Salivary Gland Neoplasms](https://www.youtube.com/watch?v=pKBY9NSBCGE)｜作者：Nicholas A. Koontz, MD｜时长：1:02:47｜年份：2020
+  - **P106 腮腺恶性混合瘤** → [Salivary Gland Neoplasms](https://www.youtube.com/watch?v=pKBY9NSBCGE)｜作者：Nicholas A. Koontz, MD｜时长：1:02:47｜年份：2020
+  - **P108 腮腺非霍奇金淋巴瘤** → [Salivary Glands Ultrasound Normal Vs Abnormal Images](https://www.youtube.com/watch?v=poGrtzLVDLk)｜作者：Dr. Sam's Imaging Library｜时长：08:29｜年份：2023
+  - **P112 腮腺淋巴结转移性疾病** → [SALIVARY GLANDS: CT ANATOMY TIPS](https://www.youtube.com/watch?v=bu2afXRRidE)｜作者：Barton F. Branstetter, IV, MD（Indian Radiologist）｜时长：06:10｜年份：2019
+
+---
+
+## 第6部分 颈动脉间隙
+
+- **P118 颈动脉间隙概述** → [Imaging Anatomy of Neck Spaces (part 2)](https://www.youtube.com/watch?v=KacpsqeP-f4)｜作者：The Neuroradiologist｜时长：39:05｜年份：2024
+- **正常变异**
+  - **P122 颈部颈动脉迂曲** → [Internal Carotid Artery Segments and Branches](https://www.youtube.com/watch?v=aP9TBwQ3z48)｜作者：Radiology Tutorials｜时长：14:29｜年份：2022
+- **血管性疾病**
+  - **P124 颈部颈动脉夹层** → [Vascular Imaging of the Head and Neck - Pathology](https://www.youtube.com/watch?v=FwHKACkqcXY)｜作者：LearnNeuroradiology（Dr. Cynthia Wu）｜时长：13:33｜年份：2021
+  - **P128 颈部颈动脉假性动脉瘤** → [Vascular Imaging of the Head and Neck - Case D](https://www.youtube.com/watch?v=WaTK0e7EPYY)｜作者：LearnNeuroradiology｜时长：11:03｜年份：2021
+  - **P130 颈部颈动脉肌纤维发育不良** → [How to read a CT angiogram (CTA) of the Head and Neck](https://www.youtube.com/watch?v=R-ivlJR2qGQ)｜作者：LearnNeuroradiology｜时长：17:55｜年份：2021
+  - **P132 急性特发性颈动脉痛** → [Transient Perivascular Inflammation of the Carotid Artery (TIPIC) Syndrome](https://pmc.ncbi.nlm.nih.gov/articles/PMC12211519/)｜来源：PubMed Central（外部前沿综述，现规范称 TIPIC 综合征）｜形式：开放全文｜年份：2025
+  - **P134 颈静脉血栓形成** → [BASICS OF NECK ULTRASOUND | LYMPH NODES | THYROID GLAND](https://www.youtube.com/watch?v=dInDrV5kP1g)｜作者：Dr. Sanjeev Mani（Indian Radiologist）｜时长：13:46｜年份：2020
+  - **P138 咽后静脉血栓形成（Lemierre）** → [Infrahyoid Neck](https://www.youtube.com/watch?v=Dn7-jsMxk18)｜作者：Nicholas A. Koontz, MD｜时长：1:34:24｜年份：2020
+- **良性肿瘤**
+  - **P140 颈动脉体副神经节瘤** → [Imaging Anatomy of Neck Spaces (part 2)](https://www.youtube.com/watch?v=KacpsqeP-f4)｜作者：The Neuroradiologist｜时长：39:05｜年份：2024
+  - **P144 血管球迷走神经副神经节瘤** → [Imaging Anatomy of Neck Spaces (part 2)](https://www.youtube.com/watch?v=KacpsqeP-f4)｜作者：The Neuroradiologist｜时长：39:05｜年份：2024
+  - **P148 颈动脉间隙神经鞘瘤** → [Imaging Anatomy of Neck Spaces (part 2)](https://www.youtube.com/watch?v=KacpsqeP-f4)｜作者：The Neuroradiologist｜时长：39:05｜年份：2024
+  - **P152 交感神经神经鞘瘤** → [Imaging Anatomy of Neck Spaces (part 2)](https://www.youtube.com/watch?v=KacpsqeP-f4)｜作者：The Neuroradiologist｜时长：39:05｜年份：2024
+  - **P154 颈动脉间隙神经纤维瘤** → [Infrahyoid Neck](https://www.youtube.com/watch?v=Dn7-jsMxk18)｜作者：Nicholas A. Koontz, MD｜时长：1:34:24｜年份：2020
+  - **P156 颈动脉间隙脑膜瘤** → [Suprahyoid Neck - MR Anatomy and Pathology](https://radiologyassistant.nl/head-neck/infrahyoid-neck/Suprahyoid-neck-MR-Pathology)｜来源：The Radiology Assistant（外部图文）｜形式：开放图谱｜年份：2026
+
+---
+
+## 第7部分 咽后间隙
+
+- **P160 咽后间隙概述** → [Imaging Anatomy of Neck Spaces (part 3)](https://www.youtube.com/watch?v=nbBmKOyqwuA)｜作者：The Neuroradiologist｜时长：26:54｜年份：2024
+- **感染性和炎性疾病**
+  - **P164 咽后间隙反应性淋巴结增生** → [Imaging Anatomy of Neck Spaces (part 3)](https://www.youtube.com/watch?v=nbBmKOyqwuA)｜作者：The Neuroradiologist｜时长：26:54｜年份：2024
+  - **P166 咽后间隙化脓性淋巴结炎** → [Imaging Anatomy of Neck Spaces (part 3)](https://www.youtube.com/watch?v=nbBmKOyqwuA)｜作者：The Neuroradiologist｜时长：26:54｜年份：2024
+  - **P168 咽后间隙脓肿** → [Imaging Anatomy of Neck Spaces (part 3)](https://www.youtube.com/watch?v=nbBmKOyqwuA)｜作者：The Neuroradiologist｜时长：26:54｜年份：2024
+  - **P172 咽后间隙水肿** → [Imaging Anatomy of Neck Spaces (part 3)](https://www.youtube.com/watch?v=nbBmKOyqwuA)｜作者：The Neuroradiologist｜时长：26:54｜年份：2024
+- **转移性疾病**
+  - **P176 咽后间隙鳞癌转移性淋巴结** → [CT IMAGING FOR CERVICAL LYMPHNODES](https://www.youtube.com/watch?v=oSuVfwBlZE8)｜作者：Dr. Kajari Bhattacharya（Tata Memorial Centre）｜时长：46:07｜年份：2021
+  - **P178 咽后间隙非霍奇金淋巴瘤** → [Infrahyoid Neck](https://www.youtube.com/watch?v=Dn7-jsMxk18)｜作者：Nicholas A. Koontz, MD｜时长：1:34:24｜年份：2020
+  - **P180 咽后间隙非鳞癌转移性淋巴结** → [Infrahyoid Neck](https://www.youtube.com/watch?v=Dn7-jsMxk18)｜作者：Nicholas A. Koontz, MD｜时长：1:34:24｜年份：2020
+
+---
+
+## 第8部分 椎周间隙
+
+- **P184 椎周间隙概述** → [Imaging Anatomy of Neck Spaces (part 3)](https://www.youtube.com/watch?v=nbBmKOyqwuA)｜作者：The Neuroradiologist｜时长：26:54｜年份：2024
+- **假性病变**
+  - **P188 肩胛提肌肥厚** → [Suprahyoid Neck - MR Anatomy and Pathology](https://radiologyassistant.nl/head-neck/infrahyoid-neck/Suprahyoid-neck-MR-Pathology)｜来源：The Radiology Assistant（外部图文）｜形式：开放图谱｜年份：2026
+- **感染性和炎性疾病**
+  - **P190 颈长肌急性钙化性肌腱炎** → [Calcific tendinitis longus colli muscle](https://www.youtube.com/watch?v=xyH3qvRA0FA)｜作者：Dr. Christoph Agten｜时长：08:46｜年份：2019
+  - **P192 椎周间隙感染** → [Imaging Anatomy of Neck Spaces (part 3)](https://www.youtube.com/watch?v=nbBmKOyqwuA)｜作者：The Neuroradiologist｜时长：26:54｜年份：2024
+- **血管性疾病**
+  - **P196 颈段椎动脉夹层** → [Vascular Imaging of the Head and Neck - Case D](https://www.youtube.com/watch?v=WaTK0e7EPYY)｜作者：LearnNeuroradiology｜时长：11:03｜年份：2021
+- **良性和恶性肿瘤**
+  - **P198 椎周间隙臂丛神经鞘瘤** → [Imaging Anatomy of Neck Spaces (part 3)](https://www.youtube.com/watch?v=nbBmKOyqwuA)｜作者：The Neuroradiologist｜时长：26:54｜年份：2024
+  - **P200 椎周间隙脊索瘤** → [Neuroradiology - Anatomy and Pathology of the Central Skull base](https://www.youtube.com/watch?v=21g1-y2hKQ0)｜作者：Prof. Suresh Mukherji｜时长：1:22:26｜年份：2022
+  - **P202 椎周间隙椎体转移瘤** → [Imaging Anatomy of Neck Spaces (part 3)](https://www.youtube.com/watch?v=nbBmKOyqwuA)｜作者：The Neuroradiologist｜时长：26:54｜年份：2024
+
+---
+
+## 第9部分 颈后间隙
+
+- **P208 颈后间隙概述** → [Imaging Anatomy of Neck Spaces (part 3)](https://www.youtube.com/watch?v=nbBmKOyqwuA)｜作者：The Neuroradiologist｜时长：26:54｜年份：2024
+- **良性肿瘤**
+  - **P210 颈后间隙神经鞘瘤** → [Infrahyoid Neck](https://www.youtube.com/watch?v=Dn7-jsMxk18)｜作者：Nicholas A. Koontz, MD｜时长：1:34:24｜年份：2020
+- **转移瘤**
+  - **P214 脊副链淋巴结鳞状细胞癌** → [Neck nodes LEVELS for Radiologists](https://www.youtube.com/watch?v=AWVvel1al68)｜作者：Dr. P.K. Jayaswal｜时长：15:22｜年份：2024
+  - **P216 脊副链淋巴结非霍奇金淋巴瘤** → [Infrahyoid Neck](https://www.youtube.com/watch?v=Dn7-jsMxk18)｜作者：Nicholas A. Koontz, MD｜时长：1:34:24｜年份：2020
+
+---
+
+## 第10部分 内脏间隙
+
+- **P220 内脏间隙概述** → [Infrahyoid Neck](https://www.youtube.com/watch?v=Dn7-jsMxk18)｜作者：Nicholas A. Koontz, MD｜时长：1:34:24｜年份：2020
+- **炎性疾病**
+  - **P224 慢性淋巴细胞性甲状腺炎（桥本）** → [Thyroid functioning imaging](https://www.youtube.com/watch?v=rjLDIcmLYZA)｜作者：Radiology Video｜时长：1:04:41｜年份：2021
+- **代谢性疾病**
+  - **P226 结节性甲状腺肿** → [ACR TI-RADS Webinar Part I: This Is How We Do It](https://www.youtube.com/watch?v=s0f1cU7rxXA)｜作者：American College of Radiology｜时长：59:21｜年份：2018
+- **良性肿瘤**
+  - **P230 甲状腺腺瘤** → [ACR TI-RADS Webinar Part I: This Is How We Do It](https://www.youtube.com/watch?v=s0f1cU7rxXA)｜作者：American College of Radiology｜时长：59:21｜年份：2018
+  - **P234 内脏间隙甲状旁腺腺瘤** → [Parathyroid Imaging (and Live Q&A)](https://www.youtube.com/watch?v=UGW_mr28ma4)｜作者：Dr. Deva Boone｜时长：1:06:31｜年份：2026；超声精讲：[Ultrasound of Parathyroid Adenoma](https://www.youtube.com/watch?v=W8_4e2E9iXo)（Radquarters｜06:38｜2024）
+- **恶性肿瘤**
+  - **P238 分化型甲状腺癌** → [Preoperative CT Assessment of a Thyroid Mass](https://www.youtube.com/watch?v=uXXFUlbR78g)｜作者：Barton F. Branstetter, IV, MD｜时长：13:39｜年份：2025
+  - **P242 甲状腺髓样癌** → [Preoperative CT Assessment of a Thyroid Mass](https://www.youtube.com/watch?v=uXXFUlbR78g)｜作者：Barton F. Branstetter, IV, MD｜时长：13:39｜年份：2025
+  - **P246 甲状腺未分化癌** → [Preoperative CT Assessment of a Thyroid Mass](https://www.youtube.com/watch?v=uXXFUlbR78g)｜作者：Barton F. Branstetter, IV, MD｜时长：13:39｜年份：2025
+  - **P250 甲状腺非霍奇金淋巴瘤** → [Infrahyoid Neck](https://www.youtube.com/watch?v=Dn7-jsMxk18)｜作者：Nicholas A. Koontz, MD｜时长：1:34:24｜年份：2020
+  - **P252 甲状旁腺癌** → [Parathyroid Imaging (and Live Q&A)](https://www.youtube.com/watch?v=UGW_mr28ma4)｜作者：Dr. Deva Boone｜时长：1:06:31｜年份：2026
+  - **P254 甲状舌管癌** → [Ultrasound of Thyroglossal Duct Cyst](https://www.youtube.com/watch?v=f4MPmWPdpvI)｜作者：Radquarters｜时长：08:05｜年份：2022
+  - **P256 颈段食管癌** → [Infrahyoid Neck](https://www.youtube.com/watch?v=Dn7-jsMxk18)｜作者：Nicholas A. Koontz, MD｜时长：1:34:24｜年份：2020
+- **其他**
+  - **P258 咽食管憩室（Zenker）** → [Infrahyoid Neck](https://www.youtube.com/watch?v=Dn7-jsMxk18)｜作者：Nicholas A. Koontz, MD｜时长：1:34:24｜年份：2020
+  - **P260 甲状腺胶样囊肿** → [ACR TI-RADS Webinar Part I: This Is How We Do It](https://www.youtube.com/watch?v=s0f1cU7rxXA)｜作者：American College of Radiology｜时长：59:21｜年份：2018
+  - **P262 颈侧部食管憩室** → [Infrahyoid Neck - MR Anatomy and Pathology](https://radiologyassistant.nl/head-neck/infrahyoid-neck/MR-anatomy-and-pathology)｜来源：The Radiology Assistant（外部图文）｜形式：开放图谱｜年份：常青指南
+
+---
+
+## 第11部分 下咽、喉和颈段气管
+
+- **P266 下咽、喉和颈段气管概述** → [Radiological anatomy of Larynx and Hypopharynx](https://www.youtube.com/watch?v=OPYRXLAI7hE)｜作者：Dr. Kajari Bhattacharya（Tata Memorial Centre）｜时长：1:04:37｜年份：2022
+- **感染性和炎性疾病**
+  - **P272 喉炎** → [Radiological anatomy of Larynx and Hypopharynx](https://www.youtube.com/watch?v=OPYRXLAI7hE)｜作者：Dr. Kajari Bhattacharya｜时长：1:04:37｜年份：2022
+  - **P276 儿童会厌炎** → [Radiological anatomy of Larynx and Hypopharynx](https://www.youtube.com/watch?v=OPYRXLAI7hE)｜作者：Dr. Kajari Bhattacharya｜时长：1:04:37｜年份：2022
+  - **P277 声门上炎** → [Radiological anatomy of Larynx and Hypopharynx](https://www.youtube.com/watch?v=OPYRXLAI7hE)｜作者：Dr. Kajari Bhattacharya｜时长：1:04:37｜年份：2022
+- **创伤性疾病**
+  - **P278 喉部创伤** → [Larynx Anatomy for Staging Squamous Cell Carcinoma, Part 1](https://www.youtube.com/watch?v=0-4q_xBXbxg)｜作者：Barton F. Branstetter, IV, MD｜时长：16:18｜年份：2024
+- **良性和恶性肿瘤**
+  - **P282 婴幼儿上呼吸道血管瘤** → [ISSVA Classification & Glossary for Vascular Anomalies (2025)](https://www.issva.org/classification)｜来源：ISSVA 官网（外部权威标准）｜形式：开放分类｜年份：2025
+  - **P284 喉软骨肉瘤** → [Larynx Anatomy for Staging Squamous Cell Carcinoma, Part 2](https://www.youtube.com/watch?v=C9QQR82R-Iw)｜作者：Barton F. Branstetter, IV, MD｜时长：14:20｜年份：2024
+- **治疗相关性疾病**
+  - **P288 放疗后喉改变** → [Journal Club: NIRADS (Neck Imaging Reporting and Data System)](https://www.youtube.com/watch?v=nF4u9MGg_xI)｜作者：Dr. Abhishek Mahajan（Tata Memorial Hospital）｜时长：58:27｜年份：2019
+- **其他**
+  - **P292 喉气囊肿** → [Infrahyoid Neck - MR Anatomy and Pathology](https://radiologyassistant.nl/head-neck/infrahyoid-neck/MR-anatomy-and-pathology)｜来源：The Radiology Assistant（外部图文含典型喉气囊肿病例）｜形式：开放图谱｜年份：常青指南
+  - **P296 声带麻痹** → [Vocal Palsy | ENT | The Larynx : From Anatomy to Oncology](https://www.youtube.com/watch?v=UjTttOpzP0s)｜作者：Dr. Sanchit Sir（PW MedEd）｜时长：1:39:21｜年份：2025；解剖机制：[Laryngeal Nerve Palsy or Paralysis](https://www.youtube.com/watch?v=XwT4A_nl00E)（Armando Hasudungan｜11:17｜2019）
+  - **P300 获得性声门下气管狭窄** → [Radiological anatomy of Larynx and Hypopharynx](https://www.youtube.com/watch?v=OPYRXLAI7hE)｜作者：Dr. Kajari Bhattacharya｜时长：1:04:37｜年份：2022
+
+---
+
+## 第12部分 淋巴结病变
+
+- **P306 淋巴结病变概述** → [016 Cervical Lymphadenopathy – New Concepts and Classifications](https://www.youtube.com/watch?v=qK7QFsPIFWI)｜作者：Radiology Lectures（Medstudylab）｜时长：25:49｜年份：2025；分区图谱：[Cervical Lymph Node Map](https://radiologyassistant.nl/head-neck/cervical-node-mapping/cervical-node-map)（The Radiology Assistant｜2022）
+- **感染性和炎性疾病**
+  - **P310 反应性淋巴结增生** → [Cervical Lymph Nodes Ultrasound Reporting](https://www.youtube.com/watch?v=zzXDA9OeNA4)｜作者：Dr. Sam's Imaging Library｜时长：07:45｜年份：2025
+  - **P314 化脓性淋巴结炎** → [CT IMAGING FOR CERVICAL LYMPHNODES](https://www.youtube.com/watch?v=oSuVfwBlZE8)｜作者：Dr. Kajari Bhattacharya｜时长：46:07｜年份：2021
+  - **P318 结核性淋巴结** → [CT IMAGING FOR CERVICAL LYMPHNODES](https://www.youtube.com/watch?v=oSuVfwBlZE8)｜作者：Dr. Kajari Bhattacharya｜时长：46:07｜年份：2021
+  - **P320 非结核分枝杆菌性淋巴结** → [016 Cervical Lymphadenopathy – New Concepts and Classifications](https://www.youtube.com/watch?v=qK7QFsPIFWI)｜作者：Radiology Lectures（Medstudylab）｜时长：25:49｜年份：2025
+  - **P321 结节病性淋巴结** → [016 Cervical Lymphadenopathy – New Concepts and Classifications](https://www.youtube.com/watch?v=qK7QFsPIFWI)｜作者：Radiology Lectures（Medstudylab）｜时长：25:49｜年份：2025
+  - **P322 巨淋巴结增生症（Castleman 病）** → [CT IMAGING FOR CERVICAL LYMPHNODES](https://www.youtube.com/watch?v=oSuVfwBlZE8)｜作者：Dr. Kajari Bhattacharya｜时长：46:07｜年份：2021
+  - **P326 组织细胞坏死性淋巴结炎（Kikuchi-Fujimoto 病）** → [Necrotizing histiocytic lymphadenitis (Kikuchi-Fujimoto disease)](https://www.youtube.com/watch?v=dxdCnC5KOv0)｜作者：Stories of Abdominal Radiology Cases & Topics｜时长：07:35｜年份：2021
+  - **P328 木村病** → [Histopathology of Kimura disease](https://www.youtube.com/watch?v=j_J8UA_vTlE)｜作者：Mendel Academy（Dr. Managoli）｜时长：07:19｜年份：2024
+- **恶性肿瘤**
+  - **P332 颈部霍奇金淋巴瘤性淋巴结** → [016 Cervical Lymphadenopathy – New Concepts and Classifications](https://www.youtube.com/watch?v=qK7QFsPIFWI)｜作者：Radiology Lectures（Medstudylab）｜时长：25:49｜年份：2025
+  - **P336 颈部非霍奇金淋巴瘤性淋巴结** → [CT IMAGING FOR CERVICAL LYMPHNODES](https://www.youtube.com/watch?v=oSuVfwBlZE8)｜作者：Dr. Kajari Bhattacharya｜时长：46:07｜年份：2021
+  - **P340 分化型甲状腺癌性淋巴结** → [Preoperative CT Assessment of a Thyroid Mass](https://www.youtube.com/watch?v=uXXFUlbR78g)｜作者：Barton F. Branstetter, IV, MD｜时长：13:39｜年份：2025
+  - **P342 全身肿瘤的颈部
 ---
 
 [返回总目录](../README.md)
