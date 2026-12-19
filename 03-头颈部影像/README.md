@@ -250,6 +250,117 @@
 | 374 | 头颈部窦组织细胞增生症（Rosai-Dorfman）（H. Ric Harnsberger, MD） | [Cervical Lymph Nodes and Head & Neck Lymphoma](http://www.youtube.com/watch?v=bW7R3chDPu4) + [The Radiology Assistant: Cervical Nodes](https://radiologyassistant.nl/head-neck/cervical-node-mapping/cervical-node-map) | APDR (Dr. C. Douglas Phillips) / Radiology Assistant | 59:55 / 2020–2022 |
 | 376 | 头颈部纤维瘤病（Patricia A. Hudgins, MD, FACD） | [Imaging of Benign Solid Neck Masses, Part 2 of 3](http://www.youtube.com/watch?v=x7deTVaGA_A) + [The Radiology Assistant: Suprahyoid Neck](https://radiologyassistant.nl/head-neck/infrahyoid-neck/Suprahyoid-neck-MR-Pathology) | Barton Branstetter / Radiology Assistant | 16:02 / 2021–2026 |
 
+## 第 14 部分 口腔
+
+| 页码 | 图书目录（原书作者） | 英文精准检索词（前沿标准） | YouTube 实时直达 | 推荐权威频道 / 外部站 | 视频作者 · 时长 · 链接 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 382 | 口腔概述 *(H. Ric Harnsberger, MD)* | oral cavity anatomy imaging radiology lecture | [YT检索](https://www.youtube.com/results?search_query=oral+cavity+anatomy+imaging+radiology+lecture) | ASHNR / Navigating Radiology | `[待核验]` |
+
+### 假性病变
+
+| 页码 | 图书目录（原书作者） | 英文精准检索词（前沿标准） | YouTube 实时直达 | 推荐权威频道 / 外部站 | 视频作者 · 时长 · 链接 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 388 | 舌下神经运动支去神经支配 *(Richard H. Wiggins, III, MD, CIIP, FSIIM)* | hypoglossal nerve denervation tongue MRI | [YT检索](https://www.youtube.com/results?search_query=hypoglossal+nerve+denervation+tongue+MRI) | Learning Neuroradiology / Radiopaedia | `[待核验]` |
+
+### 先天性疾病
+
+| 页码 | 图书目录（原书作者） | 英文精准检索词（前沿标准） | YouTube 实时直达 | 推荐权威频道 / 外部站 | 视频作者 · 时长 · 链接 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 390 | 颌下间隙副涎腺组织 *(Daniel E. Meltzer, MD)* | accessory salivary tissue mylohyoid boutonniere radiology | [YT检索](https://www.youtube.com/results?search_query=mylohyoid+boutonniere+accessory+salivary+radiology) | Radiopaedia(外站) | `[待核验]` |
+| 392 | 口腔皮样囊肿和表皮样囊肿 *(Daniel E. Meltzer, MD)* | oral cavity dermoid epidermoid cyst MRI | [YT检索](https://www.youtube.com/results?search_query=oral+cavity+dermoid+epidermoid+cyst+MRI) | Learning Neuroradiology / Radiopaedia | `[待核验]` |
+| 396 | 口腔淋巴管畸形 *(Bronwyn E. Hamilton, MD)* | oral cavity lymphatic malformation ISSVA imaging | [YT检索](https://www.youtube.com/results?search_query=oral+cavity+lymphatic+malformation+imaging) | ASHNR / Radiopaedia | `[待核验]` |
+| 398 | 舌异位甲状腺 *(Daniel E. Meltzer, MD)* | lingual thyroid radiology CT MRI | [YT检索](https://www.youtube.com/results?search_query=lingual+thyroid+radiology+CT+MRI) | Radiopaedia / Navigating Radiology | `[待核验]` |
+
+### 感染性和炎性疾病
+
+| 页码 | 图书目录（原书作者） | 英文精准检索词（前沿标准） | YouTube 实时直达 | 推荐权威频道 / 外部站 | 视频作者 · 时长 · 链接 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 400 | 舌下囊肿 *(Richard H. Wiggins, III, MD, CIIP, FSIIM)* | plunging ranula simple ranula imaging | [YT检索](https://www.youtube.com/results?search_query=plunging+ranula+imaging+radiology) | Learning Neuroradiology / ASHNR | `[待核验]` |
+| 404 | 口腔涎腺囊肿 *(Richard H. Wiggins, III, MD, CIIP, FSIIM)* | oral cavity sialocele mucocele radiology | [YT检索](https://www.youtube.com/results?search_query=oral+cavity+sialocele+mucocele+radiology) | Radiopaedia(外站) | `[待核验]` |
+| 406 | 颌下腺涎腺炎 *(Richard H. Wiggins, III, MD, CIIP, FSIIM)* | submandibular sialadenitis sialolithiasis CT MRI | [YT检索](https://www.youtube.com/results?search_query=submandibular+sialadenitis+sialolithiasis+CT) | Navigating Radiology / Radiopaedia | `[待核验]` |
+| 408 | 口腔脓肿 *(Richard H. Wiggins, III, MD, CIIP, FSIIM)* | oral cavity abscess Ludwig angina CT radiology | [YT检索](https://www.youtube.com/results?search_query=Ludwig+angina+oral+cavity+abscess+CT+radiology) | Navigating Radiology / RSNA | `[待核验]` |
+
+### 良性肿瘤
+
+| 页码 | 图书目录（原书作者） | 英文精准检索词（前沿标准） | YouTube 实时直达 | 推荐权威频道 / 外部站 | 视频作者 · 时长 · 链接 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 412 | 颌下腺良性混合瘤 *(Bronwyn E. Hamilton, MD)* | submandibular gland pleomorphic adenoma MRI | [YT检索](https://www.youtube.com/results?search_query=submandibular+gland+pleomorphic+adenoma+MRI) | ASHNR / Radiopaedia | `[待核验]` |
+| 414 | 腭良性混合瘤 *(Bronwyn E. Hamilton, MD)* | palate minor salivary pleomorphic adenoma imaging | [YT检索](https://www.youtube.com/results?search_query=palate+pleomorphic+adenoma+imaging+MRI) | Radiopaedia(外站) | `[待核验]` |
+
+### 恶性肿瘤
+
+| 页码 | 图书目录（原书作者） | 英文精准检索词（前沿标准） | YouTube 实时直达 | 推荐权威频道 / 外部站 | 视频作者 · 时长 · 链接 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 416 | 舌下腺癌 *(Bronwyn E. Hamilton, MD)* | sublingual gland carcinoma imaging MRI | [YT检索](https://www.youtube.com/results?search_query=sublingual+gland+carcinoma+imaging+MRI) | ASHNR / Radiopaedia(外站) | `[待核验]` |
+| 418 | 颌下腺癌 *(Bronwyn E. Hamilton, MD)* | submandibular gland malignancy adenoid cystic imaging | [YT检索](https://www.youtube.com/results?search_query=submandibular+gland+malignancy+imaging) | ASHNR / Learning Neuroradiology | `[待核验]` |
+| 420 | 口腔小涎腺恶性肿瘤 *(Bronwyn E. Hamilton, MD)* | oral cavity minor salivary gland malignancy MRI | [YT检索](https://www.youtube.com/results?search_query=oral+cavity+minor+salivary+gland+malignancy+MRI) | ASHNR / RadioGraphics(外站) | `[待核验]` |
+| 422 | 颌下间隙淋巴结非霍奇金淋巴瘤 *(Bronwyn E. Hamilton, MD)* | submandibular space nodal lymphoma imaging | [YT检索](https://www.youtube.com/results?search_query=submandibular+space+nodal+lymphoma+imaging) | Radiopaedia / ASHNR | `[待核验]` |
+| 424 | 颌下间隙鳞状细胞癌淋巴结转移 *(Bronwyn E. Hamilton, MD)* | level IB squamous cell carcinoma nodal metastasis CT | [YT检索](https://www.youtube.com/results?search_query=level+IB+squamous+cell+carcinoma+nodal+metastasis+CT) | ASHNR / Navigating Radiology | `[待核验]` |
+
+---
+
+## 第 15 部分 下颌骨-上颌骨及颞下颌关节
+
+| 页码 | 图书目录（原书作者） | 英文精准检索词（前沿标准） | YouTube 实时直达 | 推荐权威频道 / 外部站 | 视频作者 · 时长 · 链接 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 428 | 下颌骨-上颌骨及颞下颌关节概述 *(Kristine M. Mosier, DMD, PHD)* | mandible maxilla TMJ anatomy imaging lecture | [YT检索](https://www.youtube.com/results?search_query=mandible+maxilla+TMJ+imaging+radiology+lecture) | ASHNR / RSNA | `[待核验]` |
+
+### 先天性疾病
+
+| 页码 | 图书目录（原书作者） | 英文精准检索词（前沿标准） | YouTube 实时直达 | 推荐权威频道 / 外部站 | 视频作者 · 时长 · 链接 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 434 | 上颌正中孤立中切牙 *(Bernadette L. Koch, MD)* | solitary median maxillary central incisor SMMCI radiology | [YT检索](https://www.youtube.com/results?search_query=solitary+median+maxillary+central+incisor+radiology) | Radiopaedia / ASPNR(外站) | `[待核验]` |
+
+### 非肿瘤性囊肿
+
+| 页码 | 图书目录（原书作者） | 英文精准检索词（前沿标准） | YouTube 实时直达 | 推荐权威频道 / 外部站 | 视频作者 · 时长 · 链接 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 436 | 鼻唇囊肿 *(Kristine M. Mosier, DMD, PHD)* | nasolabial cyst CT MRI radiology | [YT检索](https://www.youtube.com/results?search_query=nasolabial+cyst+CT+MRI+radiology) | Radiopaedia / Learning Neuroradiology | `[待核验]` |
+| 438 | 根尖周囊肿（牙源） *(Kristine M. Mosier, DMD, PHD; Bernadette L. Koch, MD)* | periapical radicular cyst jaw radiology | [YT检索](https://www.youtube.com/results?search_query=periapical+radicular+cyst+jaw+radiology) | ASHNR / Radiopaedia | `[待核验]` |
+| 440 | 含牙囊肿 *(Kristine M. Mosier, DMD, PHD)* | dentigerous cyst mandible radiology CT | [YT检索](https://www.youtube.com/results?search_query=dentigerous+cyst+mandible+radiology+CT) | Radiopaedia / Learning Neuroradiology | `[待核验]` |
+| 442 | 单纯性骨囊肿（外伤性） *(Kristine M. Mosier, DMD, PHD)* | simple traumatic bone cyst mandible radiology | [YT检索](https://www.youtube.com/results?search_query=simple+traumatic+bone+cyst+mandible+radiology) | Radiopaedia(外站) | `[待核验]` |
+| 444 | 鼻腭管囊肿 *(Kristine M. Mosier, DMD, PHD)* | nasopalatine duct cyst incisive canal CT | [YT检索](https://www.youtube.com/results?search_query=nasopalatine+duct+cyst+radiology+CT) | Radiopaedia / Navigating Radiology | `[待核验]` |
+
+### 感染性和炎性疾病
+
+| 页码 | 图书目录（原书作者） | 英文精准检索词（前沿标准） | YouTube 实时直达 | 推荐权威频道 / 外部站 | 视频作者 · 时长 · 链接 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 446 | 青少年特发性颞下颌关节炎 *(Bernadette L. Koch, MD)* | juvenile idiopathic arthritis TMJ MRI | [YT检索](https://www.youtube.com/results?search_query=juvenile+idiopathic+arthritis+TMJ+MRI) | ASPNR / RadioGraphics(外站) | `[待核验]` |
+| 448 | 下颌骨-上颌骨骨髓炎 *(Philip R. Chapman, MD)* | mandible maxilla osteomyelitis CT MRI radiology | [YT检索](https://www.youtube.com/results?search_query=mandible+osteomyelitis+CT+MRI+radiology) | ASHNR / Radiopaedia | `[待核验]` |
+
+### 肿瘤样病变
+
+| 页码 | 图书目录（原书作者） | 英文精准检索词（前沿标准） | YouTube 实时直达 | 推荐权威频道 / 外部站 | 视频作者 · 时长 · 链接 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 450 | 颞下颌关节焦磷酸钙结晶沉积症 *(Kristine M. Mosier, DMD, PHD)* | CPPD tophaceous pseudogout TMJ radiology | [YT检索](https://www.youtube.com/results?search_query=CPPD+pseudogout+TMJ+radiology) | Radiopaedia / AJNR(外站) | `[待核验]` |
+| 452 | 颞下颌关节色素沉着绒毛结节性滑膜炎 *(Kristine M. Mosier, DMD, PHD)* | PVNS tenosynovial giant cell tumor TMJ MRI | [YT检索](https://www.youtube.com/results?search_query=PVNS+tenosynovial+giant+cell+tumor+TMJ+MRI) | ASHNR / Radiopaedia | `[待核验]` |
+| 454 | 颞下颌关节滑膜软骨瘤病 *(Kristine M. Mosier, DMD, PHD)* | synovial chondromatosis TMJ MRI CT | [YT检索](https://www.youtube.com/results?search_query=synovial+chondromatosis+TMJ+MRI+CT) | Radiopaedia / ASHNR | `[待核验]` |
+| 456 | 下颌骨-上颌骨中心性巨细胞肉芽肿 *(Kristine M. Mosier, DMD, PHD)* | central giant cell granuloma jaw radiology | [YT检索](https://www.youtube.com/results?search_query=central+giant+cell+granuloma+jaw+radiology) | Radiopaedia(外站) | `[待核验]` |
+
+### 良性和恶性肿瘤
+
+| 页码 | 图书目录（原书作者） | 英文精准检索词（前沿标准） | YouTube 实时直达 | 推荐权威频道 / 外部站 | 视频作者 · 时长 · 链接 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 458 | 造釉细胞瘤 *(Kristine M. Mosier, DMD, PHD)* | ameloblastoma mandible CT MRI WHO 5th | [YT检索](https://www.youtube.com/results?search_query=ameloblastoma+mandible+CT+MRI+radiology) | Learning Neuroradiology / ASHNR | `[待核验]` |
+| 462 | 牙源性角化囊性瘤（牙源性角化囊肿） *(Kristine M. Mosier, DMD, PHD)* | odontogenic keratocyst OKC mandible radiology | [YT检索](https://www.youtube.com/results?search_query=odontogenic+keratocyst+OKC+radiology) | ASHNR / Radiopaedia | `[待核验]` |
+| 466 | 下颌骨-上颌骨骨肉瘤 *(Kristine M. Mosier, DMD, PHD)* | jaw mandible maxilla osteosarcoma imaging | [YT检索](https://www.youtube.com/results?search_query=mandible+maxilla+osteosarcoma+imaging) | Radiopaedia / RSNA | `[待核验]` |
+
+### 治疗相关性疾病
+
+| 页码 | 图书目录（原书作者） | 英文精准检索词（前沿标准） | YouTube 实时直达 | 推荐权威频道 / 外部站 | 视频作者 · 时长 · 链接 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 468 | 下颌骨-上颌骨放射性骨坏死 *(Patricia A. Hudgins, MD, FACD)* | mandible osteoradionecrosis ORN CT MRI | [YT检索](https://www.youtube.com/results?search_query=mandible+osteoradionecrosis+ORN+CT+MRI) | ASHNR / RadioGraphics | `[待核验]` |
+| 472 | 下颌骨-上颌骨骨坏死 *(Patricia A. Hudgins, MD, FACD)* | MRONJ medication related osteonecrosis jaw radiology | [YT检索](https://www.youtube.com/results?search_query=MRONJ+osteonecrosis+jaw+radiology) | ASHNR / Radiopaedia | `[待核验]` |
+
+---
+
+## 第 16 部分 鳞状细胞癌简介与概述
+
+| 页码 | 图书目录（原书作者） | 英文精准检索词（前沿标准） | YouTube 实时直达 | 推荐权威频道 / 外部站 | 视频作者 · 时长 · 链接 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 476 | 鳞状细胞癌概述 *(Patricia A. Hudgins, MD, FACD)* | head and neck squamous cell carcinoma AJCC 8th imaging | [YT检索](https://www.youtube.com/results?search_query=head+and+neck+squamous+cell+carcinoma+AJCC+8th+imaging) | ASHNR / RSNA | `[待核验]` |
+
+---
 ---
 
 [返回总目录](../README.md)
