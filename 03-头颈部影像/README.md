@@ -1163,7 +1163,7 @@
 | 膜迷路积水 MRI（Endolymphatic Hydrops MRI） | [Flenimagenes Webinar 2021: Endolymphatic Hydrops](https://www.youtube.com/watch?v=_66v_Jq0a3U) | Fleni Imagenes / Romina Goñi、Alfredo Lafue | 2021 | 专科研讨会；延迟增强内耳 MRI 用于特定临床问题的辅助评估，主要在有相应序列与经验的中心开展。膜迷路积水并不等同于梅尼埃病，不能脱离临床标准诊断；授课语言未核实。参考：[国际专家共识（2022）](https://pubmed.ncbi.nlm.nih.gov/35574547/)；[授课者相关影像论文（2024）](https://repositorio.fleni.org.ar/handle/123456789/1335) |
 | 高分辨率 MR 神经成像（MR Neurography，MRN） | [GE MR Clinical Webinar: MR Neurography of the Brachial Plexus – Darryl Sneag, MD](https://www.youtube.com/watch?v=i72PIJhQLcs) | GE HealthCare / Darryl Sneag | 2022 | 专科医师讲授的厂商临床研讨会，涉及臂丛病变专用 MRI、适应证及深度学习图像重建示例。MRI 适应证以独立指南为准：[ACR Plexopathy](https://acsearch.acr.org/docs/69487/Narrative/)。深度学习重建属于设备功能，不等同于 AI 自动诊断。 |
 
-> 本专题不将 FAPI PET、影像组学预测模型、研究性 AI 自动分期等尚未成为普遍确立的临床诊断标准的技术列为常规教学。视频检索确认公开标题与原始地址，未逐一完整播放；具体参数与临床使用必须结合现行指南、设备条件、患者适应证及安全规范。
+> 本专题不将 FAPI PET、影像组学预测模型、研究性 AI 自动分期等尚未成为普遍确立的临床诊断标准的技术列为常规教学。视频检索确认公开标题与原始地址；具体参数与临床使用必须结合现行指南、设备条件、患者适应证及安全规范。
 
 > 教学资源用于专业学习；正式分期、结构化报告和临床检查选择须以适用的现行指南及实际病例为准。
 
