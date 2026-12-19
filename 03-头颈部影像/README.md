@@ -173,7 +173,7 @@
   - **P276 儿童会厌炎** → [Radiological anatomy of Larynx and Hypopharynx](https://www.youtube.com/watch?v=OPYRXLAI7hE)｜作者：Dr. Kajari Bhattacharya｜时长：1:04:37｜年份：2022
   - **P277 声门上炎** → [Radiological anatomy of Larynx and Hypopharynx](https://www.youtube.com/watch?v=OPYRXLAI7hE)｜作者：Dr. Kajari Bhattacharya｜时长：1:04:37｜年份：2022
 - **创伤性疾病**
-  - **P278 喉部创伤** → [Larynx Anatomy for Staging Squamous Cell Carcinoma, Part 1](https://www.youtube.com/watch?v=0-4q_xBXbxg)｜作者：Barton F. Branstetter, IV, MD｜时长：16:18｜年份：2024
+  - **P278 喉部创伤** → 解剖关联视频（非创伤专课）：[Larynx Anatomy for Staging Squamous Cell Carcinoma, Part 1](https://www.youtube.com/watch?v=0-4q_xBXbxg)｜作者：Barton F. Branstetter, IV, MD｜时长：16:18｜年份：2024；**优先学习**：[喉部创伤 CT 专题](https://www.youtube.com/watch?v=RPAONR3zObU)（Radiologia Cabeça e Pescoço，2026）
 - **良性和恶性肿瘤**
   - **P282 婴幼儿上呼吸道血管瘤** → [ISSVA Classification & Glossary for Vascular Anomalies (2025)](https://www.issva.org/classification)｜来源：ISSVA 官网（外部权威标准）｜形式：开放分类｜年份：2025
   - **P284 喉软骨肉瘤** → [Larynx Anatomy for Staging Squamous Cell Carcinoma, Part 2](https://www.youtube.com/watch?v=C9QQR82R-Iw)｜作者：Barton F. Branstetter, IV, MD｜时长：14:20｜年份：2024
@@ -280,7 +280,7 @@
 
 ### 良性肿瘤
 - **412 颌下腺良性混合瘤**（*Bronwyn E. Hamilton, MD*）
-  - 🎥 视频：[Radiological anatomy of Oral Cavity (Tongue/Buccal Mucosa) - Dr Nivedita Chakraborty](http://www.youtube.com/watch?v=OzZ6AUmpxU0) | 👤 作者/频道：TMC PG TEACHING PROGRAM- MODERATOR DR POONAM JOSHI | ⏱ 时长：`52:38` | 📅 发布：`2026-02`
+  - 🎥 解剖关联视频：[Radiological anatomy of Oral Cavity (Tongue/Buccal Mucosa) - Dr Nivedita Chakraborty](http://www.youtube.com/watch?v=OzZ6AUmpxU0) | 👤 作者/频道：TMC PG TEACHING PROGRAM- MODERATOR DR POONAM JOSHI | ⏱ 时长：`52:38` | 📅 发布：`2026-02`；**优先学习**：[Salivary Gland Neoplasms](https://www.youtube.com/watch?v=pKBY9NSBCGE)（Nicholas A. Koontz，2020）
 - **414 腭良性混合瘤**（*Bronwyn E. Hamilton, MD*）
   - 🎥 视频：[Imaging Anatomy of the Oral Cavity... made Easy（46:58 硬腭专题）](http://www.youtube.com/watch?v=C1dnovyfVoc) | 👤 作者/频道：The Neuroradiologist | ⏱ 时长：`55:30` | 📅 发布：`2025-08`
 
@@ -290,7 +290,7 @@
 - **418 颌下腺癌**（*Bronwyn E. Hamilton, MD*）
   - 🎥 视频：[ORAL CAVITY IMAGING | DR AMIT JANU](http://www.youtube.com/watch?v=VhKAYKzX5F8) | 👤 作者/频道：Indian Radiologist | ⏱ 时长：`26:53` | 📅 发布：`2024-07`
 - **420 口腔小涎腺恶性肿瘤**（*Bronwyn E. Hamilton, MD*）
-  - 🎥 视频：[Radiological anatomy of Oral Cavity (Tongue/Buccal Mucosa) - Dr Nivedita Chakraborty](http://www.youtube.com/watch?v=OzZ6AUmpxU0) | 👤 作者/频道：TMC PG TEACHING PROGRAM- MODERATOR DR POONAM JOSHI | ⏱ 时长：`52:38` | 📅 发布：`2026-02`
+  - 🎥 解剖关联视频：[Radiological anatomy of Oral Cavity (Tongue/Buccal Mucosa) - Dr Nivedita Chakraborty](http://www.youtube.com/watch?v=OzZ6AUmpxU0) | 👤 作者/频道：TMC PG TEACHING PROGRAM- MODERATOR DR POONAM JOSHI | ⏱ 时长：`52:38` | 📅 发布：`2026-02`；**优先学习**：[Salivary Gland Neoplasms](https://www.youtube.com/watch?v=pKBY9NSBCGE)（Nicholas A. Koontz，2020）
 - **422 颌下间隙淋巴结非霍奇金淋巴瘤**（*Bronwyn E. Hamilton, MD*）
   - 🎥 视频：[Imaging of Cervical lymphnodes](http://www.youtube.com/watch?v=kUczMMPC4SI) | 👤 作者/频道：Radiology Video - radiology made esay | ⏱ 时长：`33:25` | 📅 发布：`2022-01`
 - **424 颌下间隙鳞状细胞癌淋巴结转移**（*Bronwyn E. Hamilton, MD*）
@@ -753,7 +753,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1020 | 外耳道骨瘤 | [Temporal Bone Pathology 1: Intro and External Auditory Canal](http://www.youtube.com/watch?v=v_ePOlV2NW8) | Barton Branstetter (ENT Imaging Lectures) | 14:16 | 2020 |
 | 1022 | 外耳道外生骨疣 | [Temporal Bone Pathology 1: Intro and External Auditory Canal](http://www.youtube.com/watch?v=v_ePOlV2NW8) | Barton Branstetter (ENT Imaging Lectures) | 14:16 | 2020 |
-| 1024 | 外耳道鳞状细胞癌 | [Temporal Bone Anatomy on CT Imaging w/ Dr. David Yousem](http://www.youtube.com/watch?v=tQOUyFNRFwY) | Dr. David Yousem / Medality | 12:25 | 2021 |
+| 1024 | 外耳道鳞状细胞癌 | 解剖关联：[Temporal Bone Anatomy on CT Imaging w/ Dr. David Yousem](http://www.youtube.com/watch?v=tQOUyFNRFwY)；病例补充：[External auditory canal squamous cell carcinoma](https://www.youtube.com/watch?v=z1ODs0NKRAM)（Radiology Case Videos，2017） | Dr. David Yousem / Medality | 12:25 | 2021 |
 
 ### 中耳-乳突
 
@@ -787,7 +787,7 @@
 | 1064 | 鼓室球副神经节瘤 | [Glomus Tympanicum: What Radiologists MUST Know!](http://www.youtube.com/watch?v=u8Ilc6L8iTI) | Dr. Martin: Head and Neck Radiology | 03:01 | 2025 |
 | 1068 | 颞骨脑膜瘤 | [The Tegmen](http://www.youtube.com/watch?v=b4yT5ldKVik) | Barton Branstetter (ENT Imaging Lectures) | 13:44 | 2025 |
 | 1072 | 中耳神经鞘瘤 | [Temporal Bone Pathology 5: Facial Nerve](http://www.youtube.com/watch?v=gciB1woqcGQ) | Barton Branstetter (ENT Imaging Lectures) | 28:01 | 2020 |
-| 1074 | 中耳腺瘤 | [Glomus Tumour \| Paraganglioma \| Middle Ear Tumour](http://www.youtube.com/watch?v=QGYtAg0o__g) | Dr. Kanishk Mehta - ENT Lectures | 18:28 | 2026 |
+| 1074 | 中耳腺瘤 | **优先阅读**：[Middle Ear Adenoma: A Challenging Diagnosis（AJNR 开放全文）](https://pmc.ncbi.nlm.nih.gov/articles/PMC7051609/)；仅供鉴别（非中耳腺瘤教学）：[Glomus Tumour \| Paraganglioma \| Middle Ear Tumour](http://www.youtube.com/watch?v=QGYtAg0o__g) | Dr. Kanishk Mehta - ENT Lectures | 18:28 | 2026 |
 | 1076 | 颞骨横纹肌肉瘤 | [Peds Sarcoma - Rhabdomyosarcoma](http://www.youtube.com/watch?v=r2JqnisHV34) | Rad Onc Talks | 1:20:52 | 2025 |
 
 #### 其他
@@ -947,7 +947,7 @@
 | 1226 | 婴幼儿血管瘤并发 PHACES 综合征 | [Vascular Malformations of the Head and Neck](http://www.youtube.com/watch?v=d6sFIsefSdk) | Jesse Jones, MD & Anthony Morlandt, MD / UAB Medicine | 15:56 | 2024 |
 | 1228 | 桥小脑角-内耳道脑膜瘤 | [CP Angle tumors- Schwannoma -Meningioma](http://www.youtube.com/watch?v=9-QpPx7QXx8) | Shades of Radiology | 02:26 | 2019 |
 | 1232 | 桥小脑角-内耳道面神经鞘瘤 | [Temporal Bone Pathology 5: Facial Nerve](http://www.youtube.com/watch?v=gciB1woqcGQ) | Barton Branstetter (ENT Imaging Lectures) | 28:01 | 2020 |
-| 1234 | 桥小脑角-内耳道转移瘤 | [Leptomeningeal Metastases \| CNS radiology](http://www.youtube.com/watch?v=pXPtC1KcP_E) | Radiology Everywhere | 00:58 | 2022 |
+| 1234 | 桥小脑角-内耳道转移瘤 | **优先阅读**：[桥小脑角/内耳道神经鞘瘤与转移瘤的 MRI 鉴别（开放全文）](https://pmc.ncbi.nlm.nih.gov/articles/PMC9796724/)；关联短课：[Leptomeningeal Metastases \| CNS radiology](http://www.youtube.com/watch?v=pXPtC1KcP_E) | Radiology Everywhere | 00:58 | 2022 |
 
 ### 血管性疾病
 
@@ -1032,7 +1032,7 @@
 
 ## 第 30 部分 头颈部肿瘤分期与标准化报告
 
-**分期版本提醒**：旧视频适用于学习影像解剖、病变蔓延和读片方法，但不可直接照搬其分期规则。AJCC Version 9 按病种逐步替代第 8 版，2026 年 HPV 相关口咽癌等已更新；临床分期以 [AJCC 2026 当前分期表](https://www.facs.org/media/c5ik5tkr/ajcc-current-staging-system-2026.pdf) 和 [AJCC Version 9 官方页面](https://www.facs.org/quality-programs/cancer-programs/american-joint-committee-on-cancer/version-9/) 为准。iENE 的影像描述、病理 ENE 和正式 N 分期不应混为一谈。
+**分期版本提醒**：旧视频适用于学习影像解剖、病变蔓延和读片方法，但不可直接照搬其分期规则。AJCC Version 9 按病种逐步替代第 8 版，鼻咽癌自 2025 年、唾液腺癌和 HPV 相关口咽癌自 2026 年起采用 Version 9；其他部位须按 AJCC 对应病种的现行版本执行；临床分期以 [AJCC 2026 当前分期表](https://www.facs.org/media/c5ik5tkr/ajcc-current-staging-system-2026.pdf) 和 [AJCC Version 9 官方页面](https://www.facs.org/quality-programs/cancer-programs/american-joint-committee-on-cancer/version-9/) 为准。iENE 的影像描述、病理 ENE 和正式 N 分期不应混为一谈。
 
 **报告依据**：[ACR 头颈部肿瘤分期及治疗后评估](https://acsearch.acr.org/docs/3193973/Narrative/)；[ACR NI-RADS MRI v2025 与 CT/PET 资料](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/NI-RADS)。
 
@@ -1041,7 +1041,7 @@
 | 鼻咽癌分期 | [Nasopharyngeal Cancer Staging in 5 minutes](https://www.youtube.com/watch?v=85oVlb0Dn2Y) | LearnNeuroradiology / Katie Bailey | 2022 | 病例教学；旧分期规则须对照现行 AJCC |
 | 鼻咽癌 MRI 分期系统课 | [NASOPHARYNGEAL CARCINOMA IMAGING \| DR BARTON BRANSTETTER \| TUMOR STAGING](https://www.youtube.com/watch?v=52MVgH6LE0A) | Indian Radiologist / Barton Branstetter | 2020 | 解剖与侵犯范围评估 |
 | 口腔癌分期及 DOI | [Oral Cavity Cancer Staging in 5 minutes](https://www.youtube.com/watch?v=vyKhp1HuXQ4) | LearnNeuroradiology / Katie Bailey | 2022 | 口腔癌分期案例；具体 DOI 分期规则核对现行 AJCC |
-| HPV 相关口咽鳞癌 | [HPV-associated Oropharyngeal Squamous Cell Carcinoma](https://www.youtube.com/watch?v=KMfz8d1Bw5g) | Barton Branstetter | 2024 | 疾病特点及影像；2026 版 AJCC 更新见下方 |
+| HPV 相关口咽鳞癌 | [HPV-associated Oropharyngeal Squamous Cell Carcinoma](https://www.youtube.com/watch?v=KMfz8d1Bw5g) | Barton Branstetter | 2024 | 疾病特点及影像；2026 版 AJCC 更新见本节上方 |
 | 下咽癌分期 | [Complete Guide to Hypopharyngeal SCC Staging on CT](https://www.youtube.com/watch?v=DDaupMlV01g) | Radiologia Cabeça e Pescoço | 2023 | CT/MRI 分期 |
 | 鼻腔鼻窦恶性肿瘤 | [ERS Webinar Series 2022: Management of Malignancies of the Nose and Paranasal Sinuses](https://www.youtube.com/watch?v=ycuqZ9dCe1Y) | European Rhinologic Society | 2022 | 多学科课程，包含 Steve Connor 的影像专题 |
 | 唾液腺肿瘤（对应 P412、P420 等） | [Salivary Gland Neoplasms](https://www.youtube.com/watch?v=pKBY9NSBCGE) | Nicholas A. Koontz | 2020 | 腮腺、颌下腺、舌下腺和小唾液腺肿瘤影像与分期 |
@@ -1071,7 +1071,7 @@
 
 | 教学专题 | YouTube 视频原始地址 | 授课者 / 频道 | 年份 | 学习重点 |
 | :--- | :--- | :--- | :--- | :--- |
-| 头颈部常见疾病检查选择 | [Introduction to head & neck radiology](https://www.youtube.com/watch?v=F9kIFGi63cw) | Leicester Medical School Radiology | 2021 | 常见病与解剖入门，检查适宜性结合下方 ACR 原文 |
+| 头颈部常见疾病检查选择 | [Introduction to head & neck radiology](https://www.youtube.com/watch?v=F9kIFGi63cw) | Leicester Medical School Radiology | 2021 | 常见病与解剖入门，检查适宜性结合本节上方 ACR 原文 |
 | 颈部肿块超声 | [Sonographic Evaluation of Masses in the Neck](https://www.youtube.com/watch?v=8Y8Ynpe-Uf0) | Radiology Video - radiology made esay | 2020 | 颈部肿块超声分析 |
 | 声带麻痹与声音嘶哑 | [Vocal Cord Paralysis on CT and MRI? Radiology and ENT for Dysphonia](https://www.youtube.com/watch?v=xqLWbUSFCFo) | Radiologia Cabeça e Pescoço | 2020 | CT/MRI 征象 |
 | 听力下降（一） | [Temporal Bone Pathology 6: Hearing Loss Part 1](https://www.youtube.com/watch?v=BGOVjd31SIE) | Barton Branstetter | 2020 | 关联教学视频 |
