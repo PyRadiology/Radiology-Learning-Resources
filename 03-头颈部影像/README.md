@@ -958,5 +958,199 @@
 | 1242 | 桥小脑角-内耳道动脉瘤 | [Temporal Bone Pathology 2: Cerebellopontine Angle](http://www.youtube.com/watch?v=64L1lVOGqQ0) | Barton Branstetter (ENT Imaging Lectures) | 26:44 | 2020 |
 | 1244 | 桥小脑角-内耳道表面铁沉积症 | [Iron in Mind: Unlocking Superficial Siderosis through Quantitative MRI](http://www.youtube.com/watch?v=yRYpWMIzHoY) | Susannah Krzyzanowski / Superficial Siderosis Research Alliance | 45:06 | 2025 |
 
+
+---
+
+# 欧美放射学培训大纲补充教学专题（第 27～34 部分）
+
+> 对照 ESR 2025 Level I/II、ESR 2024 Level III、ABR 2024 神经放射学亚专科考试大纲和 ACR 适宜性标准，补充原书目录之外的检查技术、临床适应证、分期、功能影像与鉴别诊断。原第 1～26 部分保留；新增资源以检索到的 YouTube 原始 watch 播放地址为主。课程发布日期按公开页面信息；地区限制、作者撤下视频或登录要求可能变化，未逐部完整播放验证。
+
+---
+
+## 第 27 部分 头颈部影像检查技术
+
+技术教学仅供学习；设备操作视频不代表通用标准方案。检查范围、增强与扫描参数应根据临床问题、患者情况、设备性能、辐射剂量和当地规范确定。参照 [ESR Level I–II 2025](https://www.myesr.org/app/uploads/2025/02/ESR_2025_European_Training_Curriculum_Level_I_II.pdf#page=28)。
+
+| 教学专题 | YouTube 视频原始地址 | 授课者 / 频道 | 年份 | 学习重点 |
+| :--- | :--- | :--- | :--- | :--- |
+| 颈部 CT 阅片方法 | [Head & Neck \| A guide to CT Neck \| Dr Davina Pawaroo](https://www.youtube.com/watch?v=P_1M6D0Q3Vk) | AOT ENT Education | 2021 | 颈部 CT 解剖及系统阅片 |
+| 增强 CT 扫描技术 | [CECT Neck CT Scan (Plain + Contrast) on Siemens SOMATOM CT Scanner](https://www.youtube.com/watch?v=BQIi4vTzkKQ) | radiographic Gyan | 2026 | 设备操作示范；扫描参数需按适应证、设备及本地规范调整，并非所有病例均需平扫加增强 |
+| 头颈部 MRI 基础 | [MRI of the Head & Neck](https://www.youtube.com/watch?v=I2AlgRrZ-Ow) | ENT Masterclass | 2019 | MRI 应用与阅片 |
+| CT、MRI 系统阅片 | [Head & Neck radiology tips for trainees with Dan Gewolb and Tabby Kennedy](https://www.youtube.com/watch?v=uUeZ34fYIsM) | Radiology Channel | 2024 | 住院医师阅片经验 |
+| DWI、ADC 基础 | [DWI vs ADC MRI sequences: EXPLAINED](https://www.youtube.com/watch?v=GwCRBQt2WdM) | Radiology Tutorials | 2022 | 弥散序列原理及区别 |
+| 头颈部肿瘤弥散与灌注 | [Imaging as a Prognostic Tool – MR Diffusion and Perfusion](https://www.youtube.com/watch?v=J93py2_xZI4) | American Head and Neck Society | 2014 | 功能 MRI 的临床应用；研究结论需结合现行证据 |
+| MRI 伪影 | [MRI Artifacts](https://www.youtube.com/watch?v=aMcxCptPjbw) | MGH Martinos Center | 2020 | 运动、磁敏感等伪影基础，非头颈专用课程 |
+| CT 金属伪影 | [METAL ARTIFACTS - HOW TO IDENTIFY THEM ON A CT SCAN?](https://www.youtube.com/watch?v=y5EEt26yXLQ) | Você Radiologista | 2022 | 金属伪影识别；通用技术课 |
+| CT 参数及剂量 | [e-Radiology Learning \| CT Scan Parameters](https://www.youtube.com/watch?v=T7L-9-fh49s) | Johns Hopkins Medicine | 2012 | 扫描参数、辐射剂量及图像质量；设备参数以现行规范为准 |
+| 颞骨 HRCT 定位与扫描 | [Temporal Bones CT scan Protocol, Positioning & Planning](https://www.youtube.com/watch?v=4dKzh4O2EYY) | MRI & CT Scan Tech | 2021 | 薄层扫描、重建及定位示范 |
+| 内耳道高分辨率 MRI | [How to Plan an IAC/IAM MRI Protocol – EASY Step-by-Step Guide](https://www.youtube.com/watch?v=pGeLEc6XmI4) | Corsmed | 2026 | 内耳道 MRI 定位、3D 高分辨率序列及参数示范 |
+| 3D bSSFP（CISS/FIESTA） | [MRI of Internal Auditory Canal (IAC/IAM) with 3D bSSFP Explained in 2 min](https://www.youtube.com/watch?v=5kssv7_KwTU) | Corsmed | 2025 | 序列补充短课 |
+| 鼻窦 CT 术前解剖 | [CT of Paranasal Sinus Anatomy](https://www.youtube.com/watch?v=PEBKceX4HCg) | Michigan Medicine | 2025 | FESS 相关解剖 |
+| 鼻窦 CT 术前报告 | [Sinus CT reporting: time to FESS up! with Lea Alhilali](https://www.youtube.com/watch?v=wUivSfJal10) | Radiology Channel | 2025 | 外科所需的鼻窦 CT 报告 |
+| 口腔颌面部 CBCT 阅片 | [How to Read & Interpret CBCT Scans](https://www.youtube.com/watch?v=Nw26IT-Equc) | Henry Schein Dental | 2023 | 口腔颌面影像医师的系统阅片和病例示范 |
+| CBCT 基础与病例 | [CBCT Interpretation Crash Course for the New User with Dr. Peter Green](https://www.youtube.com/watch?v=fq-Xy_MJeMw) | Planmeca USA | 2020 | CBCT 图像分析 |
+| 颈部超声 | [Head & Neck \| Neck Ultrasound \| Dr Susan Wilde](https://www.youtube.com/watch?v=gAErYGJeAIA) | AOT ENT Education | 2021 | 甲状腺、颈部淋巴结、涎腺等超声评估 |
+
+---
+
+## 第 28 部分 脑神经、胸廓入口与臂丛影像
+
+关联原第 4、6、8、17、23、25、26 部分。胸廓出口、臂丛与脑神经可结合 [ACR Cranial Neuropathy](https://acsearch.acr.org/docs/69509/Narrative/)、[ACR Brachial Plexopathy](https://acsearch.acr.org/docs/69487/Narrative/) 和 [ACR Thoracic Outlet Syndrome](https://acsearch.acr.org/docs/3083061/Narrative/) 学习。
+
+| 教学专题 | YouTube 视频原始地址 | 授课者 / 频道 | 年份 | 学习重点 |
+| :--- | :--- | :--- | :--- | :--- |
+| Ⅰ～Ⅻ对脑神经 MRI 解剖 | [Cranial Nerve Anatomy on MRI](https://www.youtube.com/watch?v=Id5JWZq5W6o) | CaseStacks / Tom West | 2021 | 关联教学视频：系统识别全部脑神经 |
+| 后颅底及第 IX～XII 对脑神经 | [CT & MRI of Posterior Skull Base – Cranial Nerves 9-12 & Jugular Foramen](https://www.youtube.com/watch?v=uoyvk5pZ0i0) | Michigan Medicine / Remy Lobo | 2025 | 颈静脉孔、脑神经及病变鉴别 |
+| 神经周围播散 | [Tips and Tricks on Head and Neck](https://www.youtube.com/watch?v=vG0aDdYyK88) | ARRS | 2024 | 综合课：神经周围播散评估等专题 |
+| 神经周围播散模拟病变 1 | [Mimics of Perineural Spread (Part 1)](https://www.youtube.com/watch?v=b6uDGxZGEzs) | Barton Branstetter | 2023 | 关联教学视频 |
+| 神经周围播散模拟病变 2 | [Mimics of Perineural Spread (Part 2)](https://www.youtube.com/watch?v=QlOBoNlBP5M) | Barton Branstetter | 2023 | 鉴别诊断进阶 |
+| 臂丛 MRI 1 | [Brachial Plexus MRI, Part 1](https://www.youtube.com/watch?v=UnjDE3kxxsE) | Barton Branstetter | 2020 | 臂丛影像基础 |
+| 臂丛 MRI 2 | [Brachial Plexus MRI, Part 2](https://www.youtube.com/watch?v=-FzP1DttCH8) | Barton Branstetter | 2020 | 臂丛影像进阶 |
+| 臂丛 MRI 扫描方案 | [How to Scan an MRI Brachial Plexus](https://www.youtube.com/watch?v=KVJvG6jjzNo) | Pulse Radiology | 2021 | 定位及扫描技术 |
+| 胸廓出口综合征 | [The Role of Diagnostic Imaging for Thoracic Outlet Syndrome Patients](https://www.youtube.com/watch?v=SptznkSv4xo) | TOS MRI / Scott Werden, MD | 2021 | 检查方法概述；结合 ACR 适宜性标准 |
+| 搏动性耳鸣 | [Imaging findings in Pulsatile Tinnitus](https://www.youtube.com/watch?v=PohijtU4Ekc) | LearnNeuroradiology / Katie Bailey | 2022 | 影像征象与鉴别 |
+| 搏动性耳鸣血管影像 | [Pulsatile Tinnitus: Updates in Pathogenesis, Diagnosis, Treatment](https://www.youtube.com/watch?v=Ha7wlw4DhmI) | Mount Sinai Neurosurgery | 2023 | 无创影像与血管造影的角色 |
+
+---
+
+## 第 29 部分 头颈部急诊影像
+
+关联原第 3、6、7、11、21、22、24、25 部分。急诊学习重点为气道、深间隙、血管及颅内/纵隔并发症；结合 [ACR Facial Trauma](https://acsearch.acr.org/docs/3179912/Narrative/)。
+
+| 教学专题 | YouTube 视频原始地址 | 授课者 / 频道 | 年份 | 学习重点 |
+| :--- | :--- | :--- | :--- | :--- |
+| 头颈急诊影像总论 | [Suresh Mukherji Emergency Head & Neck Radiology](https://www.youtube.com/watch?v=QkEb2_EFEaM) | Suresh Mukherji | 2022 | 急诊阅片总论 |
+| 深颈部感染与脓肿 | [MRI & CT of Deep Neck Infection](https://www.youtube.com/watch?v=flBigtRW1tA) | Michigan Medicine / Mohannad Ibrahim | 2025 | 感染蔓延路径及 CT/MRI 征象 |
+| 深颈感染并发症 | [Deep Neck Infections \| Clinical Medicine](https://www.youtube.com/watch?v=3_2wchaa940) | Ninja Nerd / Zach Murphy | 2026 | 临床补充：Ludwig 咽峡炎、Lemierre 综合征、气道受压及下行性纵隔炎；非纯影像课程 |
+| 喉部创伤（对应 P278） | [Laryngeal Trauma: Anatomical Differences and Practical Assessment on Computed Tomography](https://www.youtube.com/watch?v=RPAONR3zObU) | Radiologia Cabeça e Pescoço | 2026 | 喉软骨解剖及创伤 CT；优先于原肿瘤分期关联视频 |
+| 侵袭性真菌性鼻窦炎 | [Most Missed Cases: Invasive Fungal Sinusitis](https://www.youtube.com/watch?v=Tbz32_S3BSY) | UF Department of Radiology | 2022 | 急诊漏诊病例 |
+| 侵袭性真菌性鼻窦炎进阶 | [Deadly Fungi: Invasive Fungal Rhinosinusitis in the Head and Neck](https://www.youtube.com/watch?v=wCL_jUW5XPA) | RadioGraphics | 2024 | 期刊专题解读 |
+| 颈内动脉夹层 | [ICA Dissection](https://www.youtube.com/watch?v=UENNMqrXwEI) | CTisus | 2017 | CTA 病例补充 |
+| 头颈部异物 | [FOREIGN BODY (Fish Bone) in the TONGUE](https://www.youtube.com/watch?v=CkC-eO1ReYc) | Radiologia Werads | 2023 | 舌内鱼刺 CT 病例补充 |
+
+---
+
+## 第 30 部分 头颈部肿瘤分期与标准化报告
+
+**分期版本提醒**：旧视频适用于学习影像解剖、病变蔓延和读片方法，但不可直接照搬其分期规则。AJCC Version 9 按病种逐步替代第 8 版，2026 年 HPV 相关口咽癌等已更新；临床分期以 [AJCC 2026 当前分期表](https://www.facs.org/media/c5ik5tkr/ajcc-current-staging-system-2026.pdf) 和 [AJCC Version 9 官方页面](https://www.facs.org/quality-programs/cancer-programs/american-joint-committee-on-cancer/version-9/) 为准。iENE 的影像描述、病理 ENE 和正式 N 分期不应混为一谈。
+
+**报告依据**：[ACR 头颈部肿瘤分期及治疗后评估](https://acsearch.acr.org/docs/3193973/Narrative/)；[ACR NI-RADS MRI v2025 与 CT/PET 资料](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/NI-RADS)。
+
+| 教学专题 | YouTube 视频原始地址 | 授课者 / 频道 | 年份 | 学习重点 |
+| :--- | :--- | :--- | :--- | :--- |
+| 鼻咽癌分期 | [Nasopharyngeal Cancer Staging in 5 minutes](https://www.youtube.com/watch?v=85oVlb0Dn2Y) | LearnNeuroradiology / Katie Bailey | 2022 | 病例教学；旧分期规则须对照现行 AJCC |
+| 鼻咽癌 MRI 分期系统课 | [NASOPHARYNGEAL CARCINOMA IMAGING \| DR BARTON BRANSTETTER \| TUMOR STAGING](https://www.youtube.com/watch?v=52MVgH6LE0A) | Indian Radiologist / Barton Branstetter | 2020 | 解剖与侵犯范围评估 |
+| 口腔癌分期及 DOI | [Oral Cavity Cancer Staging in 5 minutes](https://www.youtube.com/watch?v=vyKhp1HuXQ4) | LearnNeuroradiology / Katie Bailey | 2022 | 口腔癌分期案例；具体 DOI 分期规则核对现行 AJCC |
+| HPV 相关口咽鳞癌 | [HPV-associated Oropharyngeal Squamous Cell Carcinoma](https://www.youtube.com/watch?v=KMfz8d1Bw5g) | Barton Branstetter | 2024 | 疾病特点及影像；2026 版 AJCC 更新见下方 |
+| 下咽癌分期 | [Complete Guide to Hypopharyngeal SCC Staging on CT](https://www.youtube.com/watch?v=DDaupMlV01g) | Radiologia Cabeça e Pescoço | 2023 | CT/MRI 分期 |
+| 鼻腔鼻窦恶性肿瘤 | [ERS Webinar Series 2022: Management of Malignancies of the Nose and Paranasal Sinuses](https://www.youtube.com/watch?v=ycuqZ9dCe1Y) | European Rhinologic Society | 2022 | 多学科课程，包含 Steve Connor 的影像专题 |
+| 唾液腺肿瘤（对应 P412、P420 等） | [Salivary Gland Neoplasms](https://www.youtube.com/watch?v=pKBY9NSBCGE) | Nicholas A. Koontz | 2020 | 腮腺、颌下腺、舌下腺和小唾液腺肿瘤影像与分期 |
+| 颈部淋巴结分区 | [Cervical Lymph Node Stations - a landmark approach](https://www.youtube.com/watch?v=sSJ52waaApw) | LearnNeuroradiology | 2021 | 解剖标志 |
+| 淋巴结转移分期 | [Simplified Approach to the Lymph Nodes of the Head & Neck](https://www.youtube.com/watch?v=oRMeHXlZkHY) | Medality / Suresh Mukherji | 2023 | 转移性淋巴结及分期 |
+| 影像学结外侵犯 iENE 1 | [Imaging-Detected Extranodal Extension (iENE), Part 1](https://www.youtube.com/watch?v=wbXYI9AfqsY) | Barton Branstetter | 2025 | 影像征象 |
+| 影像学结外侵犯 iENE 2 | [Imaging-Detected Extranodal Extension (iENE), Part 2](https://www.youtube.com/watch?v=XmdyYJk5zoc) | Barton Branstetter | 2025 | 病例与进一步评估 |
+| 原发灶不明的颈部癌 | [Head and Neck Cancers of the Unknown Primary](https://www.youtube.com/watch?v=umtdcAs62Mc) | McGovern Medical School | 2015 | 临床综合课程，非仅影像；使用现行指南 |
+| PET/CT 肿瘤分期及随访 | [PET/CT in Head and Neck Cancer by Don C. Yoo, M.D.](https://www.youtube.com/watch?v=P4a77ZG3VRU) | Educational Symposia | 2021 | 核医学与肿瘤评估 |
+| 治疗后影像 | [Post-Treatment Imaging in the Head and Neck](https://www.youtube.com/watch?v=sTIvEYDj8xs) | Medality | 2024 | 放疗、术后与复发评估 |
+| NI-RADS 基础 | [Neck Imaging Reporting and Data System (NI-RADS) Introduction](https://www.youtube.com/watch?v=Uh3DIzoNuOY) | LearnNeuroradiology / Katie Bailey | 2024 | CT/PET 等传统分类教学；不代替 MRI v2025 |
+| NI-RADS MRI v2025 | [NI-RADS MRI Version 2025: A Conversation with Committee Chair Dr Paul Bunch](https://www.youtube.com/watch?v=g8d5mDw9fYY) | AJR Radiology | 2025 | 新版发布后的官方委员会主席访谈，需配合 ACR 分类表学习 |
+
+---
+
+## 第 31 部分 临床适应证、检查选择及甲状腺/甲状旁腺多模态影像
+
+按临床症状选择检查，如颈部肿块、耳鸣、听力下降、吞咽困难、脑神经功能障碍等，不应对所有患者采用完全相同的 CT/MRI 方案。检查选择以本部分下列 ACR 适宜性标准与临床情形为准。
+
+- [ACR Neck Mass/Adenopathy](https://acsearch.acr.org/docs/69504/Narrative/)
+- [ACR Tinnitus](https://acsearch.acr.org/docs/3094199/Narrative/)
+- [ACR Sinonasal Disease](https://acsearch.acr.org/docs/69502/narrative/)
+- [ACR Dysphagia](https://acsearch.acr.org/docs/69471/Narrative)
+- [ACR Thyroid Disease](https://acsearch.acr.org/docs/3102386/narrative/)
+- [ACR TI-RADS 官方分类表与模板](https://www.acr.org/clinical-resources/clinical-tools-and-reference/reporting-and-data-systems/ti-rads)
+- [ACR Appropriateness Criteria 总索引（听力下降、眩晕及其他症状）](https://acsearch.acr.org/list)
+
+| 教学专题 | YouTube 视频原始地址 | 授课者 / 频道 | 年份 | 学习重点 |
+| :--- | :--- | :--- | :--- | :--- |
+| 头颈部常见疾病检查选择 | [Introduction to head & neck radiology](https://www.youtube.com/watch?v=F9kIFGi63cw) | Leicester Medical School Radiology | 2021 | 常见病与解剖入门，检查适宜性结合下方 ACR 原文 |
+| 颈部肿块超声 | [Sonographic Evaluation of Masses in the Neck](https://www.youtube.com/watch?v=8Y8Ynpe-Uf0) | Radiology Video - radiology made esay | 2020 | 颈部肿块超声分析 |
+| 声带麻痹与声音嘶哑 | [Vocal Cord Paralysis on CT and MRI? Radiology and ENT for Dysphonia](https://www.youtube.com/watch?v=xqLWbUSFCFo) | Radiologia Cabeça e Pescoço | 2020 | CT/MRI 征象 |
+| 听力下降（一） | [Temporal Bone Pathology 6: Hearing Loss Part 1](https://www.youtube.com/watch?v=BGOVjd31SIE) | Barton Branstetter | 2020 | 关联教学视频 |
+| 听力下降（二） | [Temporal Bone Pathology 7: Hearing Loss Part 2](https://www.youtube.com/watch?v=S5MGXfL9tro) | Barton Branstetter | 2020 | 关联教学视频 |
+| ACR TI-RADS 1 | [ACR TI-RADS Webinar Part I: This Is How We Do It](https://www.youtube.com/watch?v=s0f1cU7rxXA) | American College of Radiology | 2018 | 关联教学视频：分类基础 |
+| ACR TI-RADS 2 | [ACR TI-RADS Webinar Part II: Case Based Review & Frequently Asked Questions](https://www.youtube.com/watch?v=Y9JU2i4IF-M) | American College of Radiology | 2018 | 病例及常见问题 |
+| ACR TI-RADS 3 | [TI-RADS Thyroid Imaging Reporting and Data System Webinar Part III](https://www.youtube.com/watch?v=fsWAle6u-uE) | American College of Radiology | 2018 | 证据与临床应用 |
+| CT 偶发甲状腺结节 | [Incidental Thyroid Nodules on CT: Risk & Follow-Up \| with Dr. Chen & Dr. Song](https://www.youtube.com/watch?v=BjhFfX6kaq4) | THANC Foundation | 2025 | CT 偶发结节及随访 |
+| 甲状旁腺 4D-CT | [CT of Parathyroid (4D)](https://www.youtube.com/watch?v=sr4lwQhoDdM) | Michigan Medicine / Rivera-de Choudens | 2025 | 扫描方法、腺瘤定位及报告 |
+| 甲状旁腺核医学显像 | [Scintigraphy & SPECT-CT of the Parathyroid Glands: Hyperparathyroidism](https://www.youtube.com/watch?v=V86B5oxg5bo) | Michigan Medicine | 2026 | 核医学定位及 SPECT/CT |
+
+---
+
+## 第 32 部分 功能影像及影像引导下介入
+
+视频透视吞咽检查（VFSS）与食管造影的适应证不同。FNA、粗针活检等视频仅用于了解影像引导技术及适应证，不替代专业培训和临床资质。参见 [ACR Dysphagia](https://acsearch.acr.org/docs/69471/Narrative) 及 ESR Level I–III。
+
+| 教学专题 | YouTube 视频原始地址 | 授课者 / 频道 | 年份 | 学习重点 |
+| :--- | :--- | :--- | :--- | :--- |
+| 吞咽透视 VFSS 概述 | [VFSS Swallowing Study: Videofluoroscopic Swallowing Study](https://www.youtube.com/watch?v=GpUsVmaRvGw) | Mayo Clinic | 2019 | 检查流程介绍 |
+| 吞咽功能病例 | [Videofluoroscopic Swallowing Study](https://www.youtube.com/watch?v=vdaledZMcFg) | JAMA Network | 2015 | 透视影像示例 |
+| 吞咽困难临床评估 | [Dysphagia \| Clinical Medicine](https://www.youtube.com/watch?v=p-hA5g9zGig) | Ninja Nerd | 2024 | 临床补充课程；不同吞咽困难的检查选择 |
+| 正常吞咽造影 | [Normal Swallow Tutorial with Modified Barium Swallow](https://www.youtube.com/watch?v=xu_YYOAlZEw) | Fauquier ENT | 2010 | 正常动态影像示范 |
+| 唾液腺造影 | [SIALOGRAPHY I SALIVARY GLAND IMAGING I ORAL RADIOLOGY LECTURE](https://www.youtube.com/watch?v=0qNnPFU4Tj8) | A2Z Dentistry | 2022 | 造影基础；结合当前临床适应证 |
+| 头颈影像引导下介入 | [Imaging-Guided Head and Neck Procedures](https://www.youtube.com/watch?v=sUBtZ1oIzEI) | Nicholas A. Koontz | 2024 | US/CT 引导活检、术前评估及脑脊液漏检查 |
+| 颈部淋巴结穿刺 | [Neck lymph node fnac and biopsy under usg guidance](https://www.youtube.com/watch?v=sW8fIUZQwXc) | IRFacilities | 2020 | 操作示范，需有资质及监督培训 |
+| 甲状腺超声引导 FNA | [Thyroid Ultrasound Guided FNA](https://www.youtube.com/watch?v=58pckPHl5ss) | Richard Harding, MD | 2023 | 操作示范；适应证参照 TI-RADS 与临床指南 |
+
+---
+
+## 第 33 部分 独立鉴别诊断专题
+
+以影像征象、病变部位和临床表现为起点，与原书各疾病条目交叉学习。重复课程属于关联教学视频，并非新增独立视频。
+
+| 教学专题 | YouTube 视频原始地址 | 授课者 / 频道 | 年份 | 学习重点 |
+| :--- | :--- | :--- | :--- | :--- |
+| 囊性颈部病变 1 | [Imaging of Cystic Neck Masses, Part 1 of 2](https://www.youtube.com/watch?v=g9D_w30Bu1o) | Barton Branstetter | 2021 | 关联教学视频 |
+| 囊性颈部病变 2 | [Imaging of Cystic Neck Masses, Part 2 of 2](https://www.youtube.com/watch?v=LW2ygMQCjmg) | Barton Branstetter | 2021 | 鉴别进阶 |
+| 儿科囊性颈部肿块 | [Pediatric Cystic Head & Neck Masses: MRI, CT & Ultrasound Case Review](https://www.youtube.com/watch?v=xpAyhihcRUs) | Michigan Medicine / Swati Mody | 2025 | 关联教学视频；结合年龄与解剖 |
+| 实性颈部病变 | [Imaging of Benign Solid Neck Masses, Part 1 of 3](https://www.youtube.com/watch?v=a-tD5lP3d34) | Barton Branstetter | 2021 | 良性实性肿块鉴别 |
+| 咽旁间隙病变定位 | [Parapharyngeal fat- A Diagnostic clue for neck space lesions](https://www.youtube.com/watch?v=iV25IBhhbIY) | Shades of Radiology | 2020 | 咽旁脂肪移位与病变定位 |
+| 腮腺肿块 | [Salivary Gland Neoplasms](https://www.youtube.com/watch?v=pKBY9NSBCGE) | Nicholas A. Koontz | 2020 | 关联教学视频：多种涎腺肿瘤 |
+| 腮腺多形性腺瘤超声 | [Ultrasound of Pleomorphic Adenoma of the Parotid Gland](https://www.youtube.com/watch?v=FcDaoIzxgcM) | Radquarters | 2023 | 病例补充 |
+| 眼眶肿物 | [Orbital Masses Pattern Recognition by Dr Barton Branstetter](https://www.youtube.com/watch?v=40pOhWxCAe4) | Indian Radiologist / Barton Branstetter | 2020 | 模式识别及鉴别 |
+| 颅底病变 | [Imaging of Skull base lesions](https://www.youtube.com/watch?v=jHDvdcxl98w) | Radiology Video - radiology made esay | 2021 | 关联教学视频 |
+| 岩尖病变 | [Temporal Bone Pathology 3: Petrous Apex](https://www.youtube.com/watch?v=HxYTIBRdSqA) | Barton Branstetter | 2020 | 关联教学视频 |
+| 鼻窦病变及危险征象 | [How to read a Sinus CT](https://www.youtube.com/watch?v=HVAsxDhVkns) | LearnNeuroradiology | 2022 | 鼻窦系统阅片与危险征象 |
+| 单侧鼻窦病变病例 | [CT scan Sinus / PNS . How to read. Unilateral sinus disease. Para nasal sinus](https://www.youtube.com/watch?v=j2L__XTI7Uk) | Dr Paresh P Naik | 2023 | 病例补充；不能替代完整鉴别专题 |
+| 颌骨透亮性病变 | [Radiolucent Jaw Lesions: Imaging Approach](https://www.youtube.com/watch?v=IXROgq4i7ZY) | Thieme International | 2022 | 系统鉴别 |
+| 牙源性颌骨病变 | [Imaging appearance of odontogenic lesions on CT](https://www.youtube.com/watch?v=09I-7GVHV_E) | LearnNeuroradiology | 2025 | 关联教学视频 |
+| 桥小脑角及内耳道病变 | [Temporal Bone Pathology 2: Cerebellopontine Angle](https://www.youtube.com/watch?v=64L1lVOGqQ0) | Barton Branstetter | 2020 | 关联教学视频 |
+| 外耳道鳞癌（对应 P1024） | [External auditory canal squamous cell carcinoma](https://www.youtube.com/watch?v=z1ODs0NKRAM) | Radiology Case Videos | 2017 | 疾病针对性病例补充，非完整课程 |
+
+---
+
+## 第 34 部分 拓展学习与国际指南
+
+### 权威培训大纲与诊断标准（开放原文）
+
+| 标准 | 对应内容 | 原始链接 |
+| :--- | :--- | :--- |
+| ESR Level I 2025 | B-I-7（第 28～29 页） | [欧洲放射学培训大纲 PDF](https://www.myesr.org/app/uploads/2025/02/ESR_2025_European_Training_Curriculum_Level_I_II.pdf#page=28) |
+| ESR Level II 2025 | B-II-7（第 98～103 页） | [欧洲放射学培训大纲 PDF](https://www.myesr.org/app/uploads/2025/02/ESR_2025_European_Training_Curriculum_Level_I_II.pdf#page=98) |
+| ESR Level III 2024 | B-III-6（第 52～58 页） | [欧洲放射学亚专科培训大纲 PDF](https://www.myesr.org/app/uploads/2024/02/ESR_2024_European_Training_Curriculum_Level_III.pdf#page=52) |
+| ABR Neuroradiology 2024 | Head and Neck | [亚专科考试大纲 PDF](https://www.theabr.org/wp-content/uploads/2024/10/Neuroradiology-Subspecialty-Study-Guide-10.21.2024.pdf) |
+| ACR Appropriateness Criteria | 检查选择及适应证 | [ACR 官方总索引](https://acsearch.acr.org/list) |
+| ACR NI-RADS | 头颈肿瘤治疗后标准化报告 | [ACR 官方 NI-RADS](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/NI-RADS) |
+| ACR TI-RADS | 甲状腺超声标准化报告 | [ACR 官方 TI-RADS](https://www.acr.org/clinical-resources/clinical-tools-and-reference/reporting-and-data-systems/ti-rads) |
+| AJCC | 现行肿瘤分期 | [AJCC Version 9](https://www.facs.org/quality-programs/cancer-programs/american-joint-committee-on-cancer/version-9/) |
+
+### 原教材条目视频匹配补充与复核提示
+
+- **P278 喉部创伤**：原关联视频侧重喉癌分期，建议优先观看第 29 部分的 [喉创伤 CT 专题](https://www.youtube.com/watch?v=RPAONR3zObU)。
+- **P412 颌下腺良性混合瘤、P420 口腔小涎腺恶性肿瘤**：原关联视频以解剖为主，补充 [Salivary Gland Neoplasms](https://www.youtube.com/watch?v=pKBY9NSBCGE)。
+- **P1024 外耳道鳞状细胞癌**：补充第 33 部分 [外耳道鳞癌影像病例](https://www.youtube.com/watch?v=z1ODs0NKRAM)。
+- **P1074 中耳腺瘤**：原关联视频主要讨论中耳副神经节瘤。二者不是同一疾病；暂未找到足够适配的中耳腺瘤独立 YouTube 教学，建议阅读 AJNR 开放图文 [Middle Ear Adenoma: A Challenging Diagnosis](https://pmc.ncbi.nlm.nih.gov/articles/PMC7051609/) 及 [2026 年中耳腺瘤样神经内分泌肿瘤研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC13376036/)，结合现行病理分类。不可用副神经节瘤视频替代。
+- **P1234 桥小脑角-内耳道转移瘤**：原关联视频为脑膜转移短课，补充 [Advanced MRI to differentiate schwannomas and metastases in the cerebellopontine angle/internal auditory canal](https://pmc.ncbi.nlm.nih.gov/articles/PMC9796724/)（开放全文），重点学习与前庭神经鞘瘤的鉴别。
+
+> 教学资源用于专业学习；正式分期、结构化报告和临床检查选择须以适用的现行指南及实际病例为准。
+
 ---
 [返回总目录](../README.md)
