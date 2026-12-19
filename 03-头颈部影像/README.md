@@ -297,6 +297,667 @@
 - **424 颌下间隙鳞状细胞癌淋巴结转移**（*Bronwyn E. Hamilton, MD*）
   - 🎥 视频：[Imaging of Oral Cavity Cancer - Complete Lecture](http://www.youtube.com/watch?v=34XDwfgKgOk) | 👤 作者/频道：Health4TheWorld Academy | ⏱ 时长：`34:48` | 📅 发布：`2019-10`
 
+## 第 15 部分 下颌骨-上颌骨及颞下颌关节
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 428 | 下颌骨-上颌骨及颞下颌关节概述 | [Mandible Maxilla & TMJ Imaging Overview](https://www.youtube.com/results?search_query=mandible+maxilla+TMJ+radiology+overview+ASHNR) | ASHNR / Learn Neuroradiology | 待核实 |
+
+### 先天性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 434 | 上颌正中孤立中切牙 | [Solitary Median Maxillary Central Incisor (SMMCI)](https://www.youtube.com/results?search_query=solitary+median+maxillary+central+incisor+SMMCI+radiology) | SPR / Radiopaedia | 待核实 |
+
+### 非肿瘤性囊肿
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 436 | 鼻唇囊肿 | [Nasolabial Cyst CT & MRI](https://www.youtube.com/results?search_query=nasolabial+cyst+radiology+CT+MRI) | ASHNR / Radiopaedia | 待核实 |
+| 438 | 根尖周囊肿 | [Periapical (Radicular) Cyst Imaging](https://www.youtube.com/results?search_query=periapical+radicular+cyst+mandible+radiology) | Navigating Radiology / Radiopaedia | 待核实 |
+| 440 | 含牙囊肿 | [Dentigerous (Follicular) Cyst Imaging](https://www.youtube.com/results?search_query=dentigerous+cyst+mandible+radiology+CT) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 442 | 单纯性骨囊肿（外伤性） | [Simple / Traumatic Bone Cyst of Jaw](https://www.youtube.com/results?search_query=simple+traumatic+bone+cyst+mandible+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 444 | 鼻腭管囊肿 | [Nasopalatine Duct Cyst Imaging](https://www.youtube.com/results?search_query=nasopalatine+duct+cyst+radiology+CT) | ASHNR / Radiopaedia | 待核实 |
+
+### 感染性和炎性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 446 | 青少年特发性颞下颌关节炎 | [Juvenile Idiopathic Arthritis (JIA) TMJ MRI](https://www.youtube.com/results?search_query=juvenile+idiopathic+arthritis+TMJ+MRI+radiology) | SPR / ASHNR | 待核实 |
+| 448 | 下颌骨-上颌骨骨髓炎 | [Osteomyelitis of the Jaw CT & MRI](https://www.youtube.com/results?search_query=mandible+maxilla+osteomyelitis+radiology+CT+MRI) | ASHNR / Radiopaedia | 待核实 |
+
+### 肿瘤样病变
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 450 | 颞下颌关节焦磷酸钙结晶沉积症 | [TMJ CPPD / Tophaceous Pseudogout](https://www.youtube.com/results?search_query=TMJ+CPPD+pseudogout+radiology+CT+MRI) | ASHNR / Radiopaedia | 待核实 |
+| 452 | 颞下颌关节色素沉着绒毛结节性滑膜炎 | [TMJ PVNS / Tenosynovial Giant Cell Tumor](https://www.youtube.com/results?search_query=TMJ+PVNS+tenosynovial+giant+cell+tumor+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 454 | 颞下颌关节滑膜软骨瘤病 | [TMJ Synovial Chondromatosis Imaging](https://www.youtube.com/results?search_query=TMJ+synovial+chondromatosis+radiology+MRI) | ASHNR / Radiopaedia | 待核实 |
+| 456 | 下颌骨-上颌骨中心性巨细胞肉芽肿 | [Central Giant Cell Granuloma of Jaw](https://www.youtube.com/results?search_query=central+giant+cell+granuloma+mandible+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+### 良性和恶性肿瘤
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 458 | 造釉细胞瘤 | [Ameloblastoma WHO 5th Ed Imaging](https://www.youtube.com/results?search_query=ameloblastoma+mandible+radiology+CT+MRI) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 462 | 牙源性角化囊性瘤（牙源性角化囊肿） | [Odontogenic Keratocyst (OKC) Imaging](https://www.youtube.com/results?search_query=odontogenic+keratocyst+OKC+radiology+CT+MRI) | ASHNR / Radiopaedia | 待核实 |
+| 466 | 下颌骨-上颌骨骨肉瘤 | [Osteosarcoma of the Jaw Imaging](https://www.youtube.com/results?search_query=mandible+maxilla+osteosarcoma+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+### 治疗相关性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 468 | 下颌骨-上颌骨放射性骨坏死 | [Osteoradionecrosis (ORN) of the Jaw](https://www.youtube.com/results?search_query=osteoradionecrosis+mandible+radiology+CT+MRI) | ASHNR / Learn Neuroradiology | 待核实 |
+| 472 | 下颌骨-上颌骨骨坏死 | [Medication-Related Osteonecrosis of Jaw (MRONJ)](https://www.youtube.com/results?search_query=MRONJ+medication+related+osteonecrosis+jaw+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+---
+
+## 第 16 部分 鳞状细胞癌简介与概述
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 476 | 鳞状细胞癌概述 | [Head & Neck SCC Staging Overview (AJCC 8th)](https://www.youtube.com/results?search_query=head+and+neck+squamous+cell+carcinoma+staging+AJCC+radiology+ASHNR) | ASHNR / Learn Neuroradiology | 待核实 |
+
+---
+
+## 第 17 部分 原位癌、神经周围播散和转移性淋巴结
+
+### 鼻咽恶性肿瘤
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 484 | 鼻咽癌 | [Nasopharyngeal Carcinoma (NPC) MRI Staging](https://www.youtube.com/results?search_query=nasopharyngeal+carcinoma+MRI+staging+radiology+ASHNR) | ASHNR / Learn Neuroradiology | 待核实 |
+
+### 口咽恶性肿瘤
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 488 | 舌根鳞状细胞癌 | [Base of Tongue SCC Imaging](https://www.youtube.com/results?search_query=base+of+tongue+squamous+cell+carcinoma+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 492 | 腭扁桃体鳞状细胞癌 | [Palatine Tonsil SCC Imaging](https://www.youtube.com/results?search_query=palatine+tonsil+squamous+cell+carcinoma+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 496 | 口咽后壁鳞状细胞癌 | [Posterior Oropharyngeal Wall SCC](https://www.youtube.com/results?search_query=posterior+oropharyngeal+wall+SCC+radiology) | ASHNR / ASNR | 待核实 |
+| 498 | HPV 相关性口咽鳞状细胞癌 | [HPV-Associated Oropharyngeal SCC (AJCC 8th)](https://www.youtube.com/results?search_query=HPV+associated+oropharyngeal+squamous+cell+carcinoma+radiology+ASHNR) | ASHNR / UCSF Radiology | 待核实 |
+| 502 | 软腭鳞状细胞癌 | [Soft Palate SCC Imaging](https://www.youtube.com/results?search_query=soft+palate+squamous+cell+carcinoma+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+### 口腔恶性肿瘤
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 504 | 口腔舌鳞状细胞癌 | [Oral Tongue SCC DOI Staging MRI](https://www.youtube.com/results?search_query=oral+tongue+squamous+cell+carcinoma+DOI+MRI+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 508 | 口底鳞状细胞癌 | [Floor of Mouth SCC Imaging](https://www.youtube.com/results?search_query=floor+of+mouth+squamous+cell+carcinoma+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 510 | 牙槽嵴鳞状细胞癌 | [Alveolar Ridge SCC Mandibular Invasion](https://www.youtube.com/results?search_query=alveolar+ridge+SCC+mandible+invasion+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 512 | 磨牙后三角区鳞状细胞癌 | [Retromolar Trigone SCC Imaging](https://www.youtube.com/results?search_query=retromolar+trigone+squamous+cell+carcinoma+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 514 | 颊黏膜鳞状细胞癌 | [Buccal Mucosa SCC Imaging](https://www.youtube.com/results?search_query=buccal+mucosa+squamous+cell+carcinoma+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 516 | 硬腭鳞状细胞癌 | [Hard Palate SCC Imaging](https://www.youtube.com/results?search_query=hard+palate+squamous+cell+carcinoma+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+### 下咽恶性肿瘤
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 518 | 梨状窝鳞状细胞癌 | [Pyriform Sinus SCC Imaging](https://www.youtube.com/results?search_query=pyriform+sinus+hypopharyngeal+SCC+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 522 | 环后区鳞状细胞癌 | [Postcricoid Hypopharyngeal SCC](https://www.youtube.com/results?search_query=postcricoid+hypopharyngeal+SCC+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 524 | 咽后壁鳞状细胞癌 | [Posterior Hypopharyngeal Wall SCC](https://www.youtube.com/results?search_query=posterior+hypopharyngeal+wall+SCC+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+### 喉恶性肿瘤
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 526 | 声门上型喉鳞状细胞癌 | [Supraglottic Laryngeal Cancer Imaging](https://www.youtube.com/results?search_query=supraglottic+laryngeal+cancer+staging+radiology+ASHNR) | ASHNR / Learn Neuroradiology | 待核实 |
+| 530 | 声门区喉鳞状细胞癌 | [Glottic Laryngeal Cancer Staging CT/MRI](https://www.youtube.com/results?search_query=glottic+laryngeal+carcinoma+staging+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 532 | 声门下型喉鳞状细胞癌 | [Subglottic Laryngeal Cancer Imaging](https://www.youtube.com/results?search_query=subglottic+laryngeal+carcinoma+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 534 | 喉鳞状细胞癌伴继发性喉气囊肿 | [Laryngeal SCC with Secondary Laryngocele](https://www.youtube.com/results?search_query=laryngocele+laryngeal+carcinoma+radiology) | Radiopaedia / ASHNR | 待核实 |
+
+### 肿瘤沿神经周围播散
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 536 | 肿瘤沿神经周围播散 | [Perineural Tumor Spread (PNTS) Head & Neck](https://www.youtube.com/results?search_query=perineural+tumor+spread+head+and+neck+MRI+ASHNR) | ASHNR / ASNR | 待核实 |
+
+### 鳞状细胞癌转移性淋巴结
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 540 | 鳞状细胞癌转移性淋巴结 | [Cervical Nodal Metastasis & ENE Imaging](https://www.youtube.com/results?search_query=cervical+lymph+node+metastasis+extranodal+extension+radiology+ASHNR) | ASHNR / Learn Neuroradiology | 待核实 |
+
+---
+
+## 第 18 部分 颈部治疗后改变
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 548 | 颈部淋巴结清扫 | [Post-Neck Dissection Imaging & NI-RADS](https://www.youtube.com/results?search_query=neck+dissection+post+treatment+neck+radiology+NIRADS) | ASHNR / Emory Radiology | 待核实 |
+| 552 | 颈部皮瓣修补 | [Head & Neck Flap Reconstruction Imaging](https://www.youtube.com/results?search_query=head+and+neck+flap+reconstruction+radiology+ASHNR) | ASHNR / Learn Neuroradiology | 待核实 |
+| 556 | 颈部放疗后预期内改变 | [Expected Post-Radiation Neck Changes](https://www.youtube.com/results?search_query=expected+post+radiation+changes+neck+radiology+NIRADS) | ASHNR / Learn Neuroradiology | 待核实 |
+| 560 | 颈部放疗后并发症 | [Complications of Head & Neck Radiation](https://www.youtube.com/results?search_query=head+and+neck+radiation+complications+radiology) | ASHNR / ASNR | 待核实 |
+| 564 | 放射性骨坏死 | [Osteoradionecrosis & Chondroradionecrosis](https://www.youtube.com/results?search_query=osteoradionecrosis+chondroradionecrosis+head+neck+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 568 | 喉切除术后改变 | [Post-Laryngectomy Imaging & Recurrence](https://www.youtube.com/results?search_query=post+laryngectomy+imaging+radiology+ASHNR) | ASHNR / Learn Neuroradiology | 待核实 |
+
+---
+
+## 第 19 部分 儿童头颈部病变
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 576 | 先天性疾病概述 | [Pediatric Congenital Neck Masses Overview](https://www.youtube.com/results?search_query=pediatric+congenital+head+and+neck+masses+radiology+SPR) | SPR / ASHNR | 待核实 |
+
+### 先天性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 580 | 淋巴管畸形 | [Pediatric Lymphatic Malformation (ISSVA)](https://www.youtube.com/results?search_query=pediatric+neck+lymphatic+malformation+ISSVA+radiology) | SPR / Radiopaedia | 待核实 |
+| 584 | 静脉畸形 | [Head & Neck Venous Malformation (ISSVA)](https://www.youtube.com/results?search_query=head+and+neck+venous+malformation+ISSVA+MRI+radiology) | SPR / ASHNR | 待核实 |
+| 588 | 先天性会厌囊肿 | [Congenital Vallecular / Epiglottic Cyst](https://www.youtube.com/results?search_query=congenital+vallecular+epiglottic+cyst+pediatric+radiology) | SPR / Radiopaedia | 待核实 |
+| 590 | 甲状舌管囊肿 | [Thyroglossal Duct Cyst Imaging](https://www.youtube.com/results?search_query=thyroglossal+duct+cyst+radiology+CT+MRI+US) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 594 | 颈部胸腺囊肿 | [Cervical Thymic Cyst Imaging](https://www.youtube.com/results?search_query=cervical+thymic+cyst+pediatric+radiology) | SPR / Radiopaedia | 待核实 |
+| 598 | 第一鳃裂囊肿 | [First Branchial Cleft Anomaly Imaging](https://www.youtube.com/results?search_query=first+branchial+cleft+cyst+anomaly+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 602 | 第二鳃裂囊肿 | [Second Branchial Cleft Cyst Imaging](https://www.youtube.com/results?search_query=second+branchial+cleft+cyst+radiology+CT+MRI) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 606 | 第三鳃裂囊肿 | [Third Branchial Cleft Anomaly Imaging](https://www.youtube.com/results?search_query=third+branchial+cleft+cyst+anomaly+radiology) | SPR / ASHNR | 待核实 |
+| 610 | 第四鳃裂囊肿 | [Fourth Branchial Cleft Anomaly Imaging](https://www.youtube.com/results?search_query=fourth+branchial+cleft+anomaly+piriform+sinus+radiology) | SPR / ASHNR | 待核实 |
+| 614 | 皮样囊肿和表皮样囊肿 | [Pediatric Neck Dermoid & Epidermoid Cyst](https://www.youtube.com/results?search_query=pediatric+neck+dermoid+epidermoid+cyst+radiology) | SPR / Radiopaedia | 待核实 |
+
+### 创伤性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 618 | 颈部纤维瘤病 | [Fibromatosis Colli Ultrasound & MRI](https://www.youtube.com/results?search_query=fibromatosis+colli+ultrasound+radiology) | SPR / Radiopaedia | 待核实 |
+
+### 良性肿瘤
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 620 | 婴幼儿血管瘤 | [Infantile Hemangioma Head & Neck (ISSVA)](https://www.youtube.com/results?search_query=infantile+hemangioma+head+and+neck+MRI+radiology) | SPR / Radiopaedia | 待核实 |
+
+### 恶性肿瘤
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 624 | 横纹肌肉瘤 | [Pediatric Head & Neck Rhabdomyosarcoma](https://www.youtube.com/results?search_query=pediatric+head+and+neck+rhabdomyosarcoma+MRI+radiology) | SPR / ASHNR | 待核实 |
+| 625 | 原发性颈部神经母细胞瘤 | [Primary Cervical Neuroblastoma Imaging](https://www.youtube.com/results?search_query=primary+cervical+neuroblastoma+pediatric+radiology) | SPR / Radiopaedia | 待核实 |
+| 626 | 转移性神经母细胞瘤 | [Metastatic Neuroblastoma Head & Neck](https://www.youtube.com/results?search_query=metastatic+neuroblastoma+orbit+skull+radiology) | SPR / Radiopaedia | 待核实 |
+
+---
+
+## 第 20 部分 综合征
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 632 | 神经纤维瘤病 1 型 | [Neurofibromatosis Type 1 (NF1) Head & Neck](https://www.youtube.com/results?search_query=neurofibromatosis+type+1+NF1+head+neck+radiology) | ASNR / Learn Neuroradiology | 待核实 |
+| 636 | 神经鞘瘤病 | [Schwannomatosis Neuroimaging](https://www.youtube.com/results?search_query=schwannomatosis+MRI+neuroradiology) | ASNR / Radiopaedia | 待核实 |
+| 638 | 神经纤维瘤病 2 型 | [NF2-Related Schwannomatosis (NF2)](https://www.youtube.com/results?search_query=NF2+neurofibromatosis+type+2+MRI+radiology) | ASNR / Learn Neuroradiology | 待核实 |
+| 640 | 基底细胞痣综合征 | [Gorlin-Goltz (Basal Cell Nevus) Syndrome](https://www.youtube.com/results?search_query=Gorlin+Goltz+basal+cell+nevus+syndrome+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 642 | 鳃裂-耳-肾综合征 | [Branchio-Oto-Renal (BOR) Syndrome Imaging](https://www.youtube.com/results?search_query=branchio+oto+renal+BOR+syndrome+temporal+bone+radiology) | SPR / ASHNR | 待核实 |
+| 646 | CHARGE 综合征 | [CHARGE Syndrome Temporal Bone & Cranial](https://www.youtube.com/results?search_query=CHARGE+syndrome+temporal+bone+MRI+CT+radiology) | SPR / ASHNR | 待核实 |
+| 650 | 半侧颜面短小畸形 | [Hemifacial Microsomia / Goldenhar Syndrome](https://www.youtube.com/results?search_query=hemifacial+microsomia+Goldenhar+syndrome+radiology) | SPR / Radiopaedia | 待核实 |
+| 652 | 颌面骨发育不全综合征 | [Treacher Collins Syndrome CT Imaging](https://www.youtube.com/results?search_query=Treacher+Collins+syndrome+radiology+CT) | SPR / Radiopaedia | 待核实 |
+| 653 | 小颌畸形综合征 | [Pierre Robin Sequence Micrognathia](https://www.youtube.com/results?search_query=Pierre+Robin+sequence+micrognathia+radiology) | SPR / Radiopaedia | 待核实 |
+| 654 | X-连锁镫骨井喷综合征（DFNX2） | [X-Linked Stapes Gusher (IP-III / DFNX2)](https://www.youtube.com/results?search_query=X+linked+stapes+gusher+IP+III+DFNX2+temporal+bone+radiology) | ASHNR / SPR | 待核实 |
+| 656 | McCune-Albright 综合征 | [McCune-Albright Syndrome Craniofacial](https://www.youtube.com/results?search_query=McCune+Albright+syndrome+fibrous+dysplasia+skull+radiology) | Radiopaedia / ASNR | 待核实 |
+| 657 | 家族性巨颌症 | [Cherubism Jaw CT Imaging](https://www.youtube.com/results?search_query=cherubism+mandible+maxilla+radiology+CT) | SPR / Radiopaedia | 待核实 |
+| 658 | 黏多糖病 | [Mucopolysaccharidosis (MPS) Head & Neck](https://www.youtube.com/results?search_query=mucopolysaccharidosis+MPS+neuroradiology+head+neck) | SPR / ASNR | 待核实 |
+
+---
+
+## 第 21 部分 鼻腔与鼻窦
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 662 | 鼻腔鼻窦概述 | [Sinonasal Anatomy & Imaging Overview](https://www.youtube.com/results?search_query=sinonasal+anatomy+CT+radiology+overview+ASHNR) | ASHNR / Navigating Radiology | 待核实 |
+
+### 先天性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 668 | 鼻泪管黏液囊肿 | [Congenital Dacryocystocele Imaging](https://www.youtube.com/results?search_query=congenital+dacryocystocele+nasolacrimal+duct+mucocele+radiology) | SPR / Radiopaedia | 待核实 |
+| 670 | 鼻后孔闭锁 | [Choanal Atresia CT Imaging](https://www.youtube.com/results?search_query=choanal+atresia+CT+radiology) | SPR / Radiopaedia | 待核实 |
+| 674 | 鼻神经胶质瘤 | [Nasal Glial Heterotopia (Nasal Glioma)](https://www.youtube.com/results?search_query=nasal+glioma+glial+heterotopia+MRI+radiology) | SPR / ASHNR | 待核实 |
+| 678 | 鼻皮窦 | [Nasal Dermoid & Dermal Sinus Tract](https://www.youtube.com/results?search_query=nasal+dermoid+dermal+sinus+tract+MRI+radiology) | SPR / Radiopaedia | 待核实 |
+| 682 | 额筛脑膨出 | [Frontoethmoidal Cephalocele Imaging](https://www.youtube.com/results?search_query=frontoethmoidal+encephalocele+cephalocele+radiology) | SPR / ASNR | 待核实 |
+| 686 | 先天性鼻梨状孔狭窄 | [Congenital Nasal Pyriform Aperture Stenosis](https://www.youtube.com/results?search_query=congenital+nasal+pyriform+aperture+stenosis+CNPAS+CT+radiology) | SPR / Radiopaedia | 待核实 |
+
+### 感染性和炎性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 688 | 急性鼻-鼻窦炎 | [Acute Rhinosinusitis CT Imaging](https://www.youtube.com/results?search_query=acute+rhinosinusitis+sinusitis+CT+radiology) | Navigating Radiology / Radiopaedia | 待核实 |
+| 692 | 慢性鼻-鼻窦炎 | [Chronic Rhinosinusitis & Pre-FESS CT](https://www.youtube.com/results?search_query=chronic+rhinosinusitis+FESS+CT+checklist+radiology) | ASHNR / Navigating Radiology | 待核实 |
+| 696 | 鼻-鼻窦炎的并发症 | [Complications of Sinusitis (Orbital & Intracranial)](https://www.youtube.com/results?search_query=complications+of+sinusitis+Pott+puffy+orbital+radiology) | Learn Neuroradiology / ASHNR | 待核实 |
+| 700 | 变应性真菌性鼻窦炎 | [Allergic Fungal Rhinosinusitis (AFRS)](https://www.youtube.com/results?search_query=allergic+fungal+rhinosinusitis+AFRS+CT+MRI+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 702 | 鼻窦真菌球 | [Sinus Fungus Ball (Mycetoma) Imaging](https://www.youtube.com/results?search_query=sinus+fungus+ball+mycetoma+CT+MRI+radiology) | Radiopaedia / ASHNR | 待核实 |
+| 704 | 侵袭性真菌性鼻窦炎 | [Acute Invasive Fungal Rhinosinusitis (AIFRS)](https://www.youtube.com/results?search_query=acute+invasive+fungal+sinusitis+MRI+black+turbinate+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 708 | 鼻-鼻窦息肉病 | [Sinonasal Polyposis CT Imaging](https://www.youtube.com/results?search_query=sinonasal+polyposis+CT+radiology) | Navigating Radiology / Radiopaedia | 待核实 |
+| 712 | 孤立性鼻息肉 | [Antrochoanal / Solitary Sinonasal Polyp](https://www.youtube.com/results?search_query=antrochoanal+polyp+CT+MRI+radiology) | Radiopaedia / Learn Neuroradiology | 待核实 |
+| 716 | 鼻-鼻窦黏液囊肿 | [Sinonasal Mucocele CT & MRI](https://www.youtube.com/results?search_query=paranasal+sinus+mucocele+CT+MRI+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 720 | 鼻腔鼻窦机化性血肿 | [Sinonasal Organized Hematoma MRI](https://www.youtube.com/results?search_query=sinonasal+organized+hematoma+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 722 | 隐匿性鼻窦综合征 | [Silent Sinus Syndrome CT Imaging](https://www.youtube.com/results?search_query=silent+sinus+syndrome+CT+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 724 | 肉芽肿性多血管炎（韦格纳肉芽肿） | [Granulomatosis with Polyangiitis (GPA) Sinonasal](https://www.youtube.com/results?search_query=granulomatosis+with+polyangiitis+GPA+sinonasal+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 728 | 鼻可卡因坏死 | [Cocaine-Induced Midline Destructive Lesion](https://www.youtube.com/results?search_query=cocaine+induced+midline+destructive+lesion+sinonasal+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+### 良性肿瘤和肿瘤样病变
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 730 | 鼻腔鼻窦纤维性结构不良 | [Sinonasal Fibrous Dysplasia CT & MRI](https://www.youtube.com/results?search_query=sinonasal+fibrous+dysplasia+CT+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 732 | 鼻腔鼻窦骨瘤 | [Sinonasal Osteoma CT Imaging](https://www.youtube.com/results?search_query=paranasal+sinus+osteoma+CT+radiology) | Radiopaedia / Navigating Radiology | 待核实 |
+| 736 | 鼻腔鼻窦骨化性纤维瘤 | [Sinonasal Ossifying Fibroma Imaging](https://www.youtube.com/results?search_query=sinonasal+ossifying+fibroma+CT+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 740 | 青少年血管纤维瘤 | [Juvenile Nasopharyngeal Angiofibroma (JNA)](https://www.youtube.com/results?search_query=juvenile+nasopharyngeal+angiofibroma+JNA+radiology+MRI) | Learn Neuroradiology / ASHNR | 待核实 |
+| 744 | 鼻腔鼻窦内翻乳头状瘤 | [Sinonasal Inverted Papilloma (CCP Pattern)](https://www.youtube.com/results?search_query=sinonasal+inverted+papilloma+cerebriform+MRI+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 748 | 鼻腔鼻窦血管瘤 | [Sinonasal Lobular Capillary Hemangioma](https://www.youtube.com/results?search_query=sinonasal+hemangioma+lobular+capillary+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 750 | 鼻腔鼻窦神经鞘瘤 | [Sinonasal Schwannoma Imaging](https://www.youtube.com/results?search_query=sinonasal+schwannoma+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 752 | 鼻腔鼻窦良性混合瘤 | [Sinonasal Pleomorphic Adenoma](https://www.youtube.com/results?search_query=sinonasal+pleomorphic+adenoma+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+### 恶性肿瘤
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 754 | 鼻腔鼻窦鳞状细胞癌 | [Sinonasal Squamous Cell Carcinoma](https://www.youtube.com/results?search_query=sinonasal+squamous+cell+carcinoma+MRI+CT+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 758 | 嗅神经母细胞瘤 | [Esthesioneuroblastoma (Olfactory Neuroblastoma)](https://www.youtube.com/results?search_query=esthesioneuroblastoma+olfactory+neuroblastoma+MRI+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 762 | 鼻腔鼻窦黑色素瘤 | [Sinonasal Mucosal Melanoma MRI](https://www.youtube.com/results?search_query=sinonasal+mucosal+melanoma+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 764 | 鼻腔鼻窦腺癌 | [Sinonasal Adenocarcinoma (ITAC) Imaging](https://www.youtube.com/results?search_query=sinonasal+adenocarcinoma+radiology+MRI) | ASHNR / Radiopaedia | 待核实 |
+| 766 | 鼻腔鼻窦非霍奇金淋巴瘤 | [Sinonasal Lymphoma (NK/T-Cell & DLBCL)](https://www.youtube.com/results?search_query=sinonasal+lymphoma+NK+T+cell+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 770 | 鼻腔鼻窦神经内分泌癌 | [Sinonasal Neuroendocrine Carcinoma (SNEC)](https://www.youtube.com/results?search_query=sinonasal+neuroendocrine+carcinoma+SNEC+radiology) | ASHNR / ASNR | 待核实 |
+| 772 | 鼻腔鼻窦未分化癌 | [Sinonasal Undifferentiated Carcinoma (SNUC / SMARCB1)](https://www.youtube.com/results?search_query=sinonasal+undifferentiated+carcinoma+SNUC+radiology+MRI) | ASHNR / ASNR | 待核实 |
+| 773 | 鼻腔鼻窦腺样囊性癌 | [Sinonasal Adenoid Cystic Carcinoma & PNTS](https://www.youtube.com/results?search_query=sinonasal+adenoid+cystic+carcinoma+perineural+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 774 | 鼻腔鼻窦软骨肉瘤 | [Sinonasal Chondrosarcoma Imaging](https://www.youtube.com/results?search_query=sinonasal+chondrosarcoma+CT+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 775 | 鼻腔鼻窦骨肉瘤 | [Sinonasal Osteosarcoma Imaging](https://www.youtube.com/results?search_query=sinonasal+osteosarcoma+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+---
+
+## 第 22 部分 眼眶
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 778 | 眼眶概述 | [Orbital Anatomy & Spaces Overview](https://www.youtube.com/results?search_query=orbit+anatomy+spaces+MRI+CT+radiology+ASHNR) | ASHNR / Learn Neuroradiology | 待核实 |
+
+### 先天性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 782 | 眼组织缺损 | [Ocular Coloboma MRI & CT](https://www.youtube.com/results?search_query=ocular+coloboma+orbit+radiology+MRI) | SPR / Radiopaedia | 待核实 |
+| 786 | 永存原始玻璃体增殖症 | [Persistent Fetal Vasculature (PFV / PHPV)](https://www.youtube.com/results?search_query=persistent+fetal+vasculature+PHPV+PFV+radiology+MRI) | SPR / Radiopaedia | 待核实 |
+| 788 | Coats 病 | [Coats Disease Leukocoria Differential MRI](https://www.youtube.com/results?search_query=Coats+disease+orbit+MRI+radiology) | SPR / Radiopaedia | 待核实 |
+| 790 | 眼眶皮样囊肿及表皮样囊肿 | [Orbital Dermoid & Epidermoid Cyst](https://www.youtube.com/results?search_query=orbital+dermoid+epidermoid+cyst+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 794 | 眼眶神经纤维瘤病 1 型 | [Orbital NF1 Sphenoid Wing Dysplasia](https://www.youtube.com/results?search_query=orbital+NF1+sphenoid+wing+dysplasia+plexiform+radiology) | ASNR / SPR | 待核实 |
+
+### 血管性病变
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 798 | 眼眶淋巴管畸形 | [Orbital Lymphatic Malformation (ISSVA)](https://www.youtube.com/results?search_query=orbital+lymphatic+malformation+venolymphatic+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 802 | 眼眶静脉曲张 | [Orbital Varix Dynamic Valsalva CT/MRI](https://www.youtube.com/results?search_query=orbital+varix+Valsalva+radiology+CT+MRI) | ASHNR / Radiopaedia | 待核实 |
+| 804 | 眼眶海绵状静脉畸形（血管瘤） | [Orbital Cavernous Venous Malformation](https://www.youtube.com/results?search_query=orbital+cavernous+venous+malformation+hemangioma+MRI+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+
+### 感染性和炎性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 808 | 眼弓蛔虫病 | [Ocular Toxocariasis Imaging](https://www.youtube.com/results?search_query=ocular+toxocariasis+orbit+radiology+MRI) | SPR / Radiopaedia | 待核实 |
+| 810 | 眼眶骨膜下脓肿 | [Orbital Subperiosteal Abscess (Chandler)](https://www.youtube.com/results?search_query=orbital+subperiosteal+abscess+Chandler+CT+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 814 | 眼眶蜂窝织炎 | [Preseptal vs Postseptal Orbital Cellulitis](https://www.youtube.com/results?search_query=preseptal+postseptal+orbital+cellulitis+CT+radiology) | Navigating Radiology / Radiopaedia | 待核实 |
+| 816 | 特发性眼眶炎症（假瘤） | [Idiopathic Orbital Inflammation & IgG4-RD](https://www.youtube.com/results?search_query=idiopathic+orbital+inflammation+pseudotumor+IgG4+MRI+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 820 | 眼眶结节病 | [Orbital Sarcoidosis Imaging](https://www.youtube.com/results?search_query=orbital+sarcoidosis+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 822 | 甲状腺相关眼病 | [Thyroid Eye Disease (TED) MRI Activity](https://www.youtube.com/results?search_query=thyroid+eye+disease+orbitopathy+MRI+CT+radiology) | Learn Neuroradiology / ASHNR | 待核实 |
+| 826 | 视神经炎 | [Optic Neuritis (MS / NMOSD / MOGAD) MRI](https://www.youtube.com/results?search_query=optic+neuritis+MOGAD+NMOSD+MS+MRI+radiology) | ASNR / Learn Neuroradiology | 待核实 |
+
+### 肿瘤样病变
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 830 | 眼眶朗格汉斯细胞组织细胞增生症 | [Orbital Langerhans Cell Histiocytosis (LCH)](https://www.youtube.com/results?search_query=orbital+Langerhans+cell+histiocytosis+LCH+radiology) | SPR / Radiopaedia | 待核实 |
+
+### 良性肿瘤
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 832 | 眼眶婴幼儿血管瘤 | [Orbital Infantile Hemangioma MRI](https://www.youtube.com/results?search_query=orbital+infantile+hemangioma+MRI+radiology) | SPR / Radiopaedia | 待核实 |
+| 836 | 视路胶质瘤 | [Optic Pathway Glioma MRI](https://www.youtube.com/results?search_query=optic+pathway+glioma+NF1+MRI+radiology) | ASNR / Learn Neuroradiology | 待核实 |
+| 840 | 视神经鞘脑膜瘤 | [Optic Nerve Sheath Meningioma (Tram-Track)](https://www.youtube.com/results?search_query=optic+nerve+sheath+meningioma+MRI+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 844 | 泪腺良性混合瘤 | [Lacrimal Gland Pleomorphic Adenoma](https://www.youtube.com/results?search_query=lacrimal+gland+pleomorphic+adenoma+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+### 恶性肿瘤
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 846 | 视网膜母细胞瘤 | [Retinoblastoma MRI Staging & High-Risk](https://www.youtube.com/results?search_query=retinoblastoma+MRI+staging+radiology+SPR) | SPR / ASNR | 待核实 |
+| 850 | 眼球黑色素瘤 | [Uveal / Ocular Melanoma MRI](https://www.youtube.com/results?search_query=uveal+ocular+melanoma+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 854 | 眼眶淋巴组织增生性病变 | [Orbital Lymphoproliferative Disorder / Lymphoma](https://www.youtube.com/results?search_query=orbital+lymphoma+lymphoproliferative+MRI+DWI+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 858 | 泪腺癌 | [Lacrimal Gland Adenoid Cystic Carcinoma](https://www.youtube.com/results?search_query=lacrimal+gland+carcinoma+adenoid+cystic+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+---
+
+## 第 23 部分 颅底病变
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 862 | 颅底病变概述 | [Skull Base Anatomy & Foramina Overview](https://www.youtube.com/results?search_query=skull+base+anatomy+foramina+pathology+radiology+ASHNR) | ASHNR / Learn Neuroradiology | 待核实 |
+
+### 斜坡
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 868 | 脊索残余物 | [Ecchordosis Physaliphora vs Chordoma](https://www.youtube.com/results?search_query=ecchordosis+physaliphora+clivus+MRI+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 870 | 大舟状窝 | [Fossa Navicularis Magna CT/MRI](https://www.youtube.com/results?search_query=fossa+navicularis+magna+clivus+radiology) | Radiopaedia / ASHNR | 待核实 |
+| 872 | 侵袭性垂体大腺瘤 | [Invasive Pituitary Macroadenoma (Knosp)](https://www.youtube.com/results?search_query=invasive+pituitary+macroadenoma+Knosp+clivus+MRI+radiology) | ASNR / Learn Neuroradiology | 待核实 |
+| 874 | 脊索瘤 | [Clival Chordoma vs Chondrosarcoma](https://www.youtube.com/results?search_query=clival+chordoma+MRI+CT+radiology+ASNR) | ASNR / Learn Neuroradiology | 待核实 |
+
+### 蝶骨
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 878 | 永存颅咽管 | [Persistent Craniopharyngeal Canal](https://www.youtube.com/results?search_query=persistent+craniopharyngeal+canal+radiology) | ASNR / Radiopaedia | 待核实 |
+| 880 | 蝶骨良性脂肪病变 | [Arrested Pneumatization of Sphenoid Sinus](https://www.youtube.com/results?search_query=arrested+pneumatization+sphenoid+sinus+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 881 | 颅底中央区三叉神经鞘瘤 | [Trigeminal Schwannoma Central Skull Base](https://www.youtube.com/results?search_query=trigeminal+schwannoma+Meckel+cave+MRI+radiology) | ASNR / Radiopaedia | 待核实 |
+
+### 枕骨
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 882 | 舌下神经鞘瘤 | [Hypoglossal Canal Schwannoma](https://www.youtube.com/results?search_query=hypoglossal+nerve+schwannoma+skull+base+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+### 颈静脉孔
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 884 | 颈静脉球假性病变 | [Jugular Bulb Pseudolesion MRI](https://www.youtube.com/results?search_query=jugular+bulb+pseudolesion+asymmetric+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 886 | 颈静脉球高位 | [High-Riding Jugular Bulb Imaging](https://www.youtube.com/results?search_query=high+riding+jugular+bulb+temporal+bone+CT+radiology) | Radiopaedia / ASHNR | 待核实 |
+| 888 | 颈静脉球裸露 | [Dehiscent Jugular Bulb CT Imaging](https://www.youtube.com/results?search_query=dehiscent+jugular+bulb+CT+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 890 | 颈静脉球憩室 | [Jugular Bulb Diverticulum Imaging](https://www.youtube.com/results?search_query=jugular+bulb+diverticulum+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 892 | 颈静脉球副神经节瘤 | [Glomus Jugulare Paraganglioma (SDHx)](https://www.youtube.com/results?search_query=glomus+jugulare+paraganglioma+MRI+CT+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 896 | 颈静脉孔神经鞘瘤 | [Jugular Foramen Schwannoma MRI/CT](https://www.youtube.com/results?search_query=jugular+foramen+schwannoma+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 900 | 颈静脉孔脑膜瘤 | [Jugular Foramen Meningioma Imaging](https://www.youtube.com/results?search_query=jugular+foramen+meningioma+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+### 静脉窦
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 902 | 硬脑膜窦和异位蛛网膜颗粒 | [Arachnoid Granulations vs Sinus Thrombosis](https://www.youtube.com/results?search_query=arachnoid+granulations+dural+venous+sinus+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 906 | 颅底硬膜窦血栓形成 | [Cerebral Dural Venous Sinus Thrombosis](https://www.youtube.com/results?search_query=dural+venous+sinus+thrombosis+CT+MRI+radiology) | Learn Neuroradiology / ASNR | 待核实 |
+| 910 | 海绵窦血栓形成 | [Cavernous Sinus Thrombosis Imaging](https://www.youtube.com/results?search_query=cavernous+sinus+thrombosis+MRI+CT+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 912 | 硬脑膜动静脉瘘 | [Dural Arteriovenous Fistula (dAVF) MRI/DSA](https://www.youtube.com/results?search_query=dural+arteriovenous+fistula+dAVF+neuroradiology) | ASNR / Learn Neuroradiology | 待核实 |
+
+### 弥漫的或多病灶颅底疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 916 | 颅底脑膨出 | [Skull Base Cephalocele / Encephalocele](https://www.youtube.com/results?search_query=skull+base+encephalocele+cephalocele+MRI+CT+radiology) | ASHNR / ASNR | 待核实 |
+| 920 | 颅底脑脊液漏 | [Skull Base CSF Leak CT/MR Cisternography](https://www.youtube.com/results?search_query=skull+base+CSF+leak+CT+cisternography+MRI+radiology) | ASHNR / ASNR | 待核实 |
+| 922 | 颅底纤维结构发育不良 | [Skull Base Fibrous Dysplasia Imaging](https://www.youtube.com/results?search_query=skull+base+fibrous+dysplasia+CT+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 926 | 颅底 Paget 病 | [Paget Disease of the Skull Base](https://www.youtube.com/results?search_query=Paget+disease+skull+base+radiology+CT+MRI) | Radiopaedia / ASNR | 待核实 |
+| 928 | 颅底朗格汉斯细胞组织细胞增生症 | [Skull Base Langerhans Cell Histiocytosis](https://www.youtube.com/results?search_query=skull+base+Langerhans+cell+histiocytosis+radiology) | SPR / Radiopaedia | 待核实 |
+| 932 | 颅底骨硬化病 | [Skull Base Osteopetrosis Imaging](https://www.youtube.com/results?search_query=osteopetrosis+skull+base+radiology) | Radiopaedia / SPR | 待核实 |
+| 934 | 颅内特发性炎性假瘤 | [Skull Base IgG4-RD / Inflammatory Pseudotumor](https://www.youtube.com/results?search_query=skull+base+IgG4+related+disease+inflammatory+pseudotumor+radiology) | ASHNR / ASNR | 待核实 |
+| 938 | 颅底骨巨细胞瘤 | [Skull Base Giant Cell Tumor of Bone](https://www.youtube.com/results?search_query=skull+base+giant+cell+tumor+radiology+MRI) | ASNR / Radiopaedia | 待核实 |
+| 940 | 颅底脑膜瘤 | [Skull Base Meningioma MRI & CT](https://www.youtube.com/results?search_query=skull+base+meningioma+MRI+radiology+ASNR) | ASNR / Learn Neuroradiology | 待核实 |
+| 944 | 颅底浆细胞瘤 | [Skull Base Solitary Plasmacytoma](https://www.youtube.com/results?search_query=skull+base+plasmacytoma+MRI+radiology) | ASNR / Radiopaedia | 待核实 |
+| 948 | 颅底多发性骨髓瘤 | [Skull Base Multiple Myeloma Imaging](https://www.youtube.com/results?search_query=skull+base+multiple+myeloma+MRI+CT+radiology) | ASNR / Radiopaedia | 待核实 |
+| 950 | 颅底转移瘤 | [Skull Base Metastases MRI](https://www.youtube.com/results?search_query=skull+base+metastases+clivus+MRI+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 952 | 颅底软骨肉瘤 | [Skull Base Chondrosarcoma (Petro-Occipital)](https://www.youtube.com/results?search_query=skull+base+chondrosarcoma+MRI+CT+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 956 | 颅底骨肉瘤 | [Skull Base Osteosarcoma Imaging](https://www.youtube.com/results?search_query=skull+base+osteosarcoma+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 958 | 颅底骨髓炎 | [Skull Base Osteomyelitis (Central & Lateral)](https://www.youtube.com/results?search_query=skull+base+osteomyelitis+MRI+CT+radiology+ASHNR) | ASHNR / Learn Neuroradiology | 待核实 |
+
+---
+
+## 第 24 部分 颅底和面部创伤
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 964 | 颅底和面部创伤概述 | [Facial & Skull Base Trauma CT Approach](https://www.youtube.com/results?search_query=facial+and+skull+base+trauma+CT+radiology+ASHNR) | ASHNR / Navigating Radiology | 待核实 |
+
+### 颅底
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 968 | 颞骨骨折 | [Temporal Bone Fractures (Otic Capsule Classification)](https://www.youtube.com/results?search_query=temporal+bone+fracture+otic+capsule+CT+radiology) | Learn Neuroradiology / ASHNR | 待核实 |
+| 972 | 听骨链脱位和骨折 | [Ossicular Chain Dislocation & Fracture CT](https://www.youtube.com/results?search_query=ossicular+chain+dislocation+fracture+temporal+bone+CT+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 974 | 颅底创伤 | [Skull Base Trauma & Vascular Injury (BCVI)](https://www.youtube.com/results?search_query=skull+base+fracture+trauma+CTA+radiology) | ASNR / Radiopaedia | 待核实 |
+
+### 面骨
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 978 | 眼眶异物 | [Orbital Foreign Body & Globe Rupture CT](https://www.youtube.com/results?search_query=orbital+foreign+body+globe+rupture+CT+radiology) | Navigating Radiology / Radiopaedia | 待核实 |
+| 980 | 眼眶爆裂骨折 | [Orbital Blowout Fracture CT](https://www.youtube.com/results?search_query=orbital+blowout+fracture+CT+radiology) | Navigating Radiology / Radiopaedia | 待核实 |
+| 982 | 横贯面部骨折（Le Fort） | [Le Fort Facial Fractures Made Simple](https://www.youtube.com/results?search_query=Le+Fort+fractures+CT+radiology) | Navigating Radiology / Learn Neuroradiology | 待核实 |
+| 986 | 颧上颌复合体骨折 | [Zygomaticomaxillary Complex (ZMC) Fracture](https://www.youtube.com/results?search_query=zygomaticomaxillary+complex+ZMC+tripod+fracture+CT+radiology) | Navigating Radiology / Radiopaedia | 待核实 |
+| 988 | 复杂面部骨折 | [Panfacial & Complex Facial Fractures](https://www.youtube.com/results?search_query=panfacial+complex+facial+fractures+CT+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 990 | 鼻眶筛骨骨折 | [Naso-Orbito-Ethmoid (NOE) Fracture CT](https://www.youtube.com/results?search_query=naso+orbito+ethmoid+NOE+fracture+CT+radiology) | ASHNR / Navigating Radiology | 待核实 |
+| 992 | 下颌骨骨折 | [Mandibular Fractures CT Imaging](https://www.youtube.com/results?search_query=mandibular+fracture+CT+radiology) | Navigating Radiology / Radiopaedia | 待核实 |
+| 994 | 颞下颌关节盘移位 | [TMJ Internal Derangement & Disc Displacement MRI](https://www.youtube.com/results?search_query=TMJ+disc+displacement+internal+derangement+MRI+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+
+---
+
+## 第 25 部分 颞骨
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 998 | 颞骨概述 | [Temporal Bone Anatomy & Photon-Counting CT](https://www.youtube.com/results?search_query=temporal+bone+anatomy+CT+MRI+radiology+ASHNR) | ASHNR / Learn Neuroradiology | 待核实 |
+
+### 外耳道
+
+#### 先天性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1004 | 鼓孔 | [Foramen of Huschke (Foramen Tympanicum)](https://www.youtube.com/results?search_query=foramen+of+Huschke+temporal+bone+CT+radiology) | Radiopaedia / ASHNR | 待核实 |
+| 1006 | 先天性外中耳畸形 | [Congenital Aural Atresia (Jahrsdoerfer Score)](https://www.youtube.com/results?search_query=congenital+aural+atresia+Jahrsdoerfer+temporal+bone+CT+radiology) | SPR / ASHNR | 待核实 |
+
+#### 感染性和炎性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1010 | 坏死性外耳道炎 | [Necrotizing (Malignant) Otitis Externa](https://www.youtube.com/results?search_query=necrotizing+malignant+otitis+externa+CT+MRI+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 1012 | 耵聍栓塞 | [Keratosis Obturans vs EAC Cholesteatoma](https://www.youtube.com/results?search_query=keratosis+obturans+external+auditory+canal+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1014 | 外耳道内段纤维化 | [Medial Canal Fibrosis Temporal Bone](https://www.youtube.com/results?search_query=medial+canal+fibrosis+temporal+bone+CT+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1016 | 外耳道获得性胆脂瘤 | [Acquired External Auditory Canal Cholesteatoma](https://www.youtube.com/results?search_query=external+auditory+canal+cholesteatoma+CT+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+#### 良性和恶性肿瘤
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1020 | 外耳道骨瘤 | [External Auditory Canal Osteoma vs Exostosis](https://www.youtube.com/results?search_query=external+auditory+canal+osteoma+vs+exostosis+CT+radiology) | Radiopaedia / ASHNR | 待核实 |
+| 1022 | 外耳道外生骨疣 | [External Auditory Canal Exostosis (Surfer's Ear)](https://www.youtube.com/results?search_query=external+auditory+canal+exostosis+surfers+ear+CT+radiology) | Radiopaedia / ASHNR | 待核实 |
+| 1024 | 外耳道鳞状细胞癌 | [External Auditory Canal SCC Staging](https://www.youtube.com/results?search_query=external+auditory+canal+squamous+cell+carcinoma+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+### 中耳-乳突
+
+#### 先天性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1026 | 先天性中耳胆脂瘤 | [Congenital Middle Ear Cholesteatoma (Non-EPI DWI)](https://www.youtube.com/results?search_query=congenital+middle+ear+cholesteatoma+CT+DWI+MRI+radiology) | ASHNR / SPR | 待核实 |
+| 1030 | 先天性乳突胆脂瘤 | [Congenital Mastoid Cholesteatoma](https://www.youtube.com/results?search_query=congenital+mastoid+cholesteatoma+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1032 | 卵圆窗闭锁 | [Congenital Oval Window Atresia CT](https://www.youtube.com/results?search_query=congenital+oval+window+atresia+temporal+bone+CT+radiology) | SPR / ASHNR | 待核实 |
+| 1034 | 颈内动脉外移 | [Lateralized Internal Carotid Artery Temporal Bone](https://www.youtube.com/results?search_query=lateralized+internal+carotid+artery+middle+ear+CT+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1036 | 迷走颈内动脉 | [Aberrant Internal Carotid Artery Middle Ear](https://www.youtube.com/results?search_query=aberrant+internal+carotid+artery+middle+ear+CT+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 1040 | 永存镫骨动脉 | [Persistent Stapedial Artery CT Imaging](https://www.youtube.com/results?search_query=persistent+stapedial+artery+temporal+bone+CT+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+#### 感染性和炎性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1042 | 伴有并发症的融合性中耳乳突炎 | [Coalescent Otomastoiditis & Bezold Abscess](https://www.youtube.com/results?search_query=coalescent+mastoiditis+complications+CT+MRI+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 1046 | 慢性中耳乳突炎伴听小骨侵蚀 | [Chronic Otomastoiditis & Ossicular Erosion](https://www.youtube.com/results?search_query=chronic+otomastoiditis+ossicular+erosion+CT+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1048 | 慢性中耳乳突炎伴鼓室硬化症 | [Tympanosclerosis Temporal Bone CT](https://www.youtube.com/results?search_query=tympanosclerosis+temporal+bone+CT+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1050 | 鼓膜松弛部胆脂瘤 | [Pars Flaccida (Prussak Space) Cholesteatoma](https://www.youtube.com/results?search_query=pars+flaccida+cholesteatoma+Prussak+space+CT+DWI+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 1054 | 鼓膜紧张部胆脂瘤 | [Pars Tensa Cholesteatoma CT & DWI MRI](https://www.youtube.com/results?search_query=pars+tensa+cholesteatoma+CT+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1058 | 壁胆脂瘤 | [Mural Cholesteatoma (Automastoidectomy)](https://www.youtube.com/results?search_query=mural+cholesteatoma+automastoidectomy+CT+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1060 | 中耳胆固醇肉芽肿 | [Middle Ear Cholesterol Granuloma MRI](https://www.youtube.com/results?search_query=middle+ear+cholesterol+granuloma+MRI+CT+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+#### 良性和恶性肿瘤
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1064 | 鼓室球副神经节瘤 | [Glomus Tympanicum Paraganglioma](https://www.youtube.com/results?search_query=glomus+tympanicum+paraganglioma+CT+MRI+radiology) | Learn Neuroradiology / ASHNR | 待核实 |
+| 1068 | 颞骨脑膜瘤 | [Temporal Bone / Tegmen Meningioma](https://www.youtube.com/results?search_query=temporal+bone+meningioma+CT+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1072 | 中耳神经鞘瘤 | [Middle Ear Facial / Jacobson Schwannoma](https://www.youtube.com/results?search_query=middle+ear+schwannoma+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1074 | 中耳腺瘤 | [Middle Ear Neuroendocrine Tumor (MeNET / Adenoma)](https://www.youtube.com/results?search_query=middle+ear+adenoma+neuroendocrine+tumor+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1076 | 颞骨横纹肌肉瘤 | [Temporal Bone Rhabdomyosarcoma](https://www.youtube.com/results?search_query=temporal+bone+rhabdomyosarcoma+pediatric+radiology) | SPR / ASHNR | 待核实 |
+
+#### 其他
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1080 | 颞骨脑膨出 | [Temporal Bone Tegmen Defect & Encephalocele](https://www.youtube.com/results?search_query=temporal+bone+tegmen+encephalocele+cephalocele+MRI+CT+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 1082 | 听小骨假体 | [Ossicular Prosthesis (PORP / TORP / Stapes) CT](https://www.youtube.com/results?search_query=ossicular+prosthesis+stapes+PORP+TORP+CT+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+### 内耳
+
+#### 假性病变
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1086 | 岩乳管 | [Petromastoid (Subarcuate) Canal CT](https://www.youtube.com/results?search_query=petromastoid+canal+temporal+bone+CT+radiology) | Radiopaedia / ASHNR | 待核实 |
+| 1088 | 耳蜗裂 | [Cochlear Cleft vs Otosclerosis CT](https://www.youtube.com/results?search_query=cochlear+cleft+temporal+bone+CT+radiology) | SPR / Radiopaedia | 待核实 |
+
+#### 先天性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1090 | 迷路未发育 | [Complete Labyrinthine Aplasia (Michel Deformity)](https://www.youtube.com/results?search_query=complete+labyrinthine+aplasia+Michel+deformity+CT+MRI+radiology) | ASHNR / SPR | 待核实 |
+| 1092 | 耳蜗未发育 | [Cochlear Aplasia (Sennaroglu Classification)](https://www.youtube.com/results?search_query=cochlear+aplasia+Sennaroglu+inner+ear+malformation+radiology) | ASHNR / SPR | 待核实 |
+| 1094 | 耳蜗发育不良 | [Cochlear Hypoplasia Types I–IV](https://www.youtube.com/results?search_query=cochlear+hypoplasia+inner+ear+malformation+CT+radiology) | ASHNR / SPR | 待核实 |
+| 1096 | 共腔畸形 | [Common Cavity Inner Ear Malformation](https://www.youtube.com/results?search_query=common+cavity+malformation+inner+ear+CT+MRI+radiology) | ASHNR / SPR | 待核实 |
+| 1098 | 囊状耳蜗前庭畸形 | [Cystic Cochleovestibular Anomaly Imaging](https://www.youtube.com/results?search_query=cystic+cochleovestibular+anomaly+inner+ear+radiology) | SPR / ASHNR | 待核实 |
+| 1100 | 耳蜗不完全分隔Ⅰ型（IP-Ⅰ） | [Incomplete Partition Type I (IP-I)](https://www.youtube.com/results?search_query=incomplete+partition+type+I+IP+1+cochlear+malformation+radiology) | ASHNR / SPR | 待核实 |
+| 1102 | 耳蜗不完全分隔Ⅱ型（IP-Ⅱ） | [Incomplete Partition Type II (Mondini)](https://www.youtube.com/results?search_query=incomplete+partition+type+II+Mondini+malformation+radiology) | ASHNR / SPR | 待核实 |
+| 1104 | 大前庭导水管 | [Enlarged Vestibular Aqueduct (EVA / Pendred)](https://www.youtube.com/results?search_query=enlarged+vestibular+aqueduct+EVA+CT+MRI+radiology) | Learn Neuroradiology / SPR | 待核实 |
+| 1108 | 蜗神经和蜗神经管未发育-发育不良 | [Cochlear Nerve & Aperture Deficiency MRI/CT](https://www.youtube.com/results?search_query=cochlear+nerve+aplasia+hypoplasia+aperture+stenosis+MRI+radiology) | ASHNR / SPR | 待核实 |
+| 1110 | 半规管发育不良-未发育 | [Semicircular Canal Hypoplasia & Aplasia](https://www.youtube.com/results?search_query=semicircular+canal+aplasia+hypoplasia+radiology) | SPR / ASHNR | 待核实 |
+| 1111 | 球形半规管-前庭畸形 | [Lateral Semicircular Canal-Vestibule Dysplasia](https://www.youtube.com/results?search_query=lateral+semicircular+canal+vestibule+dysplasia+radiology) | SPR / ASHNR | 待核实 |
+
+#### 感染性和炎性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1112 | 迷路炎 | [Labyrinthitis & Delayed Post-Contrast FLAIR](https://www.youtube.com/results?search_query=labyrinthitis+MRI+FLAIR+inner+ear+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1114 | 耳梅毒 | [Otosyphilis Temporal Bone CT & MRI](https://www.youtube.com/results?search_query=otosyphilis+temporal+bone+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1116 | 迷路骨化 | [Labyrinthitis Ossificans CT & T2 MRI](https://www.youtube.com/results?search_query=labyrinthitis+ossificans+CT+MRI+radiology) | Learn Neuroradiology / ASHNR | 待核实 |
+| 1120 | 耳硬化症 | [Otosclerosis (Fenestral & Retrofenestral) CT](https://www.youtube.com/results?search_query=otosclerosis+otospongiosis+temporal+bone+CT+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 1124 | 颞骨成骨不全症 | [Temporal Bone Osteogenesis Imperfecta](https://www.youtube.com/results?search_query=osteogenesis+imperfecta+temporal+bone+CT+radiology) | ASHNR / SPR | 待核实 |
+
+#### 良性和恶性肿瘤
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1126 | 迷路神经鞘瘤 | [Intralabyrinthine Schwannoma MRI](https://www.youtube.com/results?search_query=intralabyrinthine+schwannoma+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1130 | 内淋巴囊肿瘤 | [Endolymphatic Sac Tumor (ELST / VHL)](https://www.youtube.com/results?search_query=endolymphatic+sac+tumor+ELST+VHL+MRI+CT+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+
+#### 其他
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1132 | 迷路内出血 | [Intralabyrinthine Hemorrhage T1 MRI](https://www.youtube.com/results?search_query=intralabyrinthine+hemorrhage+T1+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1134 | 半规管裂 | [Superior Semicircular Canal Dehiscence (SSCD / Poschl)](https://www.youtube.com/results?search_query=superior+semicircular+canal+dehiscence+SSCD+CT+Poschl+radiology) | Learn Neuroradiology / ASHNR | 待核实 |
+| 1136 | 耳蜗植入 | [Cochlear Implant Pre- & Post-Op Imaging](https://www.youtube.com/results?search_query=cochlear+implant+imaging+CT+MRI+radiology+ASHNR) | ASHNR / SPR | 待核实 |
+
+### 岩尖
+
+#### 假性病变
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1140 | 岩尖骨髓不对称 | [Asymmetric Petrous Apex Fatty Marrow](https://www.youtube.com/results?search_query=asymmetric+petrous+apex+marrow+MRI+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 1142 | 岩尖脑膨出 | [Petrous Apex Cephalocele MRI](https://www.youtube.com/results?search_query=petrous+apex+cephalocele+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+#### 先天性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1144 | 先天性岩尖胆脂瘤 | [Congenital Petrous Apex Cholesteatoma](https://www.youtube.com/results?search_query=petrous+apex+cholesteatoma+DWI+MRI+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+
+#### 感染性和炎性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1148 | 岩尖液体潴留 | [Petrous Apex Trapped Fluid / Effusion](https://www.youtube.com/results?search_query=petrous+apex+effusion+trapped+fluid+MRI+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 1150 | 岩尖黏液囊肿 | [Petrous Apex Mucocele Imaging](https://www.youtube.com/results?search_query=petrous+apex+mucocele+CT+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1152 | 岩尖胆固醇肉芽肿 | [Petrous Apex Cholesterol Granuloma](https://www.youtube.com/results?search_query=petrous+apex+cholesterol+granuloma+MRI+CT+radiology) | Learn Neuroradiology / ASHNR | 待核实 |
+| 1156 | 岩尖炎 | [Petrous Apicitis (Gradenigo Syndrome)](https://www.youtube.com/results?search_query=petrous+apicitis+Gradenigo+syndrome+MRI+CT+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+
+#### 血管性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1160 | 岩尖颈内动脉动脉瘤 | [Petrous Internal Carotid Artery Aneurysm](https://www.youtube.com/results?search_query=petrous+internal+carotid+artery+aneurysm+radiology) | ASNR / Radiopaedia | 待核实 |
+
+### 颞骨内面神经
+
+#### 假性病变
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1162 | 颞骨内面神经强化 | [Normal vs Abnormal Facial Nerve Enhancement](https://www.youtube.com/results?search_query=facial+nerve+enhancement+normal+abnormal+MRI+radiology) | Learn Neuroradiology / ASHNR | 待核实 |
+| 1164 | 中耳面神经脱垂 | [Dehiscent / Prolapsed Tympanic Facial Nerve](https://www.youtube.com/results?search_query=dehiscent+tympanic+facial+nerve+canal+CT+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+#### 感染性和炎性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1166 | Bell 麻痹 | [Bell Palsy Facial Nerve MRI](https://www.youtube.com/results?search_query=Bell+palsy+facial+nerve+MRI+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+
+#### 良性和恶性肿瘤
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1170 | 颞骨面神经静脉畸形（血管瘤） | [Facial Nerve Venous Malformation (Geniculate)](https://www.youtube.com/results?search_query=facial+nerve+venous+malformation+hemangioma+geniculate+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1174 | 颞骨面神经鞘瘤 | [Intratemporal Facial Nerve Schwannoma](https://www.youtube.com/results?search_query=facial+nerve+schwannoma+temporal+bone+MRI+CT+radiology) | ASHNR / Learn Neuroradiology | 待核实 |
+| 1178 | 腮腺嗜神经恶性肿瘤侵犯面神经颞骨段 | [Perineural Spread Along Facial Nerve (Parotid)](https://www.youtube.com/results?search_query=perineural+spread+facial+nerve+parotid+malignancy+MRI+radiology) | ASHNR / ASNR | 待核实 |
+
+### 颞骨，无确切解剖定位
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1182 | 颞骨脑脊液漏 | [Temporal Bone CSF Leak & Tegmen Imaging](https://www.youtube.com/results?search_query=temporal+bone+CSF+leak+CT+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1184 | 颞骨蛛网膜颗粒 | [Temporal Bone Arachnoid Granulations](https://www.youtube.com/results?search_query=temporal+bone+arachnoid+granulations+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1186 | 颞骨骨纤维结构发育不良 | [Temporal Bone Fibrous Dysplasia](https://www.youtube.com/results?search_query=temporal+bone+fibrous+dysplasia+CT+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1188 | 颞骨 Paget 病 | [Temporal Bone Paget Disease CT](https://www.youtube.com/results?search_query=temporal+bone+Paget+disease+CT+radiology) | Radiopaedia / ASHNR | 待核实 |
+| 1190 | 颞骨朗格汉斯细胞组织细胞增生症 | [Temporal Bone LCH Pediatric Imaging](https://www.youtube.com/results?search_query=temporal+bone+Langerhans+cell+histiocytosis+LCH+radiology) | SPR / Radiopaedia | 待核实 |
+| 1192 | 颞骨转移瘤 | [Temporal Bone Metastases Imaging](https://www.youtube.com/results?search_query=temporal+bone+metastasis+CT+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1194 | 颞骨放射性骨坏死 | [Temporal Bone Osteoradionecrosis](https://www.youtube.com/results?search_query=temporal+bone+osteoradionecrosis+CT+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+---
+
+## 第 26 部分 桥小脑角-内耳道
+
+### 简介和概述
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1198 | 桥小脑角-内耳道概述 | [CPA-IAC Anatomy & Differential Overview](https://www.youtube.com/results?search_query=cerebellopontine+angle+CPA+IAC+MRI+radiology+overview) | Learn Neuroradiology / ASHNR | 待核实 |
+
+### 先天性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1202 | 桥小脑角-内耳道表皮样囊肿 | [CPA Epidermoid Cyst DWI MRI](https://www.youtube.com/results?search_query=CPA+cerebellopontine+angle+epidermoid+cyst+DWI+MRI+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 1206 | 桥小脑角-内耳道蛛网膜囊肿 | [CPA Arachnoid Cyst vs Epidermoid](https://www.youtube.com/results?search_query=CPA+arachnoid+cyst+vs+epidermoid+MRI+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 1210 | 桥小脑角-内耳道脂肪瘤 | [CPA-IAC Lipoma MRI](https://www.youtube.com/results?search_query=CPA+IAC+lipoma+MRI+radiology) | Radiopaedia / ASHNR | 待核实 |
+| 1214 | 内耳道血管畸形 | [IAC Vascular Loop & Cavernous Malformation](https://www.youtube.com/results?search_query=IAC+internal+auditory+canal+vascular+malformation+loop+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+
+### 感染性和炎性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1216 | 桥小脑角-内耳道脑膜炎 | [CPA-IAC Meningitis & Cranial Neuritis](https://www.youtube.com/results?search_query=CPA+IAC+leptomeningeal+enhancement+meningitis+MRI+radiology) | ASNR / Radiopaedia | 待核实 |
+| 1218 | Ramsay Hunt 综合征 | [Ramsay Hunt Syndrome (Herpes Zoster Oticus)](https://www.youtube.com/results?search_query=Ramsay+Hunt+syndrome+MRI+facial+nerve+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1220 | 桥小脑角-内耳道神经结节病 | [CPA-IAC Neurosarcoidosis MRI](https://www.youtube.com/results?search_query=CPA+IAC+neurosarcoidosis+cranial+nerve+MRI+radiology) | ASNR / Learn Neuroradiology | 待核实 |
+
+### 良性和恶性肿瘤
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1222 | 前庭神经鞘瘤 | [Vestibular Schwannoma (Koos Grading & Follow-Up)](https://www.youtube.com/results?search_query=vestibular+schwannoma+acoustic+neuroma+Koos+MRI+radiology) | Learn Neuroradiology / ASNR | 待核实 |
+| 1226 | 婴幼儿血管瘤并发 PHACES 综合征 | [PHACES Syndrome & CPA Infantile Hemangioma](https://www.youtube.com/results?search_query=PHACES+syndrome+infantile+hemangioma+CPA+MRI+radiology) | SPR / ASNR | 待核实 |
+| 1228 | 桥小脑角-内耳道脑膜瘤 | [CPA Meningioma vs Vestibular Schwannoma](https://www.youtube.com/results?search_query=CPA+meningioma+vs+vestibular+schwannoma+MRI+radiology) | Learn Neuroradiology / Radiopaedia | 待核实 |
+| 1232 | 桥小脑角-内耳道面神经鞘瘤 | [CPA-IAC Facial Nerve Schwannoma](https://www.youtube.com/results?search_query=CPA+IAC+facial+nerve+schwannoma+MRI+radiology) | ASHNR / Radiopaedia | 待核实 |
+| 1234 | 桥小脑角-内耳道转移瘤 | [CPA-IAC Leptomeningeal Metastases](https://www.youtube.com/results?search_query=CPA+IAC+metastasis+leptomeningeal+MRI+radiology) | ASNR / Radiopaedia | 待核实 |
+
+### 血管性疾病
+
+| 页码 | 图书目录条目 | YouTube 前沿检索直达（含最新学科术语） | 推荐权威频道/作者（待核实） | 视频时长（待核实） |
+| :--- | :--- | :--- | :--- | :--- |
+| 1238 | 三叉神经痛 | [Trigeminal Neuralgia Neurovascular Compression (FIESTA/CISS)](https://www.youtube.com/results?search_query=trigeminal+neuralgia+neurovascular+compression+MRI+CISS+radiology) | Learn Neuroradiology / ASNR | 待核实 |
+| 1240 | 偏侧面肌痉挛 | [Hemifacial Spasm Neurovascular Compression MRI](https://www.youtube.com/results?search_query=hemifacial+spasm+neurovascular+compression+MRI+radiology) | Learn Neuroradiology / ASNR | 待核实 |
+| 1242 | 桥小脑角-内耳道动脉瘤 | [CPA-IAC AICA / PICA Aneurysm](https://www.youtube.com/results?search_query=CPA+IAC+AICA+aneurysm+MRI+CTA+radiology) | ASNR / Radiopaedia | 待核实 |
+| 1244 | 桥小脑角-内耳道表面铁沉积症 | [Superficial Siderosis of CNS (SWI / T2*)](https://www.youtube.com/results?search_query=superficial+siderosis+CNS+CPA+MRI+SWI+radiology) | Learn Neuroradiology / ASNR | 待核实 |
 
 ---
 [返回总目录](../README.md)
