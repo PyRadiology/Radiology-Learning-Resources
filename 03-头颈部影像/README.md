@@ -250,5 +250,52 @@
 | 374 | 头颈部窦组织细胞增生症（Rosai-Dorfman）（H. Ric Harnsberger, MD） | [Cervical Lymph Nodes and Head & Neck Lymphoma](http://www.youtube.com/watch?v=bW7R3chDPu4) + [The Radiology Assistant: Cervical Nodes](https://radiologyassistant.nl/head-neck/cervical-node-mapping/cervical-node-map) | APDR (Dr. C. Douglas Phillips) / Radiology Assistant | 59:55 / 2020–2022 |
 | 376 | 头颈部纤维瘤病（Patricia A. Hudgins, MD, FACD） | [Imaging of Benign Solid Neck Masses, Part 2 of 3](http://www.youtube.com/watch?v=x7deTVaGA_A) + [The Radiology Assistant: Suprahyoid Neck](https://radiologyassistant.nl/head-neck/infrahyoid-neck/Suprahyoid-neck-MR-Pathology) | Barton Branstetter / Radiology Assistant | 16:02 / 2021–2026 |
 
+## 第 14 部分 口腔
+
+- **382 口腔概述**（*H. Ric Harnsberger, MD*）
+  - 🎥 视频：[Imaging Anatomy of the Oral Cavity... made Easy](http://www.youtube.com/watch?v=C1dnovyfVoc) | 👤 作者/频道：The Neuroradiologist | ⏱ 时长：`55:30` | 📅 发布：`2025-08`
+
+### 假性病变
+- **388 舌下神经运动支去神经支配**（*Richard H. Wiggins, III, MD, CIIP, FSIM*）
+  - 🎥 视频：[Imaging Anatomy of the Oral Cavity... made Easy（33:46 舌运动神经支配专题）](http://www.youtube.com/watch?v=C1dnovyfVoc) | 👤 作者/频道：The Neuroradiologist | ⏱ 时长：`55:30` | 📅 发布：`2025-08`
+
+### 先天性疾病
+- **390 颌下间隙副涎腺组织**（*Daniel E. Meltzer, MD*）
+  - 🎥 视频：[Imaging Anatomy of the Oral Cavity... made Easy（35:11 口底与舌下/颌下间隙）](http://www.youtube.com/watch?v=C1dnovyfVoc) | 👤 作者/频道：The Neuroradiologist | ⏱ 时长：`55:30` | 📅 发布：`2025-08`
+- **392 口腔皮样囊肿和表皮样囊肿**（*Daniel E. Meltzer, MD*）
+  - 🎥 视频：[Pediatric Cystic Head & Neck Masses: MRI, CT & Ultrasound Case Review](http://www.youtube.com/watch?v=xpAyhihcRUs) | 👤 作者/频道：Michigan Medicine（Dr. Swati Mody） | ⏱ 时长：`16:11` | 📅 发布：`2025-07`
+- **396 口腔淋巴管畸形**（*Bronwyn E. Hamilton, MD*）
+  - 🎥 视频：[Cervical Lymph Nodes and Head and Neck Lymphoma & Vascular Lesions of the Head and Neck](http://www.youtube.com/watch?v=bW7R3chDPu4) | 👤 作者/频道：Association of Program Directors in Radiology（Deborah Shatzkes, MD） | ⏱ 时长：`59:55` | 📅 发布：`2020-05`
+- **398 舌异位甲状腺**（*Daniel E. Meltzer, MD*）
+  - 🎥 视频：[Imaging of Cystic Neck Masses, Part 1 of 2](http://www.youtube.com/watch?v=g9D_w30Bu1o) | 👤 作者/频道：Barton Branstetter (ENT Imaging Lectures) | ⏱ 时长：`21:15` | 📅 发布：`2021-11`
+
+### 感染性和炎性疾病
+- **400 舌下囊肿**（*Richard H. Wiggins, III, MD, CIIP, FSIIM*）
+  - 🎥 视频：[Imaging of Cystic Neck Masses, Part 1 of 2](http://www.youtube.com/watch?v=g9D_w30Bu1o) | 👤 作者/频道：Barton Branstetter (ENT Imaging Lectures) | ⏱ 时长：`21:15` | 📅 发布：`2021-11`
+- **404 口腔涎腺囊肿**（*Richard H. Wiggins, III, MD, CIIP, FSIIM*）
+  - 🎥 视频：[ORAL CAVITY IMAGING | DR AMIT JANU](http://www.youtube.com/watch?v=VhKAYKzX5F8) | 👤 作者/频道：Indian Radiologist | ⏱ 时长：`26:53` | 📅 发布：`2024-07`
+- **406 颌下腺涎腺炎**（*Richard H. Wiggins, III, MD, CIIP, FSIIM*）
+  - 🎥 视频：[ORAL CAVITY IMAGING | DR AMIT JANU](http://www.youtube.com/watch?v=VhKAYKzX5F8) | 👤 作者/频道：Indian Radiologist | ⏱ 时长：`26:53` | 📅 发布：`2024-07`
+- **408 口腔脓肿**（*Richard H. Wiggins, III, MD, CIIP, FSIIM*）
+  - 🎥 视频：[ORAL CAVITY IMAGING | DR AMIT JANU](http://www.youtube.com/watch?v=VhKAYKzX5F8) | 👤 作者/频道：Indian Radiologist | ⏱ 时长：`26:53` | 📅 发布：`2024-07`
+
+### 良性肿瘤
+- **412 颌下腺良性混合瘤**（*Bronwyn E. Hamilton, MD*）
+  - 🎥 视频：[Radiological anatomy of Oral Cavity (Tongue/Buccal Mucosa) - Dr Nivedita Chakraborty](http://www.youtube.com/watch?v=OzZ6AUmpxU0) | 👤 作者/频道：TMC PG TEACHING PROGRAM- MODERATOR DR POONAM JOSHI | ⏱ 时长：`52:38` | 📅 发布：`2026-02`
+- **414 腭良性混合瘤**（*Bronwyn E. Hamilton, MD*）
+  - 🎥 视频：[Imaging Anatomy of the Oral Cavity... made Easy（46:58 硬腭专题）](http://www.youtube.com/watch?v=C1dnovyfVoc) | 👤 作者/频道：The Neuroradiologist | ⏱ 时长：`55:30` | 📅 发布：`2025-08`
+
+### 恶性肿瘤
+- **416 舌下腺癌**（*Bronwyn E. Hamilton, MD*）
+  - 🎥 视频：[ORAL CAVITY IMAGING | DR AMIT JANU](http://www.youtube.com/watch?v=VhKAYKzX5F8) | 👤 作者/频道：Indian Radiologist | ⏱ 时长：`26:53` | 📅 发布：`2024-07`
+- **418 颌下腺癌**（*Bronwyn E. Hamilton, MD*）
+  - 🎥 视频：[ORAL CAVITY IMAGING | DR AMIT JANU](http://www.youtube.com/watch?v=VhKAYKzX5F8) | 👤 作者/频道：Indian Radiologist | ⏱ 时长：`26:53` | 📅 发布：`2024-07`
+- **420 口腔小涎腺恶性肿瘤**（*Bronwyn E. Hamilton, MD*）
+  - 🎥 视频：[Radiological anatomy of Oral Cavity (Tongue/Buccal Mucosa) - Dr Nivedita Chakraborty](http://www.youtube.com/watch?v=OzZ6AUmpxU0) | 👤 作者/频道：TMC PG TEACHING PROGRAM- MODERATOR DR POONAM JOSHI | ⏱ 时长：`52:38` | 📅 发布：`2026-02`
+- **422 颌下间隙淋巴结非霍奇金淋巴瘤**（*Bronwyn E. Hamilton, MD*）
+  - 🎥 视频：[Imaging of Cervical lymphnodes](http://www.youtube.com/watch?v=kUczMMPC4SI) | 👤 作者/频道：Radiology Video - radiology made esay | ⏱ 时长：`33:25` | 📅 发布：`2022-01`
+- **424 颌下间隙鳞状细胞癌淋巴结转移**（*Bronwyn E. Hamilton, MD*）
+  - 🎥 视频：[Imaging of Oral Cavity Cancer - Complete Lecture](http://www.youtube.com/watch?v=34XDwfgKgOk) | 👤 作者/频道：Health4TheWorld Academy | ⏱ 时长：`34:48` | 📅 发布：`2019-10`
+
 
 [返回总目录](../README.md)
