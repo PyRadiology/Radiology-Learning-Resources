@@ -187,23 +187,69 @@
 
 ---
 
-## 第12部分 淋巴结病变
+## 第 12 部分 淋巴结病变
 
-- **P306 淋巴结病变概述** → [016 Cervical Lymphadenopathy – New Concepts and Classifications](https://www.youtube.com/watch?v=qK7QFsPIFWI)｜作者：Radiology Lectures（Medstudylab）｜时长：25:49｜年份：2025；分区图谱：[Cervical Lymph Node Map](https://radiologyassistant.nl/head-neck/cervical-node-mapping/cervical-node-map)（The Radiology Assistant｜2022）
-- **感染性和炎性疾病**
-  - **P310 反应性淋巴结增生** → [Cervical Lymph Nodes Ultrasound Reporting](https://www.youtube.com/watch?v=zzXDA9OeNA4)｜作者：Dr. Sam's Imaging Library｜时长：07:45｜年份：2025
-  - **P314 化脓性淋巴结炎** → [CT IMAGING FOR CERVICAL LYMPHNODES](https://www.youtube.com/watch?v=oSuVfwBlZE8)｜作者：Dr. Kajari Bhattacharya｜时长：46:07｜年份：2021
-  - **P318 结核性淋巴结** → [CT IMAGING FOR CERVICAL LYMPHNODES](https://www.youtube.com/watch?v=oSuVfwBlZE8)｜作者：Dr. Kajari Bhattacharya｜时长：46:07｜年份：2021
-  - **P320 非结核分枝杆菌性淋巴结** → [016 Cervical Lymphadenopathy – New Concepts and Classifications](https://www.youtube.com/watch?v=qK7QFsPIFWI)｜作者：Radiology Lectures（Medstudylab）｜时长：25:49｜年份：2025
-  - **P321 结节病性淋巴结** → [016 Cervical Lymphadenopathy – New Concepts and Classifications](https://www.youtube.com/watch?v=qK7QFsPIFWI)｜作者：Radiology Lectures（Medstudylab）｜时长：25:49｜年份：2025
-  - **P322 巨淋巴结增生症（Castleman 病）** → [CT IMAGING FOR CERVICAL LYMPHNODES](https://www.youtube.com/watch?v=oSuVfwBlZE8)｜作者：Dr. Kajari Bhattacharya｜时长：46:07｜年份：2021
-  - **P326 组织细胞坏死性淋巴结炎（Kikuchi-Fujimoto 病）** → [Necrotizing histiocytic lymphadenitis (Kikuchi-Fujimoto disease)](https://www.youtube.com/watch?v=dxdCnC5KOv0)｜作者：Stories of Abdominal Radiology Cases & Topics｜时长：07:35｜年份：2021
-  - **P328 木村病** → [Histopathology of Kimura disease](https://www.youtube.com/watch?v=j_J8UA_vTlE)｜作者：Mendel Academy（Dr. Managoli）｜时长：07:19｜年份：2024
-- **恶性肿瘤**
-  - **P332 颈部霍奇金淋巴瘤性淋巴结** → [016 Cervical Lymphadenopathy – New Concepts and Classifications](https://www.youtube.com/watch?v=qK7QFsPIFWI)｜作者：Radiology Lectures（Medstudylab）｜时长：25:49｜年份：2025
-  - **P336 颈部非霍奇金淋巴瘤性淋巴结** → [CT IMAGING FOR CERVICAL LYMPHNODES](https://www.youtube.com/watch?v=oSuVfwBlZE8)｜作者：Dr. Kajari Bhattacharya｜时长：46:07｜年份：2021
-  - **P340 分化型甲状腺癌性淋巴结** → [Preoperative CT Assessment of a Thyroid Mass](https://www.youtube.com/watch?v=uXXFUlbR78g)｜作者：Barton F. Branstetter, IV, MD｜时长：13:39｜年份：2025
-  - **P342 全身肿瘤的颈部
+| 页码 | 目录条目（原著作者） | 适配视频 / 权威外部资源 | 主讲人 / 频道 / 来源 | 时长 / 年份 |
+| :--- | :--- | :--- | :--- | :--- |
+| 306 | 淋巴结病变概述（Nicholas A. Koontz, MD） | [The "How To" of Neck Nodes](http://www.youtube.com/watch?v=h_pIHJljyRU) + [Cervical Lymph Node Stations](http://www.youtube.com/watch?v=sSJ52waaApw) | Medality (Dr. Christine Glastonbury) / LearnNeuroradiology | 1:14:06 / 2021 |
+
+### 感染性和炎性疾病
+| 页码 | 目录条目（原著作者） | 适配视频 / 权威外部资源 | 主讲人 / 频道 / 来源 | 时长 / 年份 |
+| :--- | :--- | :--- | :--- | :--- |
+| 310 | 反应性淋巴结增生（Nicholas A. Koontz, MD） | [CT Imaging for Cervical Lymph Nodes](http://www.youtube.com/watch?v=oSuVfwBlZE8) | TMC PG Teaching (Dr. Kajari Bhattacharya) | 46:07 / 2021 |
+| 314 | 化脓性淋巴结炎（Nicholas A. Koontz, MD） | [Imaging of Cystic Neck Masses, Part 1 of 2 (Suppurative/Necrotic Nodes)](http://www.youtube.com/watch?v=g9D_w30Bu1o) | Barton Branstetter (ENT Imaging Lectures) | 21:15 / 2021 |
+| 318 | 结核性淋巴结（Nicholas A. Koontz, MD） | [Imaging of Cervical Lymphnodes](http://www.youtube.com/watch?v=kUczMMPC4SI) | Radiology Video - radiology made easy | 33:25 / 2022 |
+| 320 | 非结核分枝杆菌性淋巴结（Nicholas A. Koontz, MD） | [The "How To" of Neck Nodes](http://www.youtube.com/watch?v=h_pIHJljyRU) + [The Radiology Assistant: Neck Masses in Children](https://radiologyassistant.nl/head-neck/neck-masses/neck-masses-in-children) | Medality (Dr. Christine Glastonbury) / Radiology Assistant | 1:14:06 / 2021 |
+| 321 | 结节病性淋巴结（Nicholas A. Koontz, MD） | [Lymph Nodes of the Head & Neck](http://www.youtube.com/watch?v=rkGIeulwMlQ) | Dr. Suresh Mukherji | 25:24 / 2022 |
+| 322 | 巨淋巴结增生症（Castleman病）（Luke N. Ledbetter, MD） | [Cervical Lymph Nodes & Head and Neck Lymphoma](http://www.youtube.com/watch?v=bW7R3chDPu4) | APDR (Dr. C. Douglas Phillips, 原书作者) | 59:55 / 2020 |
+| 326 | 组织细胞坏死性淋巴结炎（Kikuchi-Fujimoto病）（Luke N. Ledbetter, MD） | [Imaging of Cervical Lymphnodes](http://www.youtube.com/watch?v=kUczMMPC4SI) + [The Radiology Assistant: Cervical Lymph Node Map](https://radiologyassistant.nl/head-neck/cervical-node-mapping/cervical-node-map) | Radiology Video / Radiology Assistant | 33:25 / 2022 |
+| 328 | 木村病（Luke N. Ledbetter, MD） | [CT Imaging for Cervical Lymph Nodes](http://www.youtube.com/watch?v=oSuVfwBlZE8) + [The Radiology Assistant: Cervical Lymph Node Map](https://radiologyassistant.nl/head-neck/cervical-node-mapping/cervical-node-map) | TMC PG Teaching / Radiology Assistant | 46:07 / 2021–2022 |
+
+### 恶性肿瘤
+| 页码 | 目录条目（原著作者） | 适配视频 / 权威外部资源 | 主讲人 / 频道 / 来源 | 时长 / 年份 |
+| :--- | :--- | :--- | :--- | :--- |
+| 332 | 颈部霍奇金淋巴瘤性淋巴结（Patricia A. Hudgins, MD, FACD） | [Cervical Lymph Nodes and Head & Neck Lymphoma](http://www.youtube.com/watch?v=bW7R3chDPu4) | APDR (Dr. C. Douglas Phillips, 原书作者) | 59:55 / 2020 |
+| 336 | 颈部非霍奇金淋巴瘤性淋巴结（Patricia A. Hudgins, MD, FACD） | [Cervical Lymph Nodes and Head & Neck Lymphoma](http://www.youtube.com/watch?v=bW7R3chDPu4) + [Lymphoma](http://www.youtube.com/watch?v=lTLK7N1cbE4) | APDR (Dr. C. Douglas Phillips) / Yale Radiology | 59:55 / 2020–2023 |
+| 340 | 分化型甲状腺癌性淋巴结（Patricia A. Hudgins, MD, FACD） | [The "How To" of Neck Nodes (Cystic/Calcified Thyroid Mets)](http://www.youtube.com/watch?v=h_pIHJljyRU) + [RSNA RadioGraphics 2024](https://pubs.rsna.org/toc/radiographics/44/10) | Medality (Dr. Christine Glastonbury) / RSNA | 1:14:06 / 2021–2024 |
+| 342 | 全身肿瘤的颈部淋巴结转移（Patricia A. Hudgins, MD, FACD） | [Lymph Nodes - Radiology Noon Conference](http://www.youtube.com/watch?v=XjE6YXES8mw) | Medality (Dr. Suresh Mukherji) | 25:24 / 2021 |
+
+---
+
+## 第 13 部分 跨间隙和多间隙
+
+| 页码 | 目录条目（原著作者） | 适配视频 / 权威外部资源 | 主讲人 / 频道 / 来源 | 时长 / 年份 |
+| :--- | :--- | :--- | :--- | :--- |
+| 346 | 跨间隙和多间隙概述（H. Ric Harnsberger, MD） | [Deep Neck Spaces & Deep Cervical Fascia Anatomy](http://www.youtube.com/watch?v=I_CwhL_3i-0) + [CT and MR of Head & Neck Spaces](https://www.youtube.com/watch?v=L5GGZphQHXo) | Radiology Tutorials / Health4TheWorld | 19:39 / 2022 |
+
+### 正常变异
+| 页码 | 目录条目（原著作者） | 适配视频 / 权威外部资源 | 主讲人 / 频道 / 来源 | 时长 / 年份 |
+| :--- | :--- | :--- | :--- | :--- |
+| 348 | 颈部胸导管（Richard H. Wiggins, III, MD, CIIP, FSIIM） | [Imaging of Cystic Neck Masses, Part 2 of 2](http://www.youtube.com/watch?v=LW2ygMQCjmg) + [IMAIOS e-Anatomy Head & Neck](https://www.imaios.com/en/e-anatomy) | Barton Branstetter / IMAIOS | 24:39 / 2021–2026 |
+
+### 良性肿瘤
+| 页码 | 目录条目（原著作者） | 适配视频 / 权威外部资源 | 主讲人 / 频道 / 来源 | 时长 / 年份 |
+| :--- | :--- | :--- | :--- | :--- |
+| 350 | 头颈部脂肪瘤（Hilda E. Stambuk, MD） | [Imaging of Benign Solid Neck Masses, Part 1 of 3](http://www.youtube.com/watch?v=a-tD5lP3d34) | Barton Branstetter (ENT Imaging Lectures) | 15:23 / 2021 |
+| 354 | 头颈部血管外皮细胞瘤（Daniel E. Meltzer, MD） | [Imaging of Benign Solid Neck Masses, Part 2 of 3](http://www.youtube.com/watch?v=x7deTVaGA_A) + [RSNA RadioGraphics 2024: WHO 5th Ed.](https://pubs.rsna.org/toc/radiographics/44/10) | Barton Branstetter / RSNA | 16:02 / 2021–2024 |
+| 356 | 头颈部丛状神经纤维瘤（Luke N. Ledbetter, MD） | [Neurofibromatosis Type 1 (NF1) Associated Tumors](http://www.youtube.com/watch?v=Qu-KDtVwy0k) + [NF1 MRI](http://www.youtube.com/watch?v=p5XezzicGvc) | Prof. Enrico Opocher / simply_rad | 29:18 / 2023 |
+
+### 恶性肿瘤
+| 页码 | 目录条目（原著作者） | 适配视频 / 权威外部资源 | 主讲人 / 频道 / 来源 | 时长 / 年份 |
+| :--- | :--- | :--- | :--- | :--- |
+| 358 | 移植后淋巴组织增生性疾病（Patricia A. Hudgins, MD, FACD） | [Cervical Lymph Nodes and Head & Neck Lymphoma](http://www.youtube.com/watch?v=bW7R3chDPu4) | APDR (Dr. C. Douglas Phillips, 原书作者) | 59:55 / 2020 |
+| 360 | 骨外脊索瘤（Patricia A. Hudgins, MD, FACD） | [RSNA RadioGraphics 2024: Skull Base Chordoma & Chondrosarcoma](https://pubs.rsna.org/toc/radiographics/44/10) + [Imaging of Skull Base Lesions](http://www.youtube.com/watch?v=jHDvdcxl98w) | RSNA RadioGraphics / Radiology Video | 2024 专刊+46:30 |
+| 362 | 头颈部非霍奇金淋巴瘤（Patricia A. Hudgins, MD, FACD） | [Cervical Lymph Nodes and Head & Neck Lymphoma](http://www.youtube.com/watch?v=bW7R3chDPu4) | APDR (Dr. C. Douglas Phillips, 原书作者) | 59:55 / 2020 |
+| 366 | 头颈部脂肪肉瘤（Patricia A. Hudgins, MD, FACD） | [The Radiology Assistant: Head Neck Tumors - When to Think of Malignancy](https://radiologyassistant.nl/head-neck/neck-masses/head-neck-tumors) + [Benign vs Malignant Solid Neck Masses](http://www.youtube.com/watch?v=a-tD5lP3d34) | Radiology Assistant / Barton Branstetter | 2023 更新+15:23 |
+| 368 | 头颈部滑膜肉瘤（Hilda E. Stambuk, MD） | [The Radiology Assistant: Head Neck Tumors](https://radiologyassistant.nl/head-neck/neck-masses/head-neck-tumors) + [Suprahyoid Neck MR Pathology](https://radiologyassistant.nl/head-neck/infrahyoid-neck/Suprahyoid-neck-MR-Pathology) | Radiology Assistant | 2023–2026 外部权威 |
+| 370 | 头颈部恶性周围神经鞘膜瘤（Hilda E. Stambuk, MD） | [Neurofibromatosis with Malignant Peripheral Nerve Sheath Tumor (MPNST)](http://www.youtube.com/watch?v=UakiWET6kH8) | Abdominal Radiology Case Conference (Dr. Aarti Sekhar) | 02:58 / 2019 |
+
+### 其他
+| 页码 | 目录条目（原著作者） | 适配视频 / 权威外部资源 | 主讲人 / 频道 / 来源 | 时长 / 年份 |
+| :--- | :--- | :--- | :--- | :--- |
+| 372 | 颈部淋巴管囊肿（Bronwyn E. Hamilton, MD） | [Imaging of Cystic Neck Masses, Part 1 of 2](http://www.youtube.com/watch?v=g9D_w30Bu1o) | Barton Branstetter (ENT Imaging Lectures) | 21:15 / 2021 |
+| 374 | 头颈部窦组织细胞增生症（Rosai-Dorfman）（H. Ric Harnsberger, MD） | [Cervical Lymph Nodes and Head & Neck Lymphoma](http://www.youtube.com/watch?v=bW7R3chDPu4) + [The Radiology Assistant: Cervical Nodes](https://radiologyassistant.nl/head-neck/cervical-node-mapping/cervical-node-map) | APDR (Dr. C. Douglas Phillips) / Radiology Assistant | 59:55 / 2020–2022 |
+| 376 | 头颈部纤维瘤病（Patricia A. Hudgins, MD, FACD） | [Imaging of Benign Solid Neck Masses, Part 2 of 3](http://www.youtube.com/watch?v=x7deTVaGA_A) + [The Radiology Assistant: Suprahyoid Neck](https://radiologyassistant.nl/head-neck/infrahyoid-neck/Suprahyoid-neck-MR-Pathology) | Barton Branstetter / Radiology Assistant | 16:02 / 2021–2026 |
+
 ---
 
 [返回总目录](../README.md)
