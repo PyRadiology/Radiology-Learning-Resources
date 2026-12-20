@@ -1,6 +1,9 @@
 # 泌尿系统影像学
 # 《泌尿生殖系统影像诊断学（原书第6版）》泌尿系统前沿影像学习总表
 
+
+泌尿系统影像学（Urinary Tract Imaging / Uroradiology）教学视频索引，涵盖肾脏、肾集合系统、输尿管、膀胱及尿道的影像诊断与鉴别诊断。
+
 > **原著信息**：N. Reed Dunnick, Jeffrey H. Newhouse, Richard H. Cohan, Katherine E. Maturen 著；陈涓、姜蕾 主译；陈敏 主审（中国科学技术出版社 / Wolters Kluwer）
 
 ---
