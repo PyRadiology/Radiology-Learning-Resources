@@ -2,6 +2,9 @@
 
 
 
+
+胸部影像诊断学习资源，涵盖胸部 X 线、肺部 CT、高分辨率 CT（HRCT）、肺结节、肺肿瘤、间质性肺病（ILD）、气道疾病及纵隔疾病的教学视频与鉴别诊断。
+
 > **合并书目与代号说明**
 > - **`[DI]`**：*Diagnostic Imaging: Chest*（原著第 3 版），Melissa L. Rosado-de-Christenson 等著，侯阳、张伟主译（江苏凤凰科学技术出版社）
 > - **`[Webb]`**：*High-Resolution CT of the Lung*（全新第 5 版），W. Richard Webb 等著，潘纪戍、胡荣剑主译（中国科学技术出版社）
