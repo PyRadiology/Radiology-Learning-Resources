@@ -174,6 +174,92 @@
 10. **关联教学视频**：
     - **猪尾引流管实物结构与同轴组装演示（已核验文字转录）**：[Basics of Interventional Radiology:  Pigtail Drainage Catheters](https://www.youtube.com/watch?v=69v4-7S76Fs) — Sarel Gaur MD｜`06:27`｜2016（清晰实物展示 Cope 锁定线、引流侧孔、金属/塑料支撑管及 Trocar 锐性针芯同轴组装与释放动作）
 
+      # 模块一：系统性疾病的腹部表现
+
+> **检索与核查说明**（核查日期：2026-12-20）
+> - 本模块所有 YouTube 链接均经实时检索核实为真实可访问的公开原始播放地址（无需付费或注册即可观看）。
+> - 标注**「已核验文字转录」**的视频均已通过字幕/文字转录核查实际授课内容与医学准确性；标注**「仅核验简介与元数据」**的视频仅基于视频简介、发布背景与元数据评价，未获取完整转录。
+> - 严格遵循宁缺毋滥原则：针对经多轮英文同义词及影像征象组合检索后仍缺乏高质量免费英文放射学长课的细分病种（如腹部淀粉样变性、肝脾结节病、镰状细胞贫血腹部专讲、卡波西肉瘤及消化道气压性损伤），均在专题内如实标注缺口，不强行拼凑低相关视频。
+
+---
+
+## 专题 1.1：感染、遗传代谢与肉芽肿性系统性疾病的腹部多器官受累
+
+1. **中文教学主题**：感染、遗传代谢与肉芽肿性系统性疾病的腹部多器官受累
+2. **英文专业术语**：Abdominal Manifestations of Systemic Diseases; Abdominal Tuberculosis (Ileocecal, Peritoneal, Nodal, Visceral); HIV/AIDS Abdominal Imaging; Infectious Mononucleosis; Cystic Fibrosis (Pancreatic Lipomatosis, DIOS); Sickle Cell Disease (Autosplenectomy); Abdominal Amyloidosis; Hepatosplenic Sarcoidosis
+3. **YouTube视频原始标题**：
+   - **主讲视频 A（腹部结核全谱系多模态影像精讲）**：`Sweehoney Vujjini Presents on Abdominal Tuberculosis Imaging`
+   - **主讲视频 B（腹部结核超声表现、鉴别诊断与穿刺活检）**：`ABDOMINAL KOCHS - THE GREAT MASQUERADER  | VISHAL KUMAT | ABDOMINAL ULTRASOUND | MESENTERIC NODES`
+4. **发布机构或讲者**：
+   - 主讲视频 A：Epic Specialty Services - Diagnostics & Imaging（Sweehoney Vujjini, Chicago Telerad Extern）｜时长 `20:03`｜2022
+   - 主讲视频 B：Indian Radiologist（Dr. Vishal Kumat）｜时长 `14:07`｜2020
+5. **原始视频播放地址**：
+   - 主讲视频 A：https://www.youtube.com/watch?v=nIsS_Y0910Y
+   - 主讲视频 B：https://www.youtube.com/watch?v=z-7uKIEZ8MU
+6. **主要教学内容**：
+   - **主讲视频 A（已核验文字转录）**：系统覆盖腹部结核四大解剖谱系与多模态表现（造影、US、CT/CTE、MRI/MRE、FDG PET/CT）：① 结核性腹膜炎三型（湿性高密度分隔腹水、纤维固定型网膜饼、干性/硬化性包裹性腹膜炎“腹茧征”）；② 结核性淋巴结炎（中心干酪坏死伴环形强化，鉴别 Whipple 病、MAC 感染、坏死转移瘤、乳糜泻空洞性淋巴结及淋巴瘤）；③ 回盲部结核经典征象（Fleischner 倒伞征、Stierlin 征、线征、盲肠挛缩上提、鹅颈畸形）及与克罗恩病 CT/MR 小肠成像鉴别要点，并延展至食管、胃、十二指肠、小肠、结肠与肛周瘘管结核；④ 肝、脾、胰实质结核（微结节/粟粒型与巨结节型）以及 FDG PET/CT 假阳性酷似恶性肿瘤的陷阱病例。
+   - **主讲视频 B（已核验文字转录）**：聚焦腹部超声在腹腔结核一线检出中的特征（腹膜均匀增厚、多房分隔腹水、融合坏死性肠系膜淋巴结、大网膜饼状增厚、回盲部壁厚），对比克罗恩病、腹膜癌病、肠脂垂炎与网膜梗死，并结合超声引导腹水抽吸及网膜/淋巴结活检案例说明确诊路径。
+7. **对应教材知识点**：
+   - 《消化影像诊断学》（原著第 4 版）第一部分：HIV/AIDS（p.8）、结核（p.12）、单核细胞增多症（p.16）、囊性纤维化（p.18）、镰状细胞性贫血（p.22）、淀粉样变性（p.26）、结节病（p.28）
+   - 《腹部影像检查答疑》第 11 章：常见遗传性和代谢性疾病（肝、胰、胃肠、脾表现，p.242–261）
+   - 《胃肠影像学精要》：胃结节病（p.45）、回盲部结核（p.112）、胰腺结节病（p.229）
+   - 《腹盆部影像诊断陷阱与典型征象》：条目 65（脾结节病）、条目 69（镰状细胞贫血脾自切）
+8. **视频适配程度**：
+   - **部分适配（腹部结核高度适配；囊性纤维化与 HIV/AIDS 由短病例补充；部分少见系统性疾病暂缺系统长课）**。
+   - **检索缺口透明标注**：针对**传染性单核细胞增多症、镰状细胞贫血腹部多器官表现、腹部淀粉样变性及肝脾/胃肠结节病**的系统性免费英文放射学长课，经多轮英文术语与征象检索后，**暂未找到经核实的适配教学视频**（现有公开结果多为胸部/心脏结节病或单纯临床病理概述，缺乏系统腹部 CT/MRI 读片课）。
+9. **必要的科学性提醒**：
+   - **腹部结核鉴别与 PET/CT 陷阱**：回盲部结核与克罗恩病、结核性腹膜炎与腹膜癌病在形态学上高度重叠，且活动性结核在 FDG PET/CT 上常呈显著高摄取，极易误判为消化道癌伴淋巴结转移；切忌单凭影像下绝对结论，须结合胸部影像、坏死性淋巴结特征及内镜/穿刺病理与病原学依据。
+   - **视频细节核校**：① 主讲视频 A 在列举结核性腹膜炎三型比例时给出“湿性约 90%、纤维固定型约 60%、干性约 10%”（因三型在临床常混合并存而非互斥，故合计大于 100%）；另外视频提及腹茧征多见于年轻女性，需补充说明继发性包裹性腹膜硬化亦常见于长期腹膜透析及成年腹膜结核患者。② 主讲视频 B 立足于资源受限地区的超声筛查，在具备条件的三级医院评估复杂腹部结核、肠瘘及鉴别克罗恩病或肿瘤时，应优先采用**增强 CT/CTE 或 MRE**。
+   - **囊性纤维化 DIOS 关键临床陷阱**：如下方关联视频所强调，成人囊性纤维化合并远端肠梗阻综合征（DIOS）若无肠绞窄、缺血或穿孔，首选内科水化及水溶性渗透性造影剂/泻剂保守治疗，避免盲目开腹手术带来高呼吸系统并发症风险。
+10. **关联教学视频**：
+    - **囊性纤维化胰腺脂肪替代与远端肠梗阻综合征 DIOS（已核验文字转录）**：[Cystic Fibrosis Distal Intestinal Obstruction Syndrome (DIOS) & Fatty Pancreas | FRCR GIT](https://www.youtube.com/watch?v=PWER82kE9vc) — Radiology Made Easy｜`03:29`｜2026（涵盖胰腺完全脂肪替代、回盲部黏液粪块嵌顿、微小胆囊、胆汁性肝硬化及避免对无并发症 DIOS 误行剖腹探查）
+    - **HIV/AIDS 合并回盲部结核病例精讲（仅核验简介与元数据）**：[RLQ Pain & Fever in a 35-Year-Old | Gastrointestinal Case 42](https://www.youtube.com/watch?v=4MbQOKYzevM) — Radiology Made Easy｜`02:12`｜2026
+    - **HIV/AIDS 合并直肠淋巴瘤病例精讲（仅核验简介与元数据）**：[Pain with Defecation & Rectal Bleeding | Gastrointestinal Case 71](https://www.youtube.com/watch?v=BvQljJnW30s) — Radiology Made Easy｜`03:30`｜2026
+    - **腹茧症与腹部结核专题讨论（仅核验简介与元数据）**：[Abdominal Cocoon,Tuberculosis, DAMS Unplugged by Dr. Sumer Sethi & Dr. Saurabh Dixit](https://www.youtube.com/watch?v=AhSOm4bTw38) — DAMS｜`20:18`｜2018
+
+---
+
+## 专题 1.2：全身性低血压复合征、上腔静脉阻塞、血管炎、消化道异物、PTLD 与血液/系统性肿瘤腹部表现
+
+1. **中文教学主题**：全身性低血压复合征、上腔静脉阻塞、血管炎、消化道异物、PTLD 与血液/系统性肿瘤腹部表现
+2. **英文专业术语**：CT Hypoperfusion Complex (Shock Bowel); Superior Vena Cava Obstruction (Hot Quadrate / Focal Hepatic Hot Spot Sign); Abdominal Vasculitis (Takayasu, GCA, PAN, SLE) & Mimics (FMD, SAM, IgG4-RD); Ingested Foreign Body & Barotrauma; Post-Transplant Lymphoproliferative Disorder (PTLD); GI Lymphoma (Sandwich Sign) & Leukemia; Metastatic Melanoma to GI Tract; Kaposi Sarcoma
+3. **YouTube视频原始标题**：
+   - **主讲视频 A（消化道与肠系膜淋巴瘤 CT 全谱系——上/下两讲）**：`CT of Lymphoma: Involvement of the GI Tract - Part 1` 与 `CT of Lymphoma: Involvement of the GI Tract - Part 2`
+   - **主讲视频 B（腹部血管炎及血管炎模拟病变 CTA——上/下两讲）**：`CT of Vasculitis: The Current Role of CT in Detection and Patient Management - Part 1` 与 `CT of Vasculitis: The Current Role of CT in Detection and Patient Management - Part 2`
+   - **主讲视频 C（全身性低血压 / CT 低灌注复合征危急征象）**：`CTBUZZ2022- Papers: Vivek Dadaga | CT hypoperfusion complex: Recognizing shock before its too late`
+4. **发布机构或讲者**：
+   - 主讲视频 A：CTisus（Dr. Elliot K. Fishman, Johns Hopkins）｜时长 `19:50` + `11:12`｜2023
+   - 主讲视频 B：CTisus（Dr. Elliot K. Fishman, Johns Hopkins）｜时长 `20:13` + `19:50`｜2026
+   - 主讲视频 C：Indian Radiologist（Dr. Vivek Dadaga）｜时长 `12:14`｜2022
+5. **原始视频播放地址**：
+   - 主讲视频 A（Part 1）：https://www.youtube.com/watch?v=xx7iNIkDspI
+   - 主讲视频 A（Part 2）：https://www.youtube.com/watch?v=UN9w0KpFNqQ
+   - 主讲视频 B（Part 1）：https://www.youtube.com/watch?v=_d0upyyJu3g
+   - 主讲视频 B（Part 2）：https://www.youtube.com/watch?v=sctSELwvXr0
+   - 主讲视频 C：https://www.youtube.com/watch?v=9elIQSbfGiM
+6. **主要教学内容**：
+   - **主讲视频 A（已核验文字转录）**：系统讲授胃、小肠（远端回肠及回盲部最常见）及结直肠淋巴瘤的 CT 特征，包括弥漫壁增厚、动脉瘤样管腔扩张（肌间神经丛破坏及坏死空洞）、息肉样病变诱发多发肠套叠、巨大占位但较少引发机械性肠梗阻的特点、肠系膜血管包绕经典**三明治征（sandwich sign）**、化疗后肿瘤迅速坏死穿孔的高危并发症，以及胃 MALT 淋巴瘤与胃腺癌、小肠淋巴瘤与腺癌/GIST/克罗恩病的鉴别。
+   - **主讲视频 B（已核验文字转录）**：按 Chapel Hill 分类剖析大血管炎（大动脉炎、巨细胞动脉炎累及腹主动脉及内脏支狭窄增厚）、中血管炎（结节性多动脉炎 PAN 肾/脾/肠系膜多发微动脉瘤）、小血管炎（系统性红斑狼疮 SLE 肠壁缺血水肿靶征与药物相关性血管炎）；Part 2 深度拆解腹部血管炎核心模拟病变（纤维肌性发育不良 FMD 串珠样改变、节段性动脉中层溶解 SAM 致 SMA 夹层/动脉瘤、IgG4 相关性血管周围软组织套袖模拟胰腺癌/腹膜后纤维化），强调薄层 MIP 与三维重建的决定性诊断价值。
+   - **主讲视频 C（已核验文字转录）**：围绕 CT 低灌注复合征系统讲解血管征象（下腔静脉扁平/裂隙状、IVC 晕征、腹主动脉细小、门静脉周围水肿）与实质/空腔脏器征象（休克肠：小肠弥漫黏膜高强化伴黏膜下水肿而结肠多相对豁免；双侧肾上腺显著强化；双肾持续致密强化；脾脏低灌注提示高危不良预后），强调其不仅见于创伤低血容量休克，也可见于感染性休克。
+7. **对应教材知识点**：
+   - 《消化影像诊断学》（原著第 4 版）第一部分：全身性低血压（p.34）、上腔静脉阻塞（p.36）、血管炎（p.38）、异物（p.42）、气压性损伤（p.48）、移植后淋巴增生性疾病 PTLD（p.50）、白血病和淋巴瘤（p.54）、转移性黑色素瘤（p.60）、卡波西肉瘤（p.64）
+   - 《腹盆部影像诊断陷阱与典型征象》：条目 28（肝热点征）、条目 83（三明治征）、条目 90（低密度淋巴结伴淋巴管囊肿）
+8. **视频适配程度**：
+   - **高度适配核心病种（淋巴瘤、腹部血管炎及模拟病变、低血压复合征、SVC 肝热点征、小肠转移性黑色素瘤）**；PTLD 与消化道异物由权威大学简短病例视频精准补充。
+   - **检索缺口透明标注**：针对**卡波西肉瘤（Kaposi sarcoma）胃肠道专项、气压性损伤（barotrauma）及成人鱼刺/尖锐异物致消化道穿孔**的系统免费英文长课，**暂未找到经核实的适配教学视频**。
+9. **必要的科学性提醒**：
+   - **视频 C 内容核校提醒**：主讲视频 C（`9elIQSbfGiM`）在口述病例统计时存在数字口误（前文称纳入 6 例患者，后文口述为 7 例中 7 例见休克肠、6/7 见腹水）；此外，其引用扁平下腔静脉前后径 `<3 mm` 属于儿童或极重度低血容量阈值，**成人临床常用参考阈值为肾下段/肝后段 IVC 前后径 <9 mm 且呈扁平状**，并需结合多层面观察及临床生命体征（部分轻度脱水健康女性也可出现孤立 IVC 扁平，需组合 ≥2 项血管+脏器征象并第一时间紧急电话沟通临床）。
+   - **肝热点征（Hot Quadrate Sign）注射途径提醒**：该征象源于上腔静脉阻塞时经**上肢静脉**注射的对比剂通过胸廓内静脉-腹壁/脐旁静脉（Sappey 静脉）提前进入肝左叶门脉分支，导致肝 IV 段楔形动脉期一过性高强化（门脉期趋于等密度）；识别后切忌误判为肝富血供肿瘤，并应立即追溯或加扫胸部 CT 排查纵隔肿瘤/血栓。
+   - **淋巴瘤与晚发转移瘤警惕**：消化道淋巴瘤早期检出时可无巨大淋巴结且与腺癌高度重叠，确诊须依赖病理；此外，如关联视频 `ezra6kkorsU` 所示，黑色素瘤与肾细胞癌可在原发灶切除多年（甚至 7–10 年后）发生隐匿性胃肠道转移并诱发肠套叠或酷似胰头占位，肿瘤随访阅片不可忽视小肠与十二指肠。
+10. **关联教学视频**：
+    - **上腔静脉阻塞与肝“热点征”权威病例精讲（已核验文字转录）**：[Case of the Week: Hot Quadrate Sign](https://www.youtube.com/watch?v=lzEzfO_OQ0A) — RSNA Case Collection｜`03:59`｜2022（完整展示肝 IV 段楔形强化、侧支通路机制、与布-加综合征尾状叶热点征及 HCC 鉴别；共享至模块九专题 9.3）
+    - **肝“热点征”交互病例拓展（已核验文字转录）**：[Focal Hepatic Hotspot [Hot Quadrate lobe sign] | Radiology Shots | Short Radiology Cases | Round 2](https://www.youtube.com/watch?v=IZCRi7JojAA) — RadioGyan（Dr. Amar Udare）｜`11:15`｜2020
+    - **小肠转移性黑色素瘤、多发肠套叠与淋巴瘤综合精讲（已核验文字转录）**：[CT Evaluation of Small Bowel Tumors: Detection & Classification - Part 3](https://www.youtube.com/watch?v=ezra6kkorsU) — CTisus（Dr. Elliot K. Fishman）｜`18:24`｜2021（涵盖转移性黑色素瘤致肠套叠及十二指肠巨块模拟胰头癌、血行/种植/直接侵犯转移谱系及胶囊内镜滞留陷阱；共享至模块六专题 6.4）
+    - **移植后淋巴增生性疾病 PTLD 腹部病例（已核验文字转录）**：[PTLD](https://www.youtube.com/watch?v=_4I52W_LNGs) — Yale Radiology and Biomedical Imaging（Dr. Mahan Mathur）｜`01:24`｜2023（肾移植后多发肝占位+胃壁增厚+FDG PET/CT 表现）
+    - **PTLD 多系统影像概述补充（已核验文字转录）**：[Posttransplant Lymphoproliferative Disease Imaging](https://www.youtube.com/watch?v=Y_1vkmk5Thw) — HPRV By Dr Chor Ath｜`06:59`｜2024
+    - **消化道吞咽异物平片与 CT 骨窗识别（已核验文字转录）**：[Foreign Body Ingestion](https://www.youtube.com/watch?v=jlrGQyiIU5s) — Yale Radiology and Biomedical Imaging（Dr. Mahan Mathur）｜`01:08`｜2022
+    - **腹部血管炎进阶补充（仅核验简介与元数据）**：[CT of Vasculitis: The Current Role of CT in Detection and Patient Management - Part 3](https://www.youtube.com/watch?v=t_V_3rKBJBg) — CTisus（Dr. Elliot K. Fishman）｜`15:44`｜2026
+
 [返回医学影像学学习资源库](../README.md)
 
 学习资源整理中……
