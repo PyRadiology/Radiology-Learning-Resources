@@ -1,9 +1,8 @@
-# 骨肌系统影像
+# 骨肌系统影像（Musculoskeletal Imaging, MSK）
 
 Musculoskeletal Imaging (MSK)
 
 骨肌影像学（Musculoskeletal Radiology / MSK Radiology）学习索引，涵盖骨关节 X 线、CT、MRI、骨折创伤、骨肿瘤、关节病及脊柱疾病。
-
 
 本专题以国内医学影像诊断学教材常见的“正常影像与基本病变—骨关节疾病—软组织疾病”教学思路为主线，按照疾病性质分类，并设置解剖部位索引，便于系统学习 X 线、CT 和 MRI 诊断及后续收录教学视频。
 
