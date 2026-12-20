@@ -1,6 +1,9 @@
 # 头颈部影像
 # 头颈部影像诊断学（原著第3版）
 
+
+头颈部影像学（Head and Neck Imaging / Head and Neck Radiology）教学视频索引，涵盖头颈部 CT、MRI、颈部间隙解剖、疾病诊断与鉴别诊断。
+
 - **英文书名**：Diagnostic Imaging: Head and Neck
 - **丛书名称**：国际经典影像诊断学丛书
 - **品牌标识**：凤凰医学
