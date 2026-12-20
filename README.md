@@ -28,7 +28,7 @@ A Chinese-language radiology learning resource index for medical students, radio
 | 03 | [头颈部影像](03-头颈部影像/README.md) | 建设中 |
 | 04 | [胸部影像](04-胸部影像/README.md) | 建设中 |
 | 05 | 心血管影像 | 待更新 |
-| 06 | 消化系统影像 | 待更新 |
+| 06 | [消化系统影像](06-消化系统影像/README.md) | 建设中 |
 | 07 | [泌尿生殖系统影像](07-泌尿生殖系统影像/README.md) | 持续更新 |
 | 08 | [骨肌系统影像](08-骨肌系统影像/README.md) | 持续更新 |
 | 09 | 儿科影像 | 待更新 |
