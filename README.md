@@ -2,6 +2,10 @@
 
 Radiology Learning Resources
 
+本库按医学影像学（Radiology / Diagnostic Imaging）各亚专科组织学习资源，重点整理 CT、MRI、X 线影像解剖、阅片方法、疾病诊断与鉴别诊断，以及 YouTube 医学影像教学视频、教材索引和国际诊断指南。
+
+A Chinese-language radiology learning resource index for medical students, radiology residents and physicians, covering diagnostic imaging, CT, MRI, radiography, imaging anatomy, differential diagnosis and radiology education videos.
+
 ## 项目简介
 
 本项目是一个面向中文读者的医学影像学学习资源库，主要收录国内外优质的医学影像学教学视频、经典教材、诊断指南及专业学习网站。
