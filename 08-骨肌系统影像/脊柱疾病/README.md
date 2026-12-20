@@ -1,6 +1,9 @@
 # 脊柱疾病影像学习资源
 # 《脊柱与脊髓影像诊断学》全书配套 YouTube 专科教学视频清单
 
+
+脊柱与脊髓影像学（Spine and Spinal Cord Imaging / Spine MRI）教学视频索引，涵盖脊柱 CT、MRI、退行性疾病、脊柱创伤、感染、肿瘤及脊髓病变。
+
 > **图书信息**：《脊柱与脊髓影像诊断学》（原著 *Spinal Imaging: Diagnostic Imaging of the Spine and Spinal Cord*，J.W.M. Van Goethem 等主编）  
 > **内容覆盖**：全书第 1–24 章目录 + 书末索引高频专题 + 经典教材与现行国际标准对照更新  
 > **视频来源**：精选欧美/亚洲大学医院及专业学会（ARRS、Stanford、Yale/Harvard、Cambridge、Mount Sinai、PEANUTS、LearnNeuroradiology 等）专科教学讲座，适合放射科医师、规培医师及脊柱相关临床医师对照阅片学习。  
