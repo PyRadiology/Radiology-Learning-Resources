@@ -1,9 +1,8 @@
-# 前列腺 MRI 学习资源
+# 前列腺 MRI 学习资源（Prostate MRI）
 
 Prostate MRI Learning Resources
 
 前列腺磁共振（Prostate MRI）专题教学资源，涵盖前列腺分区解剖、扫描序列、PI-RADS、良恶性病变鉴别及前列腺癌影像分期。
-
 
 本专题面向中文读者，适合医学影像学专业学生、住院医师及低年资放射科医生。
 
