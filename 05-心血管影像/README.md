@@ -879,4 +879,357 @@
 4. **心肌存活性与血运重建决策的循证演进（STICH / REVIVED-BCIS2）**：CMR 上 LGE 透壁深度 > 50% 仍为预测心肌节段收缩功能难以恢复的经典阈值，但结合晚近大型随机对照试验（如 *REVIVED-BCIS2*），单纯证实“存在存活心肌”并不自动等同于 PCI 血运重建可改善缺血性心肌病长期生存；影像报告应客观量化瘢痕负荷、微血管阻塞 (MVO) 与心肌变薄程度，供多学科心脏团队综合评估。
 5. **MINOCA 的早期 CMR 时间窗**：国际指南一致强调 MINOCA 为工作诊断而非最终诊断；若条件允许，应在急性发作后 **1–2 周内尽早完成 CMR 检查**（结合 T2 Mapping 与 LGE），避免心肌水肿消退后遗漏心肌炎或应激性心肌病的关键鉴别依据。
 
+# 模块 3：心肌病、心肌炎与心力衰竭
+> **Module 3: Cardiomyopathies, Myocarditis & Heart Failure Imaging**
+
+本模块整合自《心血管影像诊断学（第2版）》《心血管放射诊断学》《牛津心血管 CT 成像（第2版）》及《心脏影像病例点评 106 例》心肌病变与心力衰竭相关章节，并严格依据 **2023 ESC 心肌病管理指南、2020 Padua 致心律失常性心肌病标准、2018 更新版 Lake Louise 心肌炎 CMR 标准及 SCMR 专家共识**进行分类重构与术语更新。
+
+---
+
+## 模块目录导航 (Table of Contents)
+
+- [模块概览](#模块概览)
+- [3.1 心肌病变 CMR 诊断框架与 LGE 模式鉴别](#31-心肌病变-cmr-诊断框架与-lge-模式鉴别)
+- [3.2 肥厚型心肌病 (HCM) 及其拟表型鉴别](#32-肥厚型心肌病-hcm-及其拟表型鉴别)
+- [3.3 扩张型心肌病 (DCM) 与非缺血性左室扩大](#33-扩张型心肌病-dcm-与非缺血性左室扩大)
+- [3.4 致心律失常性心肌病 (ACM，原 ARVC/ARVD)](#34-致心律失常性心肌病-acm原-arvcarvd)
+- [3.5 限制型心肌病 (RCM) 与浸润性/系统性心肌病](#35-限制型心肌病-rcm-与浸润性系统性心肌病)
+- [3.6 过度小梁化（原左室心肌致密化不全 LVNC）、应激性心肌病 (Takotsubo) 与围生期心肌病](#36-过度小梁化原左室心肌致密化不全-lvnc应激性心肌病-takotsubo-与围生期心肌病)
+- [3.7 心肌炎 (Myocarditis)](#37-心肌炎-myocarditis)
+- [3.8 心力衰竭、肺源性心脏病、心脏移植及心室辅助装置 (LVAD) 影像评估](#38-心力衰竭肺源性心脏病心脏移植及心室辅助装置-lvad-影像评估)
+- [本模块科学性审核与国际指南更新要点](#本模块科学性审核与国际指南更新要点)
+
+---
+
+## 模块概览
+
+| 节次 | 专题名称 | 英文检索关键词 (SEO) | 适配视频数 |
+| :--- | :--- | :--- | :---: |
+| **3.1** | 心肌病变 CMR 诊断框架与 LGE 模式鉴别 | Non-Ischemic Cardiomyopathy, Cardiac MRI, LGE Patterns, Tissue Characterization | 3 |
+| **3.2** | 肥厚型心肌病 (HCM) 及其拟表型鉴别 | Hypertrophic Cardiomyopathy (HCM), Apical HCM, Athlete's Heart, SAM, Phenocopies | 5 |
+| **3.3** | 扩张型心肌病 (DCM) 与非缺血性左室扩大 | Dilated Cardiomyopathy (DCM), Midwall Fibrosis, Non-Ischemic LV Dilation | 3 |
+| **3.4** | 致心律失常性心肌病 (ACM，原 ARVC/ARVD) | Arrhythmogenic Cardiomyopathy (ACM), ARVC, Padua Criteria, Fibrofatty Replacement | 4 |
+| **3.5** | 限制型心肌病 (RCM) 与浸润性/系统性心肌病 | Restrictive Cardiomyopathy, Cardiac Amyloidosis, Cardiac Sarcoidosis, Fabry, Iron Overload, ECD | 8 |
+| **3.6** | 过度小梁化 (LVNC)、应激性心肌病与围生期心肌病 | LV Hypertrabeculation, LVNC, Takotsubo Syndrome, Peripartum Cardiomyopathy (PPCM) | 4 |
+| **3.7** | 心肌炎 (Myocarditis) | Myocarditis CMR, Updated Lake Louise Criteria, ICI Myocarditis, Chagas Disease | 4 |
+| **3.8** | 心力衰竭、肺心病、心脏移植及 LVAD 影像评估 | Heart Failure Imaging, Heart Transplant CAV, LVAD CT Complications, Cor Pulmonale | 3 |
+
+---
+
+## 3.1 心肌病变 CMR 诊断框架与 LGE 模式鉴别
+> **CMR Diagnostic Framework for Cardiomyopathies & LGE Pattern Recognition**
+>
+> **覆盖核心内容**：非缺血性心肌病 (NICM) 与缺血性心肌病 (ICM) 的系统鉴别路径、心脏磁共振形态学/功能/组织特征（LGE + T1/T2 Mapping + ECV）整合阅片思维及超声与 CMR 协同诊断策略。
+
+### 1. MRI Cardiomyopathies
+* **发布机构**：Health4TheWorld Academy｜**讲者**：Kevin Kalisz, MD（杜克大学医学院放射科助理教授）
+* **视频时长**：`01:17:42` ｜ **发布日期**：`2023-11-19`
+* **教学定位**：放射科视角心肌病 CMR 全面主课 / 顶级大学医学院
+* **核心内容**：系统覆盖各类原发与继发性心肌病（HCM、DCM、ACM、RCM、淀粉样变、结节病、心肌炎等）的 CMR 特征性形态改变、LGE 分布规律与定量图谱鉴别要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=lKZsiP_e1-A)
+
+### 2. Building the Paradigms: Cardiac MRI for Cardiomyopathy
+* **发布机构**：RWJMS: Division of Cardiovascular Disease（罗格斯大学医学院）
+* **视频时长**：`00:50:52` ｜ **发布日期**：`2023-03-14`
+* **教学定位**：临床适应证与阅片范式建立
+* **核心内容**：围绕心肌病临床诊疗痛点，阐明何时应首选 CMR 检查、如何从 CMR 报告中提取诊断与预后分层关键参数。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=5FQD32OdG3g)
+
+### 3. Cardiomyopathies: Role of Echo and MRI
+* **发布机构**：Houston Methodist DeBakey CV Education｜**讲者**：Miguel A. Quiñones, MD & Dipan J. Shah, MD
+* **视频时长**：`01:07:23` ｜ **发布日期**：`2018-01-13`
+* **教学定位**：多模态协同课 / 超声与 CMR 互补视角
+* **核心内容**：结合典型心肌病病例，横向比较超声心动图血流动力学评估与 CMR 组织特征成像在确诊与危险分层中的协同价值。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=lGFbyP6s4AQ)
+
+> **关联教学视频提示**：关于 LGE 强化模式速览及 T1/T2 Mapping/ECV 基础机制，建议同步复习「模块 1.5 — *Inside Your Heart: Cardiac MRI, LGE Patterns, T1/T2 & Trials*」及「模块 0.5 — *T1, T2 Mapping and ECV in Ischemic and Non-Ischemic Heart Disease*」。
+
+---
+
+## 3.2 肥厚型心肌病 (HCM) 及其拟表型鉴别
+> **Hypertrophic Cardiomyopathy (HCM) & Phenocopy Differentiation**
+>
+> **覆盖核心内容**：HCM 分型（非对称性室间隔肥厚、心尖肥厚型 Apical HCM、心室中部梗阻伴心尖室壁瘤）、二尖瓣前叶收缩期前向运动 (SAM) 与左室流出道梗阻 (LVOTO)、LGE 负荷 ≥ 15% 猝死 (SCD) 风险分层、以及与**运动员心脏 (Athlete's Heart)**、高血压性心肌肥厚、淀粉样变及 Fabry 病等拟表型的系统鉴别。
+
+### 1. CARDIAC MR FOR HYPERTROPHIC CARDIOMYOPATHY | Diagnosis & Prognosis
+* **发布机构**：Indian Radiologist｜**讲者**：Avanti Gulhane, MD（心血管磁共振放射科专家）
+* **视频时长**：`00:17:24` ｜ **发布日期**：`2020-07-26`
+* **教学定位**：放射科 HCM CMR 规范化诊断与预后精讲
+* **核心内容**：完整梳理 HCM 在 CMR 上的壁厚精确测量规范、表型变异（含心尖型与隐匿性肌隐窝）、SAM 征、室间隔插入点及广泛 LGE 的猝死预警意义。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=0II7Vy1rlRQ)
+
+### 2. HCM Clinical Conversations: Cardiac Imaging in Hypertrophic Cardiomyopathy
+* **发布机构**：Piedmont Heart Institute｜**讲者**：Kenneth Taylor, MD & Venkateshwar Polsani, MD
+* **视频时长**：`00:33:07` ｜ **发布日期**：`2026-05-18`
+* **教学定位**：2026 临床-影像对话 / HCM 多模态综合评估
+* **核心内容**：由 HCM 专科中心主任与心血管影像主任联袂探讨多模态影像在确诊 HCM、鉴别拟表型、评估流出道梗阻及指导室间隔减容治疗中的最新实践。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=8RptUDGXKZM)
+
+### 3. HCM Case Based Assessment with CMR
+* **发布机构**：Dr Vimal Raj｜**讲者**：Vishnu Ravilla, MD
+* **视频时长**：`00:19:57` ｜ **发布日期**：`2020-11-05`
+* **教学定位**：CMR 病例实战分析
+* **核心内容**：通过多例典型与不典型 HCM 心脏磁共振病例，演练左室壁厚测量陷阱、心尖室壁瘤检出及 LGE 定量评估实战步骤。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=jUp5Qlh-yp0)
+
+### 4. Case Presentation: Athlete’s Heart
+* **发布机构**：Houston Methodist DeBakey CV Education｜**讲者**：Roberto M. Lang, MD（芝加哥大学医学中心心血管影像泰斗）
+* **视频时长**：`00:18:33` ｜ **发布日期**：`2019-07-09`
+* **教学定位**：运动员心脏 vs HCM 灰区病例大师解析
+* **核心内容**：通过真实“灰区”病例演示如何综合心腔扩大比例、舒张功能、应变与 CMR 组织特征精准鉴别生理性运动员心脏重构与病理性心肌肥厚。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=tRWQpSe5Ae8)
+
+### 5. HCM versus Athlete's Heart (HCM Microlesson Case Example #2)
+* **发布机构**：ASE360（美国超声心动图学会官方频道）｜**讲者**：Dermot Phelan, MD, PhD
+* **视频时长**：`00:04:57` ｜ **发布日期**：`2022-08-12`
+* **教学定位**：国际学会官方微课 / 鉴别核心要点速记
+* **核心内容**：高度凝练总结 HCM 与运动员心脏鉴别的关键影像学指标与临床红旗征象。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=dQsG3rOVY0k)
+
+---
+
+## 3.3 扩张型心肌病 (DCM) 与非缺血性左室扩大
+> **Dilated Cardiomyopathy (DCM) & Non-Ischemic Left Ventricular Dilation**
+>
+> **覆盖核心内容**：左心室扩大伴收缩功能减低（LVEF 下降）的病因分层、室间隔肌壁间线状 LGE (Midwall Fibrosis) 的恶性心律失常与猝死预后价值、非扩张型左室心肌病 (NDLVC，2023 ESC 新增表型) 概念及心衰患者的 CMR 病因筛查。
+
+### 1. The Role of Cardiac MRI in Heart Failure
+* **发布机构**：Houston Methodist DeBakey CV Education｜**讲者**：Dipan J. Shah, MD
+* **视频时长**：`00:17:41` ｜ **发布日期**：`2017-03-02`
+* **教学定位**：心衰与扩张型心肌病 CMR 核心价值精讲
+* **核心内容**：系统展示 CMR 如何在新发收缩性心衰/左室扩大患者中精准区分缺血性心肌病与非缺血性 DCM，并剖析室间隔肌壁间纤维化对 ICD 植入与预后评估的指导意义。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=pVv9VxY5Dxk)
+
+### 2. UI Heart and Vascular Center Electrophysiology CME Series: Cardiomyopathies
+* **发布机构**：University of Iowa Health Care（爱荷华大学医学中心）｜**讲者**：Ferhaan Ahmad, MD, PhD
+* **视频时长**：`00:58:58` ｜ **发布日期**：`2021-07-29`
+* **教学定位**：遗传性 DCM 与电生理风险分层 CME 长课
+* **核心内容**：深入解析 DCM 遗传病因谱（如 *TTN*、*LMNA*、*FLNC* 等高危基因型）与影像学纤维化表型在心律失常风险评估中的联动关系。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=uA-uQCl1HW4)
+
+### 3. Dilated Cardiomyopathy Made Easy (DCM)
+* **发布机构**：Rhesus Medicine
+* **视频时长**：`00:06:54` ｜ **发布日期**：`2022-02-07`
+* **教学定位**：病理生理与临床病因框架速览
+* **核心内容**：清晰梳理原发性与继发性 DCM（酒精、化疗药物、心肌炎后、遗传等）的病因分类、病理重构机制与基础影像学诊断框架。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=2RvZQDj2ZNg)
+
+> **本节说明**：针对 2023 ESC 新提出的**非扩张型左室心肌病 (NDLVC)** 独立纯 CMR 教学视频目前**暂缺适配教学视频**，请在下方「科学性审核」中重点掌握其与传统 DCM 的影像边界，并结合 `3.1` 杜克大学长课系统学习 DCM 的 CMR 典型征象。
+
+---
+
+## 3.4 致心律失常性心肌病 (ACM，原 ARVC/ARVD)
+> **Arrhythmogenic Cardiomyopathy (ACM / ARVC) & 2020 Padua Criteria**
+>
+> **覆盖核心内容**：从传统 ARVC (2010 Task Force 标准) 向 **ACM (2020 Padua 标准)** 的范式演进（涵盖右室优势型、双室型及左室优势型）、右室局灶性运动减弱/无运动/微动脉瘤（手风琴征）、右室扩大与 RVEF 下降、左室环形心外膜下 LGE 及避免过度依赖“心肌脂肪浸润”造成假阳性的阅片规范。
+
+### 1. Arrhythmogenic Right Ventricular Cardiomyopathy: Guidelines and a Clinical Overview
+* **发布机构**：St. Michael's Hospital Cardiology Grand Rounds（多伦多大学教学医院大查房）｜**讲者**：Myles Benayon, MD, FRCPC
+* **视频时长**：`00:44:07` ｜ **发布日期**：`2025-11-04`
+* **教学定位**：2025 最新指南综述与临床大查房
+* **核心内容**：系统回顾 ACM/ARVC 诊断标准从 2010 Task Force 到 2020 Padua 标准及现行国际指南的演进，涵盖 CMR 形态/功能/组织学标准及猝死风险管理。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=s89IV3I7j7M)
+
+### 2. Cardiac MRI in Arrhythmogenic Right Ventricular Cardiomyopathy
+* **发布机构**：Cardiac Risk in the Young (CRY 国际心脏猝死学术会议)｜**讲者**：Gherardo Finocchiaro, MD（英国圣乔治大学心脏中心专家）
+* **视频时长**：`00:10:46` ｜ **发布日期**：`2019-11-27`
+* **教学定位**：CMR 专项精讲 / 右室与左室受累特征
+* **核心内容**：直击 CMR 评估 ARVC/ACM 的核心要点，包括右室游离壁局部室壁运动异常辨识、双室与左室优势型 LGE 表现以及与运动员右室生理性重构的鉴别陷阱。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=rFHEpWIrREM)
+
+### 3. Unexpected ARVC Diagnosis Following Horse Bite
+* **发布机构**：ARRS（美国伦琴射线学会官方频道）
+* **视频时长**：`00:02:04` ｜ **发布日期**：`2025-08-13`
+* **教学定位**：ARRS 2025 年会精选放射科病例微课
+* **核心内容**：通过一例青年女性意外诱发宽 QRS 心动过速的真实病例，直观展示 ARVC 在心脏磁共振上的典型诊断征象。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=afNwcCdCXbw)
+
+### 4. Arrhythmogenic Right Ventricular Cardiomyopathy (ARVC) - Pathophysiology, Investigations, Treatment
+* **发布机构**：Armando Hasudungan
+* **视频时长**：`00:07:21` ｜ **发布日期**：`2020-05-19`
+* **教学定位**：病理机制与检查框架可视化入门
+* **核心内容**：手绘解析桥粒蛋白基因突变所致心肌纤维脂肪替代病理机制、Epsilon 波等心电特征及影像学检查定位。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=u5cXomAW-bA)
+
+---
+
+## 3.5 限制型心肌病 (RCM) 与浸润性/系统性心肌病
+> **Restrictive, Infiltrative & Systemic Cardiomyopathies**
+>
+> **覆盖核心内容**：限制型心肌病血流动力学与双房扩大特征；**心脏淀粉样变 (Cardiac Amyloidosis)**（AL vs ATTR 无创诊断路径、CMR 弥漫心内膜下 LGE/心肌置零异常/显著升高 Native T1 与 ECV、99mTc-PYP/DPD 骨显像）；**心脏结节病 (Cardiac Sarcoidosis)**（CMR 斑片状多灶 LGE 联合 18F-FDG PET 活动性炎症评估）；**Fabry 病**（特征性低 Native T1 值与下侧壁基底段肌壁间 LGE）；**心肌铁过载**（T2* 定量）；**Erdheim-Chester 病 (ECD)** 心脏受累及心内膜心肌纤维化/Loeffler 综合征。
+
+### 1. Multimodality Imaging For Cardiac Amyloidosis
+* **发布机构**：MonteHeart Lectures｜**讲者**：Andrew J. Einstein, MD, PhD（哥伦比亚大学医学中心心血管影像权威）
+* **视频时长**：`01:11:26` ｜ **发布日期**：`2025-11-10`
+* **教学定位**：心脏淀粉样变多模态影像长篇大师课
+* **核心内容**：系统讲授超声心尖保留征 (“Cherry on Top”)、CMR（LGE、TI Scout 异常置零动力学、Native T1 与 ECV 显著升高）及核医学 PYP/DPD 显像在 AL 与 ATTR 淀粉样变无创确诊和疗效监测中的协同规范。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=VCIr5-emnwE)
+
+### 2. Molecular Imaging to Unravel the Pathophysiology of Cardiac Amyloidosis
+* **发布机构**：Houston Methodist DeBakey CV Education｜**讲者**：Sharmila Dorbala, MD（哈佛医学院/布莱根妇女医院，ASNC 前主席、淀粉样变国际共识第一作者）
+* **视频时长**：`00:07:13` ｜ **发布日期**：`2023-09-19`
+* **教学定位**：国际指南第一作者精要解读 / ATTR 无创诊断标准
+* **核心内容**：高度精炼解析转甲状腺素蛋白心脏淀粉样变 (ATTR-CA) 的分子影像无创确诊标准、必须同步行单克隆蛋白排除的铁律及靶向治疗后的影像随访潜力。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=VWVEkWV0rWg)
+
+### 3. Deciphering the Enigma of Cardiac Sarcoidosis Through Multimodality Imaging
+* **发布机构**：Minneapolis Heart Institute Foundation｜**讲者**：Mouaz Al-Mallah, MD（休斯敦卫理公会医院，ASNC 前主席）
+* **视频时长**：`00:59:30` ｜ **发布日期**：`2023-05-01`
+* **教学定位**：心脏结节病多模态大查房 / CMR 与 FDG-PET 联合范式
+* **核心内容**：深度解析心脏结节病的 CMR 瘢痕特征与 18F-FDG PET 活动性炎症显像（含高脂低碳水心肌生理摄取抑制饮食准备质控），阐明二者在诊断、免疫抑制治疗指导及预后评估中的互补性。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=I9OOKdPFcUE)
+
+### 4. Global Practices in Cardiac Imaging for Cardiac Sarcoidosis - Building International Consensus
+* **发布机构**：Mayo Clinic（梅奥诊所）｜**讲者**：Tahir Kafil, MD & Sharonne Hayes, MD
+* **视频时长**：`00:18:01` ｜ **发布日期**：`2026-01-06`
+* **教学定位**：2026 国际德尔菲专家共识解读
+* **核心内容**：基于全球 89 位心脏结节病专家的国际共识研究，探讨不同验前概率下 CMR 与 FDG-PET 的先后选择顺序及随访复查频率建议。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=xoRE5ZhBCu0)
+
+### 5. Cardiac Amyloidosis and Sarcoidosis: Imaging and Diagnosis of Infiltrative Cardiomyopathies
+* **发布机构**：Piedmont Heart Institute（含病例实战研讨）
+* **视频时长**：`00:49:06` ｜ **发布日期**：`2021-08-06`
+* **教学定位**：浸润性心肌病双病种对照实战课
+* **核心内容**：通过系列临床病例同台对照心脏淀粉样变与心脏结节病的红旗征象、PYP 检查筛选标准与多学科诊疗路径。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=p9aKNKE3B3c)
+
+### 6. Cardiac Presentations in Fabry Disease
+* **发布机构**：National Metabolomics Platform South Africa｜**讲者**：Prof. Chris Vorster
+* **视频时长**：`01:01:25` ｜ **发布日期**：`2024-10-21`
+* **教学定位**：Fabry 病心脏受累专题继续教育长课
+* **核心内容**：系统讲解法布雷病 (Fabry Disease) 的代谢机制、左室向心性肥厚拟表型表现、心律失常特点及高级影像学早期筛查与酶替代治疗时机。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=lHP7W4yY6a4)
+
+### 7. Restrictive Cardiomyopathy (RCM): The Stiff Heart - When the Problem Isn't Pumping, But Filling
+* **发布机构**：Doctor Why｜**讲者**：Prof. Armen Astvatsatryan, MD, PhD, FESC
+* **视频时长**：`00:11:07` ｜ **发布日期**：`2025-08-17`
+* **教学定位**：限制型心肌病总论与鉴别框架
+* **核心内容**：清晰梳理 RCM 舒张受限病理生理、双心房显著扩大征象，以及与缩窄性心包炎 (Constrictive Pericarditis) 和 HCM 的核心鉴别逻辑。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=CG2OHxdWJaI)
+
+### 8. Imaging Aspect of Cardiac Involvement in Erdheim-Chester Disease: Cardiac CT and MRIs
+* **发布机构**：ECD Global Alliance｜**讲者**：Julien Haroche, MD, PhD（巴黎索邦大学，国际 ECD 领军权威）
+* **视频时长**：`00:20:59` ｜ **发布日期**：`2019-02-12`
+* **教学定位**：罕见系统性疾病心脏 CT/MRI 权威专讲（对接《心血管放射诊断学》第13章）
+* **核心内容**：基于大宗队列数据，详述 Erdheim-Chester 病 (ECD) 极具特征性的**右房室沟假性肿块**、冠脉周围“包绕征 (Coated Coronary/Aorta)”及心包浸润在心脏 CT 与 CMR 上的识别要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=3KaZW4awXzM)
+
+> **本节缺口说明与关联提示**：
+> * 针对**心肌铁过载 (Cardiac Iron Overload) T2* 定量**及**心内膜心肌纤维化 (EMF) / Loeffler 心内膜炎**的独立纯心脏 CMR 免费长课目前**暂缺适配教学视频**；心肌 T2* 测量界值（1.5T 场强下：正常 > 20 ms，心肌铁过载 < 20 ms，重度铁过载伴高心衰风险 < 10 ms）及 Fabry 病低 Native T1 特征请结合「模块 0.5 — *Cardiac MRI Physics: Pulse Sequences, LGE & Flow*」与本节「科学性审核」要点掌握。
+> * 缩窄性心包炎与限制型心肌病的深度 CMR/CT 鉴别将在「模块 5.2」中重点展开。
+
+---
+
+## 3.6 过度小梁化（原左室心肌致密化不全 LVNC）、应激性心肌病 (Takotsubo) 与围生期心肌病
+> **LV Hypertrabeculation (formerly LVNC), Takotsubo Syndrome & Peripartum Cardiomyopathy**
+>
+> **覆盖核心内容**：**左心室过度小梁化 (LV Hypertrabeculation)** 从旧称“LVNC 独立心肌病”向形态学特征的指南理念更新（Petersen NC/C > 2.3 过度诊断陷阱及生理性/运动员/妊娠期可逆性小梁增多）；**应激性心肌病 (Takotsubo Syndrome)** 典型心尖球囊样变与不典型基底/中部变异、CMR 透壁水肿而**无典型缺血性 LGE 瘢痕**的核心鉴别征象；**围生期心肌病 (PPCM)** 临床与影像评估。
+
+### 1. LV Non Compaction: Disease or Normal Variant
+* **发布机构**：UW Medicine Center for Sports Cardiology（华盛顿大学运动心脏病学中心）｜**讲者**：Matthew Martinez, MD
+* **视频时长**：`00:12:39` ｜ **发布日期**：`2018-04-20`
+* **教学定位**：核心争议深度辨析 / 病理性 vs 正常变异
+* **核心内容**：直击临床影像报告高频痛点，剖析单纯形态学标准（如 CMR 舒张末期 NC/C > 2.3）导致大量健康人群与运动员被过度诊断的原因，强调必须结合心室功能、LGE 纤维化及家族/基因背景综合判断。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=6T4gwkqBR_Y)
+
+### 2. Paradigms of Hypertrabeculation of the LV Myocardium
+* **发布机构**：Cardiac Risk in the Young (CRY 国际会议)｜**讲者**：Sabiha Gati, MD, PhD（伦敦大学圣乔治医院心血管专家）
+* **视频时长**：`00:18:45` ｜ **发布日期**：`2021-11-23`
+* **教学定位**：过度小梁化生理重塑与病理分层专讲
+* **核心内容**：系统阐述妊娠期、高强度耐力训练及贫血等高前负荷状态下左室可逆性过度小梁化的影像演变，厘清良性适应性改变与病理性心肌病的分界线。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=QXqvYpMKUtc)
+
+### 3. How to Assess Takotsubo Cardiomyopathy with the Help of Cardiac MRI (CMR)
+* **发布机构**：Medmastery｜**讲者**：Andrew Houghton, MD
+* **视频时长**：`00:05:16` ｜ **发布日期**：`2017-10-03`
+* **教学定位**：应激性心肌病 CMR 鉴别实战微课
+* **核心内容**：简明演示如何借助 CMR 电影（超越单支冠脉分布的心尖球囊样运动异常）、T2 显著心肌水肿及**LGE 阴性（无梗死瘢痕）**这一决定性组合，将 Takotsubo 综合征与急性心梗和心肌炎精准区分。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=6D6xhAVYTS0)
+
+### 4. Peripartum Cardiomyopathy (PPCM) - Comprehensive Review
+* **发布机构**：Med Studious
+* **视频时长**：`00:23:11` ｜ **发布日期**：`2026-07-10`
+* **教学定位**：围生期心肌病综合精讲（结合 2025 ESC 指南）
+* **核心内容**：系统回顾 PPCM 的发病时间窗（妊娠晚期至产后数月）、LVEF < 45% 排除性诊断标准、超声与 CMR 评估要点（重点排除附壁血栓与急性心肌炎）及预后随访策略。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=K55SYS77_Bw)
+
+---
+
+## 3.7 心肌炎 (Myocarditis)
+> **Myocarditis: 2018 Updated Lake Louise Criteria, 2024 ACC / 2025 ESC Updates & Specific Etiologies**
+>
+> **覆盖核心内容**：**2018 更新版 Lake Louise CMR 诊断标准**（须同时满足 T1 维度非缺血性心肌损伤 [Native T1/ECV/LGE] 与 T2 维度心肌水肿 [T2 Mapping/T2W]）、2024 ACC 心肌炎 4 期分期与 2025 ESC 炎症性心肌心包综合征 (IMPS) 概念、暴发性心肌炎、**免疫检查点抑制剂 (ICI) 相关心肌炎**及恰加斯病 (Chagas Disease) 心肌受累。
+
+### 1. Myocarditis: 2026 Update on Management | Leslie Cooper, MD
+* **发布机构**：Minneapolis Heart Institute Foundation（心血管大查房）｜**讲者**：Leslie T. Cooper Jr., MD（梅奥诊所，国际心肌炎指南领衔权威）
+* **视频时长**：`01:08:24` ｜ **发布日期**：`2026-02-02`
+* **教学定位**：国际权威领衔 2026 最新年度大查房
+* **核心内容**：全面更新心肌炎临床分型、CMR 诊断与随访定位、心内膜心肌活检 (EMB) 指征、心肌病致病基因筛查及免疫抑制治疗最新证据。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=3DHtjSM9zwQ)
+
+### 2. MRI in Myocarditis
+* **发布机构**：Advanced Cardiac Imaging Series (ACI)｜**讲者**：Mahmoud Naseem, MD, PhD, FEACVI
+* **视频时长**：`00:20:20` ｜ **发布日期**：`2021-09-07`
+* **教学定位**：CMR 新旧 Lake Louise 标准对照精讲
+* **核心内容**：逐项对比 2009 旧版与 **2018 更新版 Lake Louise CMR 标准**，结合典型图像详述非缺血性心外膜下/肌壁间 LGE、T2 水肿与定量 T1/T2 Mapping 在急性心肌炎中的诊断敏感性与特异性跃升。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=stRX9ihXD8U)
+
+### 3. Myocarditis: What’s New for 2025
+* **发布机构**：Mayo Clinic（梅奥诊所专家访谈）｜**讲者**：Leslie T. Cooper Jr., MD & Kyle W. Klarich, MD
+* **视频时长**：`00:14:06` ｜ **发布日期**：`2025-03-07`
+* **教学定位**：2024 ACC 专家共识 4 期分期与 CMR 角色解读
+* **核心内容**：重点解读 **2024 ACC 心肌炎专家决策路径 (ECDP)** 新增的 A–D 四期临床分期体系，阐明 CMR、心内膜活检及基因检测在各分期中的精准定位。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=Uk86dSnHeTA)
+
+### 4. Inside Your Heart: Myocarditis, 2025 ESC IMPS, CMR & ICI Crisis | Cardiology Ep. 63
+* **发布机构**：Ayman Battisha, MD
+* **视频时长**：`00:14:13` ｜ **发布日期**：`2026-12-18`
+* **教学定位**：2025 ESC 指南与特殊病因（ICI/Chagas）高密度串讲
+* **核心内容**：高度浓缩覆盖 **2025 ESC 心肌炎与心包炎指南（炎症性心肌心包综合征 IMPS）**、更新版 Lake Louise 标准、**免疫检查点抑制剂 (ICI) 相关性心肌炎**危象识别、Chagas 病、巨细胞/嗜酸性心肌炎及基于 CMR 复查的个体化恢复运动评估。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=4OK2yagfTMY)
+
+---
+
+## 3.8 心力衰竭、肺源性心脏病、心脏移植及心室辅助装置 (LVAD) 影像评估
+> **Heart Failure, Cor Pulmonale, Heart Transplantation & LVAD Imaging**
+>
+> **覆盖核心内容**：急慢性左右心衰竭的多模态影像表现；**心脏移植术后监测**（移植心脏冠脉血管病变 CAV 与急性排斥反应的无创 CMR/CT/PET 替代活检新趋势）；**左心室辅助装置 (LVAD，如 HeartMate 3)** 正常解剖组件与 **CTA 并发症评估**（流入道位置异常/血栓、流出道移植物扭结或生物碎屑堆积所致狭窄、泵周感染及主动脉瓣反流循环）；肺源性心脏病右室重构。
+
+### 1. Transforming Heart Transplant Surveillance: Multimodality Imaging as an Alternative to Biopsy and Angiography in CAV and Rejection
+* **发布机构**：MonteHeart Lectures｜**讲者**：Bruno B. Lima, MD, PhD
+* **视频时长**：`00:57:10` ｜ **发布日期**：`2026-01-24`
+* **教学定位**：2026 心脏移植术后无创影像监测长篇前沿课
+* **核心内容**：系统讲解多模态影像（CMR 定量 T1/T2 Mapping 监测急性排斥反应、CCTA 与定量心脏 PET 评估移植物冠脉血管病变 CAV）如何减少有创心内膜活检与导管造影需求。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=HjXC6fXxZ4Y)
+
+### 2. Multimodality Imaging in LVAD Assessment
+* **发布机构**：NGHS Continuing Medical Education（佐治亚心脏研究所大查房）｜**讲者**：Jacob Mok, MD
+* **视频时长**：`00:33:53` ｜ **发布日期**：`2025-01-28`
+* **教学定位**：LVAD（HeartMate 3）多模态与 CTA 并发症实战病例课
+* **核心内容**：详述现代全磁悬浮 HeartMate 3 LVAD 的结构组件、MRI 禁忌原则，并通过真实休克病例完整演示超声初筛联合 **心脏 CTA 多平面重建**精准检出**流出道移植物生物碎屑堆积 (Biodebris) 与吻合口重度狭窄**的全过程。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=ZCwg88IBPLQ)
+
+### 3. Advanced Heart Failure Therapy and Ventricular Assist Devices
+* **发布机构**：Houston Methodist DeBakey CV Education｜**讲者**：Jerry D. Estep, MD（资深心力衰竭与机械辅助循环专家）
+* **视频时长**：`00:10:34` ｜ **发布日期**：`2015-10-28`
+* **教学定位**：终末期心衰、移植与 LVAD 临床适应证基础
+* **核心内容**：简明梳理心脏移植与 LVAD（移植桥接 BTT vs 终点治疗 DT）的临床适应证边界、右心衰竭风险评估及术后主要不良事件谱。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=C28BA8eajJk)
+
+> **跨章节关联提示**：
+> * 心源性肺水肿 X 线分期与左右心腔扩大征象，请见「模块 1.5 — *Chest X-Ray Interpretation (Final Part)*」。
+> * 肺源性心脏病 (Cor Pulmonale) 与肺动脉高压所致右心室肥厚、室间隔“D 字征”及右心衰竭多模态评估，将在「模块 9.5：肺动脉高压 (PH)」中集中展开，避免跨模块重复。
+
+---
+
+## 本模块科学性审核与国际指南更新要点
+
+1. **2023 ESC 心肌病指南核心分类更新**：
+   * 正式将原“左心室心肌致密化不全 (LVNC)”移出独立心肌病分类，更名为形态学特征 **过度小梁化 (Hypertrabeculation)**，强调不可仅凭舒张末期 NC/C > 2.3（CMR）单独下诊断，必须结合心室功能、心肌纤维化、临床事件与遗传信息综合评估。
+   * 新增 **非扩张型左室心肌病 (Non-Dilated Left Ventricular Cardiomyopathy, NDLVC)** 表型，用于归类不存在左室明显扩大但存在非缺血性左室瘢痕/脂肪替代（无论是否伴收缩功能障碍）或孤立性左室收缩功能减低的患者，CMR LGE 成为该表型确诊的关键工具。
+2. **ARVC → ACM 的诊断标准升级（2020 Padua 标准）**：原始教材多沿用 2010 Revised Task Force 标准（仅涵盖右室病变且未纳入心肌组织学 LGE）。现行 **2020 Padua 标准**将范畴扩展为 **致心律失常性心肌病 (ACM)**，正式将 **CMR 延迟钆强化 (LGE)** 纳入主要/次要诊断标准，以识别双室型及左室优势型 ACM；同时，在 CMR 阅片中应牢记：**单纯发现右室壁脂肪信号不再作为诊断标准**（易受心外膜脂肪及化学位移伪影干扰）。
+3. **心肌炎 CMR 诊断必须执行 2018 更新版 Lake Louise 标准**：摒弃早期教材中敏感性不足的传统“早增强 (EGE)”单一依赖，现行标准要求同时满足 **“T1 维度（非缺血性心肌损伤：Native T1 升高、ECV 升高或非缺血性 LGE）” + “T2 维度（心肌水肿：T2 Mapping 升高或 T2W 局灶/弥漫高信号）”**，二者兼备时诊断特异性与准确性最高；心包积液或室壁运动异常列为支持性标准。
+4. **心脏淀粉样变无创诊断的“单克隆蛋白排除铁律”**：尽管 99mTc-PYP/DPD/HMDP 核素显像（Perugini 2–3 级摄取）联合典型 CMR 征象可实现 **ATTR 型心脏淀粉样变**的无创确诊而免于心内膜活检，但**前提是必须通过血清/尿免疫固定电泳及游离轻链比值彻底排除单克隆丙种球蛋白病 (AL 型)**，因为部分 AL 型患者亦可出现骨显像摄取阳性，漏诊 AL 型将导致致命的化疗延误。
+5. **LVAD 患者 MRI 绝对禁忌与 CTA 核心地位**：现行所有植入式左心室辅助装置（包括全磁悬浮 HeartMate 3）均含强磁性/铁磁性组件，属于 **MRI 绝对禁忌证**；当超声受声窗限制无法评估泵体外组件（如流出道移植物扭结、生物碎屑堆积或主动脉吻合口狭窄）时，**心电门控心脏 CTA** 是首选且不可替代的影像学检查手段。
+
 [返回总目录](../README.md)
