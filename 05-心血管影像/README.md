@@ -1550,4 +1550,239 @@
    * TMVR（尤其是 Valve-in-MAC）术前 CT 必须借助三维虚拟瓣膜植入模拟，于收缩末期精确测量**新左室流出道截面积 (neo-LVOT)**；一般认为 **neo-LVOT < 1.7–1.9 cm²** 提示极高左室流出道梗阻风险，需考虑术前改良策略（如 LAMPOON 前叶撕裂术或酒精室间隔消融）或转为其他术式。
 6. **三尖瓣反流分级更新（5 级 TVARC 体系）**：为适配经导管三尖瓣介入 (TEER / TTVR) 临床评估需求，国际规范已将传统三尖瓣反流 3 级体系扩展为 **5 级（轻度 Mild、中度 Moderate、重度 Severe、极重度 Massive、奔流型 Torrential）**，影像报告中建议逐步对接新分级以便准确评估介入术后反流降级获益。
 
+# 模块 5：心包疾病与心脏占位性病变
+> **Module 5: Pericardial Diseases & Cardiac Masses / Tumors**
+
+本模块整合自《心血管影像诊断学（第2版）》《心血管放射诊断学》《牛津心血管 CT 成像（第2版）》及《心脏影像病例点评 106 例》心包与心脏肿瘤相关章节，并参照 **ACR、RSNA、SCMR、SCCT、2025 ESC 心肌炎与心包炎指南 (IMPS) 及 WHO 第 5 版心脏肿瘤分类标准**进行体系整合与临床阅片思维强化。
+
+---
+
+## 模块目录导航 (Table of Contents)
+
+- [模块概览](#模块概览)
+- [5.1 心包先天异常与积液/填塞](#51-心包先天异常与积液填塞)
+- [5.2 心包炎与缩窄性心包炎](#52-心包炎与缩窄性心包炎)
+- [5.3 心脏占位鉴别思路与假性肿块](#53-心脏占位鉴别思路与假性肿块)
+- [5.4 原发性心脏良性肿瘤](#54-原发性心脏良性肿瘤)
+- [5.5 原发性心脏恶性肿瘤与转移性病变](#55-原发性心脏恶性肿瘤与转移性病变)
+- [本模块科学性审核与国际指南更新要点](#本模块科学性审核与国际指南更新要点)
+
+---
+
+## 模块概览
+
+| 节次 | 专题名称 | 英文检索关键词 (SEO) | 适配视频数 |
+| :--- | :--- | :--- | :---: |
+| **5.1** | 心包先天异常与积液/填塞 | Pericardial Effusion, Cardiac Tamponade, Pericardial Cyst, Congenital Absence of Pericardium | 4 |
+| **5.2** | 心包炎与缩窄性心包炎 | Acute & Recurrent Pericarditis, Constrictive Pericarditis CMR, Transient Constriction, Septal Bounce | 5 |
+| **5.3** | 心脏占位鉴别思路与假性肿块 | Cardiac Masses Differential, Cardiac Thrombus Long-TI LGE, Lipomatous Hypertrophy (LHIS), Pseudotumor | 4 |
+| **5.4** | 原发性心脏良性肿瘤 | Atrial Myxoma, Papillary Fibroelastoma, Cardiac Lipoma, Fibroma, Rhabdomyoma, Hemangioma | 4 |
+| **5.5** | 原发性心脏恶性肿瘤与转移性病变 | Cardiac Angiosarcoma, Primary Cardiac Lymphoma, Cardiac Metastases, IVC Tumor Thrombus | 4 |
+
+---
+
+## 5.1 心包先天异常与积液/填塞
+> **Congenital Pericardial Anomalies, Pericardial Effusion & Cardiac Tamponade**
+>
+> **覆盖核心内容**：心包积液的 X 线征象（烧瓶心、侧位奥利奥饼干征/心外膜脂肪垫征）、CT 衰减值鉴别（浆液性 vs 血性/脓性/乳糜性积液）、超声与 CT 区分心包积液与胸腔积液（以降主动脉为解剖分界）、心脏压塞 (Cardiac Tamponade) 血流动力学及心腔受压征象、心包囊肿/憩室及先天性心包缺如。
+
+### 1. Pericardial Diseases: Echocardiography/CT/MRI – Complementary or Redundant?
+* **发布机构**：Houston Methodist DeBakey CV Education｜**讲者**：Gopi Shah, MD & Faisal Nabi, MD
+* **视频时长**：`01:05:31` ｜ **发布日期**：`2016-03-10`
+* **教学定位**：多模态心包疾病总论长课 / 顶级心血管中心
+* **核心内容**：系统对比超声、心脏 CT 与 CMR 在心包积液、心脏压塞、先天性心包异常（心包囊肿、心包缺如）及缩窄性心包炎中的互补定位，建立完整的多模态心包影像评估框架。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=V--rViyaoyY)
+
+### 2. Advanced Doppler for Pericardial Tamponade
+* **发布机构**：MetroHealth Emergency Ultrasound（凯斯西储大学医学院 / MetroHealth 医学中心）｜**讲者**：Matthew Tabbut, MD & Ashish Aneja, MD
+* **视频时长**：`00:40:06` ｜ **发布日期**：`2023-09-21`
+* **教学定位**：心脏压塞病理生理与血流动力学深度课
+* **核心内容**：深入剖析心室相互依赖 (Ventricular Interdependence)、右房收缩期塌陷/右室舒张期塌陷、下腔静脉扩张及呼吸时相血流变异在心脏压塞急诊诊断中的核心意义。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=u8y7mKrzlgM)
+
+### 3. Echocardiography Essentials: Detecting Pericardial Effusions
+* **发布机构**：Medmastery
+* **视频时长**：`00:05:51` ｜ **发布日期**：`2017-05-30`
+* **教学定位**：心包积液 vs 胸腔积液鉴别速览
+* **核心内容**：直观演示如何利用降主动脉标志精准区分心包积液与左侧胸腔积液，并快速识别早期心脏压塞的影像红旗征象。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=dciFRAawP1o)
+
+### 4. Guide to Observing the Pericardium in Chest X-rays
+* **发布机构**：Abuja Orthopedics
+* **视频时长**：`00:03:23` ｜ **发布日期**：`2026-10-05`
+* **教学定位**：胸片心包经典征象速记
+* **核心内容**：系统总结正侧位胸片心包核心征象：大量积液“烧瓶心 (Water Bottle Sign)”、侧位“奥利奥饼干征 (Oreo Cookie Sign)”、弧形心包钙化及心包积气与纵隔气肿的解剖边界鉴别。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=0kcbL3jsMAc)
+
+> **关联教学视频与缺口说明**：
+> * 心包正常断层解剖及心包隐窝识别，请复习「模块 1.1 — *Cross Sectional Imaging of the Pericardium*（Michigan Medicine）」。
+> * **心包囊肿 (Pericardial Cyst)** 的典型右心膈角水样密度表现、与支气管源性囊肿的鉴别及罕见钙化/压塞病例，详见本模块「5.5 — *CT Detection and Evaluation of Cardiac Masses - Part 3*（CTisus，`12:23` 起）」。
+> * **先天性心包缺如 (Congenital Absence of the Pericardium)** 的独立放射科 CT/CMR 专题长课目前**暂缺适配教学视频**，关键断层征象与部分缺如嵌顿风险请重点查阅文末「科学性审核」。
+
+---
+
+## 5.2 心包炎与缩窄性心包炎
+> **Pericarditis & Constrictive Pericarditis (CMR Tissue Characterization & CP vs RCM)**
+>
+> **覆盖核心内容**：急性/复发性心包炎（感染性、结核性、尿毒症性、肿瘤性、放疗/术后）的 CMR 炎症定量评估（T2-STIR 心包水肿与心包 LGE 延迟强化）；**一过性/可逆性缩窄性心包炎 (Transient Constriction)** 识别与抗炎治疗随访；慢性缩窄性心包炎 CT 心包钙化定位与 CMR 实时自由呼吸电影**室间隔抖动 (Septal Bounce)**；缩窄性心包炎 (CP) vs 限制型心肌病 (RCM) 深度鉴别。
+
+### 1. CMR Imaging of the Pericardium
+* **发布机构**：MonteHeart Lectures
+* **视频时长**：`00:49:17` ｜ **发布日期**：`2024-02-10`
+* **教学定位**：心包 CMR 核心大师课（急性心包炎与缩窄性心包炎）
+* **核心内容**：系统讲授 CMR 评估心包增厚、心包水肿与延迟强化 (LGE) 的临床价值，重点解析如何通过 CMR 区分可药物逆转的活动性炎症缩窄与需外科心包剥脱的慢性纤维钙化性缩窄。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=bYmX07F2ssc)
+
+### 2. 20. CMR Assessment of Pericardial Pathologies
+* **发布机构**：IACI Secretary｜**讲者**：Vishnu Ravilla, MD
+* **视频时长**：`00:23:47` ｜ **发布日期**：`2020-04-30`
+* **教学定位**：放射科 CMR 序列配置与征象实战课
+* **核心内容**：逐一拆解黑血形态学序列、抑脂 T2 水肿成像、心包 LGE、心肌标记 (Tagging) 评估心包粘连以及自由呼吸实时电影序列捕捉吸气期室间隔左移（室间隔抖动）的实用阅片要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=3Uk6Dl05wfM)
+
+### 3. Inside Your Heart: Pericarditis, Tamponade, Constriction & 2025 ESC IMPS | Cardiology Ep. 78
+* **发布机构**：Ayman Battisha, MD
+* **视频时长**：`00:15:17` ｜ **发布日期**：`2026-12-18`
+* **教学定位**：2025 ESC 心包炎指南 (IMPS) 与病因谱高密度更新
+* **核心内容**：紧扣 **2025 ESC 心肌炎与心包炎指南（炎症性心肌心包综合征 IMPS）**，串联高危分诊、抗 IL-1 靶向治疗 (Rilonacept/Anakinra)、CMR 心包 LGE ≥ 3 mm 提示可逆性缩窄、CP vs RCM 鉴别及结核性/化脓性/肿瘤性/放疗后心包炎特点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=mVMns5fSMlk)
+
+### 4. Stiff Heart Story - Echo Assessment of Constriction / Constrictive Pericarditis
+* **发布机构**：St. Michael's Hospital Virtual Echo Rounds（多伦多大学教学医院）｜**讲者**：Sumair Ahmad, MD
+* **视频时长**：`00:23:12` ｜ **发布日期**：`2025-11-09`
+* **教学定位**：缩窄性心包炎血流动力学与鉴别诊断专题
+* **核心内容**：通过典型病例厘清缩窄性心包炎的临床线索、室间隔抖动、二尖瓣环反向运动 (Annulus Reversus) 及与限制型心肌病血流动力学鉴别的易错点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=05Va1F9Lzvk)
+
+### 5. 8 - Cardiac Imaging for FRCR (Pericardial Diseases)
+* **发布机构**：Royal-FRCR（英国放射专科考试系列）
+* **视频时长**：`00:05:37` ｜ **发布日期**：`2024-02-18`
+* **教学定位**：放射专科考前速览 / CT 与 MRI 核心征象对照
+* **核心内容**：精炼提炼心包炎、积液与缩窄性心包炎在超声、CT（钙化检出金标准）和 MRI（炎症与心室相互依赖评估金标准）上的高产诊断要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=2fkmdOig59s)
+
+---
+
+## 5.3 心脏占位鉴别思路与假性肿块
+> **Diagnostic Approach to Cardiac Masses & Pseudotumors (Thrombus vs Tumor)**
+>
+> **覆盖核心内容**：心脏占位“解剖位置 + 年龄 + 组织特征”系统鉴别框架；**心腔内血栓 vs 肿瘤的 CMR 核心鉴别（首过灌注无强化 + 长 TI [550–600 ms] LGE 均匀纯黑无强化）**；常见解剖变异与假性肿块避坑——**房间隔脂肪瘤样肥厚 (LHIS，“哑铃征”且豁免卵圆窝)**、终末嵴 (Crista Terminalis)、欧氏瓣/Chiari 网、左室假腱索及干酪样二尖瓣环钙化。
+
+### 1. Lecture (11): Cardiac Masses
+* **发布机构**：Mansoura Radiology Department（大学医院放射科）｜**讲者**：Prof. Dalia Mounir（诊断与介入放射学教授）
+* **视频时长**：`00:36:33` ｜ **发布日期**：`2024-03-17`
+* **教学定位**：放射科心脏占位系统鉴别主课
+* **核心内容**：按解剖定位与信号/密度特征构建心脏占位完整鉴别思维，系统覆盖血栓、解剖变异假性肿块、良性肿瘤及恶性肿瘤的 CT 与 CMR 阅片流程。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=tBy_HextoaU)
+
+### 2. Cardiac Masses & Tumors on CT and MRI | Myxoma, Lipoma, Metastases & Thrombus
+* **发布机构**：MJ Reviews
+* **视频时长**：`00:08:47` ｜ **发布日期**：`2026-11-22`
+* **教学定位**：CT/MRI 组织定性速览 / 血栓与 LHIS 专项对照
+* **核心内容**：高效对比心腔内血栓、房间隔脂肪瘤样肥厚 (LHIS)、心房黏液瘤、脂肪瘤及转移瘤在 CT 与心脏 MRI 上的关键鉴别征象。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=CEPjhwU8ri4)
+
+### 3. Cardiac Imaging Masterclass: Echo, MRI & CT Differentiation
+* **发布机构**：Clinical Crash Course MD
+* **视频时长**：`00:05:07` ｜ **发布日期**：`2026-01-23`
+* **教学定位**：多模态心脏占位分工路径精要（对标 AHA 科学声明）
+* **核心内容**：清晰界定四大模态分工：超声初筛活动度与梗阻、CMR 作为脂肪/出血/纤维/血栓组织定性金标准、心脏 CT 评估钙化与冠脉受累、PET-CT 评估恶性高代谢活性及假性肿块陷阱提醒。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=CiHlBfmeX0o)
+
+### 4. General Cardiology Review: Tumors, Pregnancy, Cardio-Oncology & CXR | Cardiology Ep. 26
+* **发布机构**：Ayman Battisha, MD
+* **视频时长**：`00:44:27` ｜ **发布日期**：`2026-12-09`
+* **教学定位**：假性肿块与长 TI CMR 血栓鉴别精要（建议定位 `00:58–03:55` 及 `22:35`）
+* **核心内容**：精准拆解正常变异（终末嵴、Chiari 网、欧氏瓣）与血栓/赘生物/肿瘤的鉴别要点，重点演示 **长 TI（600 ms）CMR 序列**识别心腔血栓与房间隔脂肪瘤样肥厚避坑规则。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=ZAQIu2s5I4s)
+
+> **跨章节关联提示**：关于房颤患者**左心耳血栓 (LAA Thrombus)** 的心脏 CT 双期延迟鉴别与血流淤滞伪影排除，将在「模块 6.2」中集中收录；**干酪样二尖瓣环钙化 (CCMA)** 假性肿块鉴别请见「模块 4.2」。
+
+---
+
+## 5.4 原发性心脏良性肿瘤
+> **Primary Benign Cardiac Tumors**
+>
+> **覆盖核心内容**：**心房黏液瘤 (Atrial Myxoma)**（好发于左房房间隔卵圆窝处、带蒂活动、CMR 混杂 T2 高信号与不均匀强化、Carney 综合征）；**乳头状弹力纤维瘤 (Papillary Fibroelastoma, PFE)**（好发于主动脉瓣/二尖瓣、“海葵样”带蒂小肿块、高栓塞风险）；**心脏脂肪瘤 (Lipoma)**（均匀脂肪密度与抑脂序列全信号衰减）；**纤维瘤 (Fibroma)**（心肌内境界清晰、可伴钙化、CMR 显著均匀延迟强化）；儿童**横纹肌瘤 (Rhabdomyoma)**（与结节性硬化症强相关、多发且常自发消退）及**血管瘤 (Hemangioma)**（显著早期及延迟强化）。
+
+### 1. CT Detection and Evaluation of Cardiac Masses: What You Need to Know - Part 1
+* **发布机构**：CTisus（约翰斯·霍普金斯大学影像团队）｜**讲者**：Elliot K. Fishman, MD
+* **视频时长**：`00:21:54` ｜ **发布日期**：`2023-02-06`
+* **教学定位**：放射科心脏 CT 占位大师系列（第一讲：良性占位与黏液瘤）
+* **核心内容**：由国际 CT 权威 Fishman 教授主讲，结合大量高分辨心脏 CT 及电影级三维渲染 (Cinematic Rendering) 病例，详述心房黏液瘤等常见原发性良性心脏占位的检出与精准定性要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=0lhcVLgJBMw)
+
+### 2. Imaging of Cardiac Masses - Module 3
+* **发布机构**：Health4TheWorld Academy（全球放射学公益教学平台）
+* **视频时长**：`00:19:44` ｜ **发布日期**：`2019-01-19`
+* **教学定位**：良性心脏肿瘤全谱系影像教学（涵盖纤维瘤与血管瘤）
+* **核心内容**：系统覆盖心房黏液瘤、乳头状弹力纤维瘤、**心脏纤维瘤 (Cardiac Fibroma)** 及**心脏血管瘤 (Cardiac Hemangioma)** 的多模态影像特征与鉴别要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=7uU2sFUDtY4)
+
+### 3. 5. Cardiac Tumors || Internal Medicine - Cardiology
+* **发布机构**：Conceptual Minds
+* **视频时长**：`00:35:49` ｜ **发布日期**：`2025-05-12`
+* **教学定位**：原发良性肿瘤临床-病理-影像综合长课
+* **核心内容**：全面梳理成人黏液瘤、乳头状弹力纤维瘤、脂肪瘤及儿童期结节性硬化症相关横纹肌瘤的临床表现、血流动力学梗阻/栓塞风险与诊疗原则。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=rSFRyUzN9XQ)
+
+### 4. Atrial Myxomas | Investigation and Management
+* **发布机构**：sqadia.com
+* **视频时长**：`00:03:04` ｜ **发布日期**：`2025-02-10`
+* **教学定位**：心房黏液瘤影像检查路径与外科原则速览
+* **核心内容**：简明总结心房黏液瘤的影像学确诊流程、术前评估要点及外科切除防止复发的关键注意事项。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=GvIfGu3WLwc)
+
+> **关联教学视频提示**：**乳头状弹力纤维瘤 (Papillary Fibroelastoma)** 在心电门控 4D 心脏 CT 上的带蒂形态、主动脉瓣受累表现及与瓣膜血栓/赘生物的精细病例对照，详见本模块下一节「5.5 — *CT Detection and Evaluation of Cardiac Masses - Part 2*（CTisus，`00:00–07:10`）」。
+
+---
+
+## 5.5 原发性心脏恶性肿瘤与转移性病变
+> **Primary Malignant Cardiac Tumors & Cardiac Metastases**
+>
+> **覆盖核心内容**：**原发性心脏血管肉瘤 (Angiosarcoma)**（多起源于右心房、呈浸润性生长伴坏死出血及血性心包积液、可侵犯右冠及心包）；其他心脏肉瘤（左房后壁未分化多形性肉瘤/骨肉瘤/梭形细胞肉瘤及肺动脉内膜肉瘤与肺栓塞鉴别）；**原发性心脏淋巴瘤 (Primary Cardiac Lymphoma, PCL)**（多为 DLBCL、累及右心并典型包绕冠脉与主动脉根部、化疗高度敏感）；**心脏转移瘤**（发生率远高于原发肿瘤；肺癌、乳腺癌、黑色素瘤及胸腺瘤侵犯）及**经下腔静脉延伸侵犯右心房的肿瘤癌栓**（肾细胞癌、肝细胞癌、肾上腺皮质癌、子宫静脉内平滑肌瘤/间质肉瘤）。
+
+### 1. CT Detection and Evaluation of Cardiac Masses: What You Need to Know - Part 2
+* **发布机构**：CTisus（约翰斯·霍普金斯大学影像团队）｜**讲者**：Elliot K. Fishman, MD
+* **视频时长**：`00:20:40` ｜ **发布日期**：`2023-02-13`
+* **教学定位**：放射科心脏 CT 占位大师系列（第二讲：血管肉瘤、心脏肉瘤与心脏淋巴瘤）
+* **核心内容**：前半段精讲乳头状弹力纤维瘤，主体深入剖析**右心房血管肉瘤**、瓣膜/左房原发肉瘤及**原发/继发心脏淋巴瘤**（包绕血管、多器官受累筛查）的典型 CT 与三维电影渲染病例。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=XfC3UgK10wE)
+
+### 2. CT Detection and Evaluation of Cardiac Masses: What You Need to Know - Part 3
+* **发布机构**：CTisus（约翰斯·霍普金斯大学影像团队）｜**讲者**：Elliot K. Fishman, MD
+* **视频时长**：`00:16:18` ｜ **发布日期**：`2023-02-20`
+* **教学定位**：放射科心脏 CT 占位大师系列（第三讲：心脏转移瘤、腔静脉侵犯与肺动脉肉瘤）
+* **核心内容**：详述心脏转移瘤四大转移途径，通过大量真实病例演示**肾细胞癌/子宫间质肉瘤经下腔静脉延伸入右心房**、肺癌/黑色素瘤沿肺静脉侵犯左心房、胸腺瘤直接浸润心室、**肺动脉肉瘤 vs 骑跨型肺栓塞**鉴别以及心包囊肿特征。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=QrKPqXyMoaU)
+
+### 3. Inside Your Heart: Cardiac Tumors & Masses, CMR, Myxoma & Angiosarcoma | Cardiology Ep. 94
+* **发布机构**：Ayman Battisha, MD
+* **视频时长**：`00:14:31` ｜ **发布日期**：`2026-12-19`
+* **教学定位**：WHO 第 5 版心脏肿瘤全谱系与临床决策精讲
+* **核心内容**：系统整合 WHO 第 5 版心脏肿瘤分类、转移瘤（较原发肿瘤高 30 倍）与原发恶性肿瘤鉴别，重点强调**右房血管肉瘤 vs 原发性心脏 DLBCL 淋巴瘤（活检优先、切忌盲目根治性开胸切除）**的临床决策分水岭。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=WChuft7ZWNk)
+
+### 4. 241. Case Report: A Massive Surprise – UCLA (Primary Cardiac Angiosarcoma)
+* **发布机构**：CardioNerds（加州大学洛杉矶分校 UCLA 心血管与肿瘤心脏病学团队）｜**专家点评**：Eric Yang, MD
+* **视频时长**：`00:41:48` ｜ **发布日期**：`2024-10-31`
+* **教学定位**：真实疑难病例深度复盘 / 原发性心脏血管肉瘤多模态实战
+* **核心内容**：通过一例 40 余岁女性以贫血、房颤和心包积液首诊的右心房后壁巨大肿块病例，完整复盘经胸超声发现、CMR 组织定性、18F-FDG PET-CT 全身分期及多学科手术化疗决策全流程。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=CXU3Qg9cieg)
+
+---
+
+## 本模块科学性审核与国际指南更新要点
+
+1. **心包厚度正常不能排除缩窄性心包炎（SCMR / 2025 ESC 共识）**：传统观念常将“心包增厚 > 4 mm”作为诊断缩窄的必要前提，但大宗研究证实约 **18%–20% 的经手术确诊的缩窄性心包炎患者心包厚度完全正常**。CMR 确诊缩窄的核心功能学征象是**自由呼吸实时电影序列 (Real-Time Free-Breathing Cine)** 见深吸气初期室间隔异常向左室凸出（**室间隔抖动 / 心室相互依赖**）。
+2. **识别“一过性/可逆性缩窄性心包炎 (Transient Constriction)”避免不必要手术（2025 ESC IMPS 指南）**：在缩窄性心包炎评估中，CMR 必须包含 T2-STIR 水肿序列与延迟钆强化 (LGE)。若心包呈现**显著弥漫性 LGE 强化（尤其是伴厚度 ≥ 3 mm 及水肿信号）**，提示处于活动性炎症期，经规范抗炎治疗（NSAID + 秋水仙碱，难治性者升级抗 IL-1 制剂如 Rilonacept/Anakinra）有很高概率完全逆转缩窄，切忌仓促转诊外科行心包剥脱术。
+3. **先天性心包缺如 (Congenital Absence of the Pericardium) 的影像诊断与猝死预警**：多累及左侧心包。CT/CMR 三大特征为：① 心脏显著向左移位并顺时针旋转；② **肺组织异常嵌入升主动脉与主肺动脉之间（主动脉-肺动脉窗肺组织插入征）**及心脏下壁与膈肌之间；③ 左心耳异常膨出。影像报告务必区分**完全性缺如**（多良性无需手术）与**部分性缺如**（存在左心耳或左室心肌经缺损边缘疝出嵌顿、压迫冠脉致猝死风险，需提示心外科评估）。
+4. **心腔血栓 vs 肿瘤的“长 TI（~600 ms）LGE 序列”金标准与假性肿块规范**：
+   * 常规 LGE 序列（TI 200–300 ms）易将血栓与弱强化肿瘤混淆；CMR 评估心脏占位时**必须常规加扫长反转时间（Long-TI，550–600 ms）LGE 序列**——无血管血栓始终呈**均匀极低信号（纯黑）**，而真性肿瘤（含黏液瘤）呈等/高信号。
+   * **房间隔脂肪瘤样肥厚 (LHIS)** 为良性脂肪增生而非真性肿瘤，CT/MRI 典型呈**“哑铃征”（豁免卵圆窝）**，属于“无需干预病变 (Leave-Me-Alone Lesion)”，切忌误报为脂肪肉瘤（但需注意少数巨大 LHIS 可压迫上腔静脉或伴发房性心律失常）。
+5. **WHO 第 5 版（2021）心脏肿瘤分类更新与临床实操红线**：
+   * 成人原发良性心脏肿瘤中，随着现代高分辨影像检出率提升，**乳头状弹力纤维瘤 (PFE)** 与**心房黏液瘤**现并列最常见；PFE 虽属良性但极易脱落或附着血栓引发脑卒中/冠脉栓塞，位于左心瓣膜且活动度大者通常建议外科切除。
+   * 凡发现**右心房占位**，CT 扫描与阅片必须常规向下追踪**下腔静脉、肝静脉、肾静脉及盆腔静脉**，排除肾细胞癌、肝细胞癌、肾上腺皮质癌或子宫静脉内平滑肌瘤延伸所致癌栓。
+   * 面对右心浸润性肿块，鉴别**血管肉瘤**与**原发性心脏淋巴瘤 (PCL)** 具有决定性临床意义：若影像高度提示淋巴瘤（均质浸润、包绕冠脉而管腔通畅、显著 FDG 高摄取），应明确建议**穿刺或心包积液细胞学/活检确诊以尽早启动免疫化疗**，避免无谓的创伤性根治切除。
+
 [返回总目录](../README.md)
