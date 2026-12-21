@@ -31,6 +31,13 @@ Musculoskeletal Imaging (MSK)
 
 ### 01 检查方法与正常影像解剖
 
+**正常影像先修（零基础）**
+
+- **骨骼基础解剖**：[The Skeletal System: Crash Course Anatomy & Physiology #19](https://www.youtube.com/watch?v=rDGqkMHPDqE)（CrashCourse）
+- **骨关节 X 线系统阅片入门**：[Basic Approach to Musculoskeletal Radiographs](https://www.youtube.com/watch?v=FQmuxLvUYN8)（NewYorkOrtho；Dr. Erin Alaia（NYU Langone Health））
+- **关节 MRI 正常解剖（以膝关节为例）**：[Knee MRI Anatomy](https://www.youtube.com/watch?v=2UjmkktN71E)（Radiology Tutorials）
+- **肌肉、肌腱和神经正常超声**：[MSK Ultrasound Basics: Nerves, Tendons, and Muscles Explained](https://www.youtube.com/watch?v=P9cR8czVyr4)（Michigan Medicine）
+
 - X 线常用投照体位及正常影像解剖
 - CT 薄层扫描、多平面重建和三维重建
 - MRI 常规序列、脂肪抑制技术、正常骨髓及关节软组织信号
