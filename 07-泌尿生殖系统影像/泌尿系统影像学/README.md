@@ -8,6 +8,13 @@
 
 ---
 
+## 零基础先修：泌尿系统解剖与正常影像
+
+- **整体解剖**：[Urinary system anatomy introduction](https://www.youtube.com/watch?v=xgRFDFTHz7M)（Sam Webster）——肾、输尿管、膀胱、尿道。
+- **正常肾脏断层解剖**：[Normal Renal Anatomy](https://www.youtube.com/watch?v=AZxgHXnzGy4)（Yale Radiology；第2章原有视频）。
+- **正常肾脏与膀胱超声**：[Ultrasound of the Normal Kidney](https://www.youtube.com/watch?v=gcGHNdrgYW8)（MetroHealth Emergency Ultrasound）。
+- **尿路造影与 CTU 入门**：[All About Uroradiology](https://www.youtube.com/watch?v=P_kRLrdftZ0)（Dr. Khaleel Ahmed；第12章原有综合视频）。
+
 ## 第1章 先天异常（Congenital Anomalies）
 
 | 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
@@ -98,6 +105,10 @@
 
 ## 第10章 肾脏血管性疾病（Vascular Diseases）
 
+**正常影像先修（零基础）**
+
+- **肾血管解剖及多普勒检查入门**：[Renal Artery Duplex Ultrasound | Anatomy, Protocol & Pathology](https://www.youtube.com/watch?v=KD67TdZK70Q)（Sonographic Tendencies），先学解剖与检查，再看狭窄。
+
 | 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
 | :--- | :--- | :--- | :---: | :---: | :--- |
 | 一、解剖（P230）<br>二、肾内动脉疾病（P234）<br>四、动脉瘤（P240）<br>五、动静脉瘘（P241） | [Renal Artery Doppler Ultrasound: Stenosis/Occlusion/AVM](http://www.youtube.com/watch?v=HBmLsFhGO7Y) | Dr. Sam's Imaging Library | 05:10 | 2022 | 示范肾动脉狭窄迟缓-低平波（tardus-parvus 波形，俗称小慢波）、动脉闭塞及血管畸形频谱特征；*注：该视频侧重动静脉畸形（AVM），需与多为医源性/创伤性的动静脉瘘（AVF）相区分* |
@@ -154,6 +165,10 @@
 ---
 
 ## 第15章 尿道（精选自《尿道和阴茎》第一至十一节）
+
+**正常影像先修（零基础）**
+
+- **正常男性尿道造影解剖**：[Interpretation of Urethrogram for Beginners](https://www.youtube.com/watch?v=F7h7SkKRMDw)（Anatomy with Dr. Atif Mazhar；关联教学视频）
 
 | 教材目录（页码） | 适配视频 / 前沿外部资源 | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
 | :--- | :--- | :--- | :---: | :---: | :--- |
