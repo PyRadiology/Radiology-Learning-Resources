@@ -1785,4 +1785,216 @@
    * 凡发现**右心房占位**，CT 扫描与阅片必须常规向下追踪**下腔静脉、肝静脉、肾静脉及盆腔静脉**，排除肾细胞癌、肝细胞癌、肾上腺皮质癌或子宫静脉内平滑肌瘤延伸所致癌栓。
    * 面对右心浸润性肿块，鉴别**血管肉瘤**与**原发性心脏淋巴瘤 (PCL)** 具有决定性临床意义：若影像高度提示淋巴瘤（均质浸润、包绕冠脉而管腔通畅、显著 FDG 高摄取），应明确建议**穿刺或心包积液细胞学/活检确诊以尽早启动免疫化疗**，避免无谓的创伤性根治切除。
 
+# 模块 6：心律失常与电生理相关影像
+> **Module 6: Arrhythmia & Cardiac Electrophysiology Imaging**
+
+本模块整合自《心血管影像诊断学（第2版）》《心血管放射诊断学》《牛津心血管 CT 成像（第2版）》及《冠状动脉 CTA 病例精粹（第2版）》电生理影像相关章节，并参照 **SCCT、SCMR、HRS/EHRA、ESC 心律失常与起搏指南及 ACR MRI 安全手册**补充最新脉冲场消融 (PFA) 安全性、无导线/皮下起搏除颤设备及 CIED 患者 MRI 安全规范。
+
+---
+
+## 模块目录导航 (Table of Contents)
+
+- [模块概览](#模块概览)
+- [6.1 房颤射频消融术前 CT/MR 评估](#61-房颤射频消融术前-ctmr-评估)
+- [6.2 左心耳血栓 (LAA Thrombus) 的 CT 延迟期鉴别与伪影排除](#62-左心耳血栓-laa-thrombus-的-ct-延迟期鉴别与伪影排除)
+- [6.3 消融术后并发症评估](#63-消融术后并发症评估)
+- [6.4 心脏静脉成像 (CRT 术前) 与起搏器/ICD 影像评估](#64-心脏静脉成像-crt-术前-与起搏器icd-影像评估)
+- [本模块科学性审核与国际指南更新要点](#本模块科学性审核与国际指南更新要点)
+
+---
+
+## 模块概览
+
+| 节次 | 专题名称 | 英文检索关键词 (SEO) | 适配视频数 |
+| :--- | :--- | :--- | :---: |
+| **6.1** | 房颤射频消融术前 CT/MR 评估 | Pulmonary Vein Anatomy CT, Atrial Fibrillation Ablation, Left Atrium Mapping, VT Scar LGE CMR | 4 |
+| **6.2** | 左心耳血栓 (LAA Thrombus) 的 CT 延迟期鉴别与伪影排除 | Left Atrial Appendage Thrombus CT, Delayed Phase Cardiac CT, Pseudothrombus, Slow Flow | 4 |
+| **6.3** | 消融术后并发症评估 | Pulmonary Vein Stenosis, Atrioesophageal Fistula CT, Ablation Complications, Pulsed Field Ablation | 4 |
+| **6.4** | 心脏静脉成像 (CRT 术前) 与起搏器/ICD 影像评估 | Coronary Sinus Venous Anatomy, CRT Lead CXR, Pacemaker ICD Complications, Lead Perforation, CIED MRI Safety | 7 |
+
+---
+
+## 6.1 房颤射频消融术前 CT/MR 评估
+> **Pre-Ablation Cardiac CT / MRI Evaluation (Atrial Fibrillation & Scar-Related VT)**
+>
+> **覆盖核心内容**：左心房容积与肺静脉开口标准解剖及变异（左侧肺静脉共干、右侧副肺静脉/右中叶独立开口、早期分支）、肺静脉开口径测量、左房后壁与食管毗邻位置关系、CT/MRA 三维数据与电生理标测系统融合配准，以及结构性心脏病室性心动过速 (VT) 消融前 CMR 瘢痕基质定位。
+
+### 1. Pulmonary Vein Ablation Cardiac CT
+* **发布机构**：Shawn Teague, MD（印第安纳大学医学院心血管放射学教授）
+* **视频时长**：`00:09:32` ｜ **发布日期**：`2013-09-23`
+* **教学定位**：放射科房颤消融前心脏 CT 专项核心课
+* **核心内容**：系统讲解肺静脉解剖变异、左房对比剂团注定时、容积再现 (VR) 图像分割与电生理标测系统配准流程，以及消融术后并发症的影像监测要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=zlj5nGm3pew)
+
+### 2. Pre Ablation Cardiac CT
+* **发布机构**：RadPod（放射科住院医师教学频道）
+* **视频时长**：`00:10:17` ｜ **发布日期**：`2010-05-16`
+* **教学定位**：住院医师必看 / 术前报告核心核查清单
+* **核心内容**：从临床阅片实战出发，梳理房颤消融术前心脏 CT 报告必须涵盖的肺静脉数目与开口变异、左房/左心耳形态及食管走形毗邻关系。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=UZTm_8nM7uA)
+
+### 3. 441. Atrial Fibrillation: Ablation of Atrial Fibrillation with Dr. Jon Piccini
+* **发布机构**：CardioNerds｜**特邀专家**：Jon Piccini, MD（杜克大学医学中心电生理权威）
+* **视频时长**：`00:53:39` ｜ **发布日期**：`2026-02-13`
+* **教学定位**：2026 房颤导管消融全流程临床-影像联动长课
+* **核心内容**：系统综述现代房颤消融适应证、术前影像评估与抗凝策略、肺静脉隔离 (PVI) 术式演进（射频、冷冻球囊与脉冲场消融 PFA 对比）及术后随访管理。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=qKRSrTeoRWs)
+
+### 4. Inside Your Heart: Ventricular Arrhythmias, VANISH2 & VT Storm | Cardiology Ep. 49
+* **发布机构**：Ayman Battisha, MD
+* **视频时长**：`00:13:42` ｜ **发布日期**：`2026-12-18`
+* **教学定位**：室性心律失常与 CMR 瘢痕基质风险分层精讲
+* **核心内容**：结合 2022 ESC 室性心律失常指南与 2025 VANISH2 临床试验，阐释缺血性与非缺血性心肌病（如 *LMNA* 室间隔纤维化、ARVC）中 **LGE-CMR 瘢痕分布**对室速 (VT) 猝死分层及导管消融靶区引导的关键价值。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=R-xOA9OPOO8)
+
+---
+
+## 6.2 左心耳血栓 (LAA Thrombus) 的 CT 延迟期鉴别与伪影排除
+> **Left Atrial Appendage (LAA) Thrombus Evaluation: Delayed-Phase Cardiac CT & Pseudothrombus Exclusion**
+>
+> **覆盖核心内容**：左心耳多形态解剖（鸡翅型、风向袋型、仙人掌型、菜花型）与梳状肌识别；动脉首过扫描因房颤低流速导致的**假性血栓/血流淤滞伪影 (Pseudothrombus / Slow Flow)**；**双期扫描（60–90 秒延迟期）**确诊或排除真实血栓的标准工作流及经皮/外科左心耳封堵夹闭术后残余漏与器械相关血栓 (DRT) 评估。
+
+### 1. Detection of Left Atrial Thrombus
+* **发布机构**：Structural Heart Disease Asia Pacific｜**讲者**：A/Prof Phillip Mottram（澳大利亚莫纳什心脏中心无创影像主任）
+* **视频时长**：`00:10:02` ｜ **发布日期**：`2016-12-09`
+* **教学定位**：左心房/左心耳血栓影像检出专题课
+* **核心内容**：系统分析左心房与左心耳血栓的形成机制、超声与多模态断层影像检出灵敏度及区分真实血栓与自发显影/血流淤滞的核心要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=NfeKJIAP9pQ)
+
+### 2. Left Atrium Clips and Closure with Dr. Jeffrey Carr (Part 1 of 5) | SECVCT
+* **发布机构**：Southeast Cardiovascular CT Workshop（埃默里大学医学院主办）｜**讲者**：Jeffrey Carr, MD（范德堡大学放射学教授）
+* **视频时长**：`00:07:09` ｜ **发布日期**：`2026-07-01`
+* **教学定位**：2026 大学医学院心血管 CT 专题工作坊（左心房/左心耳 CT 评估）
+* **核心内容**：由资深心血管放射学教授讲解心脏 CT 在左心耳解剖评估、血栓筛查及外科/经皮左心耳封堵夹闭术前术后随访中的规范化应用。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=Jda_duCVRhk)
+
+### 3. Left Atrial Thrombus – Contrast CT Scan
+* **发布机构**：Johnson's Cardiology
+* **视频时长**：`00:03:10` ｜ **发布日期**：`2021-03-17`
+* **教学定位**：增强 CT 左房血栓典型表现微课
+* **核心内容**：简明演示左心房/左心耳血栓在增强心脏 CT 上的充盈缺损形态特征及与经食管超声的临床互补定位。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=rCu3_rXtXsA)
+
+### 4. Pseudoclot Left Atrial Appendage
+* **发布机构**：CTisus（约翰斯·霍普金斯大学影像团队）
+* **视频时长**：`00:00:42` ｜ **发布日期**：`2025-04-22`
+* **教学定位**：经典误诊陷阱病例速览 / 左心耳假性血栓
+* **核心内容**：直观展示房颤患者动脉期左心耳内因对比剂混匀不均形成的典型“假血栓 (Pseudoclot)”影像表现，强化加扫延迟期的临床警觉性。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=QbV0EKcgvwk)
+
+> **关联教学视频与缺口说明**：
+> * 心脏 CT 双期延迟（30–90 秒）扫描技术细节请联动复习「模块 0.4 — *Cardiac CT Acquisition, Reconstruction & Artifacts | CCT Ep. 03*（`10:03` 节）」；经食管超声对比增强排除左心耳血栓详见「模块 4.7 — *EACVI Free Webinar: How to Use Contrast to Rule Out Left Atrial Appendage Thrombus*」。
+> * 专门系统讲授“双期延迟 CT 定量 CT 值比值 (LAA/AA Ratio) 与双能 CT 碘图定量鉴别真假血栓”的长篇独立公开课目前**暂缺适配教学视频**，核心定量标准已总结于文末「科学性审核」。
+
+---
+
+## 6.3 消融术后并发症评估
+> **Post-Ablation Complication Imaging (PV Stenosis, Atrioesophageal Fistula & PFA Safety)**
+>
+> **覆盖核心内容**：**左房-食管瘘 (Atrioesophageal Fistula, AEF)** 的急诊增强 CT 诊断（左房内游离气体、纵隔/心包积气与食管-左房脂肪间隙消失）及**严禁胃镜/TEE 检查的临床红线**；**肺静脉狭窄 (Pulmonary Vein Stenosis, PVS)** 分级与继发肺静脉梗死鉴别；心包积血/心脏压塞；现代非热能**脉冲场消融 (PFA)** 时代并发症谱演进（邻近冠状动脉痉挛评估）。
+
+### 1. 90. Case Report: Atrioesophageal Fistula (AEF) Formation after Pulmonary Vein Isolation
+* **发布机构**：CardioNerds（托马斯·杰斐逊大学心内科团队）｜**专家点评**：Daniel Frisch, MD
+* **视频时长**：`01:12:24` ｜ **发布日期**：`2024-10-31`
+* **教学定位**：致命并发症完整病例教学查房 / 左房-食管瘘 (AEF)
+* **核心内容**：以一例肺静脉隔离术后数周急诊就诊的真实 AEF 病例为主线，深度复盘延迟起病特征、急诊胸部增强 CT 首选确诊路径、禁止上消化道内镜/TEE 操作原则及多学科急诊外科抢救要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=iYe--woKv3I)
+
+### 2. Post-Ablation Atrioesophageal Fistula: A Novel Approach to Diagnosis in a Critically Ill Patient
+* **发布机构**：Nikhila Singu（临床病例报告汇报）
+* **视频时长**：`00:04:33` ｜ **发布日期**：`2025-08-23`
+* **教学定位**：危重症 AEF 快速诊断病例精要
+* **核心内容**：简明呈现危重症房颤消融术后左房-食管瘘的影像诊断难点与床旁急诊识别要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=Jkiu54OADc4)
+
+### 3. REVOLT Ep. 7: Radio Frequency vs Pulsed Field Ablation
+* **发布机构**：Abbott Cardiovascular｜**特邀专家**：Samuel Asirvatham, MD（梅奥诊所电生理实验室主任）
+* **视频时长**：`00:25:17` ｜ **发布日期**：`2025-11-12`
+* **教学定位**：梅奥权威解析 / 热消融 vs 脉冲场消融 (PFA) 并发症解剖机制
+* **核心内容**：深入对比传统射频热消融（食管热损伤、肺静脉狭窄）与新一代脉冲场消融 (PFA) 的组织选择性生物物理差异，重点阐述 PFA 邻近解剖结构（尤其是冠状动脉毗邻与痉挛风险）的安全评估要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=j7Wx-fLkC-E)
+
+### 4. Catheter Ablation: Definition, Indications, Procedure, Uses, Complications
+* **发布机构**：Jos Plateau Radiology
+* **视频时长**：`00:04:40` ｜ **发布日期**：`2026-10-05`
+* **教学定位**：放射科视角导管消融能源方式与并发症谱速览
+* **核心内容**：概括射频、冷冻球囊与脉冲场消融三大技术路线及其对应术后影像随访需重点排查的并发症清单。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=F5HHPkxSgeg)
+
+> **关联教学视频与缺口说明**：
+> * 消融术后肺静脉狭窄的心脏 CT 影像随访亦在 `6.1` 视频 1（*Pulmonary Vein Ablation Cardiac CT*，`07:40` 节）中有重点展示；术后心包积血与心脏压塞的急诊识别详见「模块 5.1」。
+> * 专门针对**消融术后肺静脉狭窄 (PVS) 及肺静脉梗死 CT 表现**的独立放射科长篇专题课目前**暂缺适配教学视频**，核心分级与误诊避坑要点已整理于文末「科学性审核」。
+
+---
+
+## 6.4 心脏静脉成像 (CRT 术前) 与起搏器/ICD 影像评估
+> **Cardiac Venous Imaging (Pre-CRT) & Pacemaker / ICD / CIED Radiology & MRI Safety**
+>
+> **覆盖核心内容**：**心脏再同步治疗 (CRT) 术前冠状静脉窦及属支解剖**（目标后外侧/侧壁心室静脉 vs 需避开的前室间静脉、永存左上腔静脉变异）；**起搏器/ICD/CRT 胸片与 CT 标准化五步阅片法**（脉冲发生器、除颤线圈、电极接口与固定方式、正侧位辨认右室心尖/间隔与冠状静脉窦左室电极）；**新型设备识别**（无导线起搏器 Micra/Aveir、传导系统起搏 His/LBBAP、皮下 S-ICD 与胸骨下 EV-ICD）；**电极并发症识别**（气胸、电极穿孔、脱位、错入左室、Twiddler/Reel/Ratchet 综合征、锁骨下挤压综合征与电极断裂）；**CIED 患者 MRI 兼容性与安全规范**（MR 条件安全型 vs 传统非条件安全型 MagnaSafe 循证与废弃电极禁忌）。
+
+### 1. Cardiac Devices 2A | How to Read a Pacemaker & ICD Chest X-ray: A 5-Step System
+* **发布机构**：Ali Bozorgi, MD（德黑兰心脏中心电生理专家）
+* **视频时长**：`00:11:31` ｜ **发布日期**：`2026-10-31`
+* **教学定位**：标准经静脉起搏器/ICD 胸片系统阅片核心课（系列第 1 讲）
+* **核心内容**：建立极具实战价值的“五步阅片法”（发生器与电容辨认、接口标准 IS-1/DF-1/DF-4、起搏与单/双线圈除颤电极、主被动固定、结合侧位片确认右室间隔 vs 心尖定位及识别废弃电极）。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=9K6rFiAaFuw)
+
+### 2. Cardiac Devices 2B | Leadless Pacemaker, S-ICD and CRT on Chest X-ray: Special Device Systems
+* **发布机构**：Ali Bozorgi, MD（德黑兰心脏中心电生理专家）
+* **视频时长**：`00:14:53` ｜ **发布日期**：`2026-11-09`
+* **教学定位**：CRT 冠状静脉窦走形与新型起搏除颤系统精讲（系列第 2 讲）
+* **核心内容**：详述 **CRT 三腔起搏左室电极经冠状静脉窦向后走行**（侧位片判定后外侧靶静脉 vs 不良前壁位置）、永存左上腔静脉路径、无导线起搏器 (Micra/Aveir)、传导系统起搏 (His/LBBAP)、皮下/胸骨下 ICD（含 PRAETORIAN 评分）及植入式心电记录仪 (ILR) 的精准鉴别。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=qrRvNcPtip0)
+
+### 3. Cardiac Devices 2C | Lead Complications on the Chest X-ray: Pacemaker & ICD
+* **发布机构**：Ali Bozorgi, MD（德黑兰心脏中心电生理专家）
+* **视频时长**：`00:15:45` ｜ **发布日期**：`2026-11-22`
+* **教学定位**：起搏器/ICD 并发症实战病例精析（系列第 3 讲）
+* **核心内容**：结合 5 例真实病例系统演练气胸、**电极心肌穿孔**、脱位、错入错误心腔、接口螺钉松动、**Twiddler / Reel / Ratchet 综合征**、锁骨下挤压断裂 (Subclavian Crush) 及召回问题电极的影像检出技巧。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=u9los5HKEKo)
+
+### 4. The Greater Cardiac Venous System - Quick Anatomy
+* **发布机构**：Kenhub（医学解剖可视化教学）
+* **视频时长**：`00:03:56` ｜ **发布日期**：`2024-06-12`
+* **教学定位**：心脏静脉系统与冠状静脉窦解剖速览
+* **核心内容**：清晰梳理心大静脉、心中静脉、心小静脉、左室后静脉及冠状静脉窦汇入右心房的立体解剖关系，夯实 CRT 术前静脉 CT 成像的解剖基础。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=ou_hvpEXc4E)
+
+### 5. Levophase of Coronary Angiogram
+* **发布机构**：Johnson's Cardiology
+* **视频时长**：`00:03:57` ｜ **发布日期**：`2021-03-15`
+* **教学定位**：CRT 术前冠状静脉窦属支显影评估微课
+* **核心内容**：演示通过冠脉造影静脉期（左相）观察冠状静脉窦及其属支开口与走行的方法，便于影像医师与电生理术者建立跨模态解剖对应。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=sQLniksFARA)
+
+### 6. Pacemaker/ICD in the MRI Environment; Beyond the MagnaSafe Trial
+* **发布机构**：Cardiology Online（第 23 届世界心脏病学大会特邀报告）｜**讲者**：Robert W. Biederman, MD（阿勒格尼总医院 CMR 主任）
+* **视频时长**：`00:04:02` ｜ **发布日期**：`2019-07-30`
+* **教学定位**：权威 CMR 专家解读 / CIED 患者 MRI 安全里程碑循证
+* **核心内容**：从里程碑 **MagnaSafe 研究**出发，阐述现代心血管磁共振中心如何通过标准化筛查与程控流程，安全开展 MR 条件安全型及传统非条件安全型起搏器/ICD 患者的 MRI 检查。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=uaeaMRxPRBQ)
+
+### 7. All Patients with Pacemaker Can Undergo MRI?
+* **发布机构**：Cardiology Cocktail（临床实践变革专题）
+* **视频时长**：`00:16:14` ｜ **发布日期**：`2022-03-05`
+* **教学定位**：CIED 患者 MRI 扫描规范与禁忌实操指南
+* **核心内容**：全面梳理起搏器/ICD 患者行 MRI 检查的术前核验、MR 条件安全型 vs 传统非条件安全型分级管理、起搏依赖患者异步模式切换、SAR 控制以及废弃/断裂电极等高危禁忌情形。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=fpg3dxZ0oqU)
+
+> **跨章节关联提示**：关于**永存左上腔静脉 (PLSVC)** 汇入扩张的冠状静脉窦（CRT 植入与电极走形的重要解剖变异）的详细 CT/MRI 表现，将在「模块 11.1：上腔静脉病变与先天变异」中进一步系统收录；起搏器电极合并感染性心内膜炎的 18F-FDG PET-CT 评估请复习「模块 4.4」。
+
+---
+
+## 本模块科学性审核与国际指南更新要点
+
+1. **左心耳血栓 CT 评估必须采用“双期扫描”规范（SCCT / EHRA 共识）**：单纯动脉首过心脏 CT 因房颤患者左心耳排空缓慢，极易产生对比剂混匀不均的**假性血栓 (Pseudothrombus)**，单期阳性预测值常低于 40%–50%。现行国际标准强烈推荐在首过扫描见左心耳充盈缺损时，**于 60–90 秒后局限加扫左心耳延迟期**——若延迟期充盈缺损完全充填则证实为血流淤滞假象，若持续存在则高度确诊血栓（阴性预测值近 100%，联合双期后特异度显著跃升至 > 95%）；定量参考上，延迟期 **LAA 与同层面升主动脉 CT 值比值 < 0.25** 或双能 CT 碘图无碘摄取进一步支持真性血栓。
+2. **左房-食管瘘 (AEF) 的急诊影像首选与绝对操作禁忌**：AEF 多发生于房颤热消融术后 **2–6 周**，虽发生率低（< 0.1%–0.2%），但总体病死率高达 50%–80%。凡消融术后出现不明原因发热、胸痛、吞咽困难、败血症或新发卒中/气栓症状者，**急诊首选静脉增强胸部 CT**（核心征象：左房后壁与食管间脂肪间隙模糊消失、食管壁增厚、纵隔/心包积气或**左心房内游离气体影**；口服水溶性对比剂需极谨慎权衡）。**核心临床红线：高度怀疑 AEF 时绝对禁止行胃镜 (EGD) 或经食管超声 (TEE)**，以免气囊充气或探头机械刺激导致致命性大面积脑空气栓塞或大出血。
+3. **肺静脉狭窄 (PVS) 的误诊陷阱与脉冲场消融 (PFA) 时代演变**：
+   * 消融术后肺静脉狭窄按管腔直径减少分级（轻度 < 50%、中度 50%–70%、重度 > 70%）。重度狭窄或闭塞可引起相应肺叶/肺段静脉回流受阻及**肺静脉梗死**，平扫 CT 表现为肺外周楔形实变、小叶间隔增厚、纵隔淋巴结肿大及胸腔积液，**临床极易误诊为难治性肺炎、肺癌或肺栓塞**，需高度警惕并核查房颤消融病史行增强 CT/MRA 确诊。
+   * 近年进入临床常规应用的非热能**脉冲场消融 (PFA)** 已极大降低 PVS 与 AEF 发生率，但影像与临床团队需警惕 PFA 毗邻冠脉区域时诱发的**冠状动脉痉挛**等特有并发症。
+4. **CIED（起搏器/ICD）患者 MRI 检查安全共识更新（HRS 2017 / ESC 2021 / ACR）**：彻底更新早期教材中“起搏器/ICD 为 MRI 绝对禁忌”的旧观念——
+   * **MR 条件安全型 (MR-Conditional) 系统**：遵循厂商规定磁场强度、梯度切换率与 SAR 上限，并在扫描前后完成规范程控后可常规安全行 MRI（含 CMR，通过宽带 LGE 序列可显著减轻脉冲发生器金属伪影）。
+   * **传统非 MR 条件安全型 (Legacy Non-Conditional) 系统**：在严格核查无断裂/废弃/心外膜电极、具备专人监护与程控团队的中心，行 **1.5T MRI 检查已成为国际指南推荐的常规可行方案**（MagnaSafe 等大型多中心注册研究证实安全）。
+   * **持续高危禁忌预警**：存在**废弃电极 (Abandoned Leads)、断裂电极、心外膜电极**（高射频产热灼伤风险）或植入未满 6 周尚未内皮化固定的新电极（非紧急情况建议满 6 周后扫描），须严格个体化风险评估，不可常规直接扫描。
+5. **电极穿孔的 CT 评估要点与“光束硬化伪影”陷阱**：怀疑起搏电极穿孔（突发胸痛、心包积液、起搏阈值骤升或膈肌刺激）时，**心电门控胸部/心脏 CT** 是评估电极尖端与心肌外膜关系的首选无创检查；但须牢记高密度金属电极尖端易产生**星芒状线束硬化与晕状伪影 (Blooming Artifact)**，可能造成电极尖端看似“突出心肌外缘 1–2 mm”的假阳性穿孔表象，阅片时应结合**骨窗/宽窗、金属伪影抑制重建 (MAR)、是否伴心包积液及电生理参数**综合判断，切忌孤立下结论。
 [返回总目录](../README.md)
