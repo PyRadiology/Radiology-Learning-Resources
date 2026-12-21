@@ -1,5 +1,7 @@
 # 脊柱疾病影像学习资源（Spine and Spinal Cord Imaging）
 
+**临床阅片入口**：[脊柱与脊髓征象与鉴别诊断](../征象导向诊断.md#spine-findings) — 从异常征象出发，练习鉴别诊断。
+
 脊柱与脊髓影像学（Spine and Spinal Cord Imaging / Spine MRI）教学视频索引，涵盖脊柱 CT、MRI、退行性疾病、脊柱创伤、感染、肿瘤及脊髓病变。
 
 ## 《脊柱与脊髓影像诊断学》全书配套 YouTube 专科教学视频清单
