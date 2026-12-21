@@ -1,5 +1,7 @@
 # 骨肌系统影像（Musculoskeletal Imaging, MSK）
 
+**临床阅片入口**：[影像征象与鉴别诊断（Imaging Findings）](征象导向诊断.md) — 从异常征象出发，练习鉴别诊断。
+
 Musculoskeletal Imaging (MSK)
 
 骨肌影像学（Musculoskeletal Radiology / MSK Radiology）学习索引，涵盖骨关节 X 线、CT、MRI、骨折创伤、骨肿瘤、关节病及脊柱疾病。
