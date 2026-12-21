@@ -11,7 +11,9 @@
 - 零起点学习：先学习[正常解剖与影像征象](01-正常解剖与影像征象.md#cv-basics-1)，再完成[检查技术基础](00-心血管影像基础与检查技术.md#cv-0)，随后进入各模块的零起点入门与疾病教学。
 - 临床查找：通过章节导航、左侧文件树或专题快速索引进入独立页面；各页支持返回目录、上一页及下一页。
 - 教学视频统一为六列：对应章节、视频直达链接、讲者/机构、时长、年份（保留原发布日期）、核心教学内容。英文原标题可直接点击；原视频编号保留，以便关联学习。
-- 本轮为目录与版式整合，原有资源介绍、视频日期、指南审核与缺口说明来自原整理记录，未逐一重新播放或核验全部视频及临床指南；临床应用须核对正式指南原文。零起点入口为原有课程的关联复用，不计入新增视频。
+- 原目录的资源介绍、视频日期、指南审核与缺口说明来自此前整理记录，未逐一重新播放或核验全部视频及临床指南；临床应用须核对正式指南原文。零起点入口为原有课程的关联复用，不计入新增视频。
+
+- **国际教学大纲补充（2026-12-21）：** 基于 ESR/ESCR、ABR、ACR 实践规范、SCCT、SCMR、EACVI 与 ASNC 教学框架，保留原有 74 个专题和 340 个视频，本轮新增 18 个 YouTube 教学地址（现共 358 个独立视频地址），补充内容默认折叠显示，不改变正文编号；时长未核实标为“—”。新增视频仅核对公开原始页面的标题、机构/频道、发布日期和说明，未逐一完整播放。临床应用以正式指南为准。
 
 <a name="cv-navigation"></a>
 
@@ -33,6 +35,26 @@
 | [模块 11：体静脉疾病、静脉血栓栓塞症与血管通路](11-体静脉疾病与血管通路.md#cv-11) | 5 | 20 |
 | [模块 12：心血管急诊、心外偶然发现与临床前沿技术](12-心血管急诊与前沿技术.md#cv-12) | 5 | 22 |
 | [影像征象与鉴别诊断](征象导向诊断.md) | — | 关联现有专题 |
+
+<details>
+<summary><strong>本轮国际教学大纲补充内容与参考来源（点击展开）</strong></summary>
+
+- [核医学心肌灌注 SPECT 判读入门](00-心血管影像基础与检查技术.md#cv-supp-spect)（新增 1 个视频）
+- [磁共振、钆对比剂与负荷 CMR 安全](00-心血管影像基础与检查技术.md#cv-supp-cmr-safety)（新增 2 个视频）
+- [心动周期、心肌17节段与超声标准切面](01-正常解剖与影像征象.md#cv-supp-physiology)（新增 3 个视频）
+- [心肌 PET 血流与灌注判读](02-冠状动脉与缺血性心脏病.md#cv-supp-pet-flow)（新增 1 个视频）
+- [ICU 心血管支持装置与导管影像](06-心律失常与电生理影像.md#cv-supp-devices)（新增 2 个视频）
+- [颈动脉双工多普勒超声](10-弓上内脏与外周动脉疾病.md#cv-supp-carotid-duplex)（新增 1 个视频）
+- [下肢血管超声与非增强 QISS-MRA](10-弓上内脏与外周动脉疾病.md#cv-supp-pad)（新增 2 个视频）
+- [外周血管畸形及血管肿瘤鉴别（模块10补充）](10-弓上内脏与外周动脉疾病.md#cv-supp-vascular-malformations)（新增 2 个视频）
+- [慢性静脉功能不全、静脉曲张与反流](11-体静脉疾病与血管通路.md#cv-supp-venous-reflux)（新增 1 个视频）
+- [淋巴系统基础、淋巴水肿与 MR 淋巴管成像（模块11补充）](11-体静脉疾病与血管通路.md#cv-supp-lymphatic)（新增 2 个视频）
+- [临床应用进展：F-18 心肌灌注 PET 与非增强血管 MRA](12-心血管急诊与前沿技术.md#cv-supp-advanced)（新增 1 个视频）
+- [结构化报告与危急影像发现沟通](12-心血管急诊与前沿技术.md#cv-supp-reporting)（复用原课程）
+
+**教学框架：** [ESR 2025 欧洲放射学教学大纲](https://www.myesr.org/education/training-curricula/) · [ABR 核心考试大纲](https://www.theabr.org/wp-content/uploads/2025/07/Qualifying-Core-Exam-All-Domains-v3.pdf) · [ACR 检查适用性标准](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Appropriateness-Criteria) · [EACVI 核心教学大纲](https://www.escardio.org/education/resources/curricula/cv-imaging-core-syllabi/) · [SCCT 心血管 CT Level II/III 培训指南](https://cdn.ymaws.com/scct.org/resource/resmgr/files/PIIS1934592520304111.pdf) · [SCMR 2024 CMR 能力教学大纲](https://pubmed.ncbi.nlm.nih.gov/38215698/) · [2025 ACC/AHA/ASE/ASNC/SCCT/SCMR 联合进阶培训声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC12780289/)。本索引是自主学习资源，不等同于各学会正式认证培训。
+
+</details>
 
 ## 专题快速索引
 
