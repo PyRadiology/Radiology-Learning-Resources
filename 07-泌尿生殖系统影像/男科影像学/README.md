@@ -72,6 +72,11 @@
 
 ## 模块三：精囊、输精管、射精管与男性不育
 
+**正常影像先修（零基础）**
+
+- **精道与附属腺体解剖**：[Introduction to Male Reproductive Anatomy - Part 2 - Vas Deferens and Accessory Glands](https://www.youtube.com/watch?v=39OKrzU3i1w)（AnatomyZone）
+- **正常男性盆腔 MRI（矢状位）**：[Male Pelvis MRI Anatomy | Sagittal View Explained](https://www.youtube.com/watch?v=0Gi-PlyvRhk)（REV MED）
+
 > **对应目录**：教材 A 第二章第 5–6 节（精囊缺如/炎/结核/结石/囊肿/肿瘤、先天性输精管缺如、射精管疾病）及第 9 节（隐睾、精索静脉曲张、射精管梗阻、精囊发育不良）；教材 B 第 14 章第 5 节（精囊）
 
 | 细分主题 | 推荐视频（直达链接） | 讲者 / 机构 | 时长 | 年份 | 核心亮点与指南适配 |
@@ -117,6 +122,11 @@
 ---
 
 ## 模块五：男性尿道与阴茎（狭窄、外伤 RUG/VCUG、阴茎折断与 Peyronie 病）
+
+**正常影像先修（零基础）**
+
+- **尿道造影正常解剖**：[Interpretation of Urethrogram for Beginners](https://www.youtube.com/watch?v=F7h7SkKRMDw)（Anatomy with Dr. Atif Mazhar；本模块原有视频）
+- **阴茎正常 MRI 解剖**：[Radiological Anatomy of the Penis](https://www.youtube.com/watch?v=lzVBx-hnIKM)（RadioLili – Radiología e Imágenes）
 
 > **对应目录**：教材 A 第二章第 8 节（阴茎先天异常、外伤、肿瘤、阴茎纤维性海绵体炎）；教材 B 第 15 章（正常男性尿道、狭窄、外伤、周围脓肿、尖锐湿疣、肿瘤、结石、术后改变、阴茎）及第 20 章第 5–6 节（尿道损伤、阴茎损伤）
 
