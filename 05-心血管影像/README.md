@@ -261,4 +261,272 @@
 2. **肾脏安全术语与风险分层规范**：原中文教材中常用的“对比剂肾病 (CIN)”已由国际指南统一规范为**对比剂后急性肾损伤 (PC-AKI)**（相关性）与**对比剂相关急性肾损伤 (CA-AKI)**（因果性）；对于 eGFR ≥ 30 mL/min/1.73m² 的稳定患者，静脉注射现代低渗/等渗碘对比剂发生 PC-AKI 的风险极低，不应因过度担忧而延误急诊 CTA 检查。
 3. **CMR 定量技术标准化与场地校准**：T1/T2 Mapping 正常参考值具有显著的**场强（1.5T vs 3.0T）、厂商设备及脉冲序列（MOLLI、ShMOLLI、SASHA）依赖性**，临床报告判读必须依据本科室同设备建立的本地参考范围（SCMR 共识原则），而 ECV 在不同场强与序列间具有更高的跨平台一致性。
 
+# 模块 1：心血管正常解剖、变异与影像征象导论
+> **Module 1: Normal Cardiovascular Anatomy, Variants & Core Imaging Signs**
+
+本模块整合自《心血管影像诊断学（第2版）》《心血管放射诊断学》《牛津心血管 CT 成像（第2版）》《冠状动脉 CTA 病例精粹（第2版）》《CT 血管造影图谱（第2版）》《全身 CT 血管成像诊断学（第2版）》及《肺血管影像图谱》各解剖总论章节，并参照 **ACR、RSNA、SCCT、SCMR、STR** 现行国际教学大纲进行体系整合与规范化标注。
+
+---
+
+## 模块目录导航 (Table of Contents)
+
+- [模块概览](#模块概览)
+- [1.1 心脏与心包断层解剖](#11-心脏与心包断层解剖)
+- [1.2 冠状动脉与心脏静脉系统正常解剖](#12-冠状动脉与心脏静脉系统正常解剖)
+- [1.3 大血管、肺血管及外周血管正常解剖与常见变异](#13-大血管肺血管及外周血管正常解剖与常见变异)
+- [1.4 先天性心脏病节段分析法 (Segmental Approach)](#14-先天性心脏病节段分析法-segmental-approach)
+- [1.5 心血管核心影像征象与鉴别思维导论](#15-心血管核心影像征象与鉴别思维导论)
+- [本模块科学性审核与国际指南更新要点](#本模块科学性审核与国际指南更新要点)
+
+---
+
+## 模块概览
+
+| 节次 | 专题名称 | 英文检索关键词 (SEO) | 适配视频数 |
+| :--- | :--- | :--- | :---: |
+| **1.1** | 心脏与心包断层解剖 | Cardiac CT/MRI Anatomy, Standard Cardiac Planes, Pericardial Recesses, Ventricular Quantification | 6 |
+| **1.2** | 冠状动脉与心脏静脉系统正常解剖 | Coronary Artery Anatomy, CCTA Segments, Coronary Dominance, Cardiac Veins, Coronary Sinus | 4 |
+| **1.3** | 大血管、肺血管及外周血管正常解剖与常见变异 | Aortic Arch Variants, Pulmonary Artery CT Anatomy, Abdominal Aorta, Subclavian & Lower Extremity CTA | 8 |
+| **1.4** | 先天性心脏病节段分析法 (Segmental Approach) | Sequential Segmental Analysis, Van Praagh, Anderson, Congenital Heart Disease Morphology | 4 |
+| **1.5** | 心血管核心影像征象与鉴别思维导论 | Chest X-Ray Cardiac Silhouette, Pulmonary Vascularity, Late Gadolinium Enhancement (LGE) Patterns | 5 |
+
+---
+
+## 1.1 心脏与心包断层解剖
+> **Cross-Sectional Cardiac & Pericardial Anatomy, Standard Planes & Ventricular Quantification**
+>
+> **覆盖核心内容**：轴位/多平面心脏断层解剖、心脏标准长短轴切面（四腔心、两腔心、三腔心/LVOT、短轴位）、心包正常解剖与易误诊为淋巴结/病变的心包隐窝 (Pericardial Recesses)、左右心室容积、射血分数 (EF) 与心肌质量定量基础。
+
+### 1. 4. CMR Anatomy and Imaging Planes
+* **发布机构**：IACI Secretary（心血管影像教学系列）
+* **视频时长**：`00:16:32` ｜ **发布日期**：`2020-04-29`
+* **教学定位**：标准切面与心脏解剖核心课
+* **核心内容**：系统讲解心脏磁共振标准定位平面（轴位、四腔、两腔、三腔、右室流出道及短轴位）及其对应的各房室、瓣膜与心肌壁解剖标志。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=nKr9_zBpj_g)
+
+### 2. Cardiac CTA Anatomy
+* **发布机构**：Christopher Lack, MD, PhD（大学医学院放射解剖教学）
+* **视频时长**：`00:10:47` ｜ **发布日期**：`2021-08-16`
+* **教学定位**：心脏 CTA 断层逐层阅片演示
+* **核心内容**：结合高清心脏 CTA 断层图像，自上而下系统辨识心腔、房间隔/室间隔、四大瓣膜、左右心耳、流出道及主要大血管连接关系。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=X6BAaPfH3Ko)
+
+### 3. TMT: Cardiac MR by Dr Avanti Gulhane: Anatomy Basics
+* **发布机构**：Indian Radiologist｜**讲者**：Avanti Gulhane, MD
+* **视频时长**：`00:05:24` ｜ **发布日期**：`2018-07-06`
+* **教学定位**：住院医师速览教程 / CMR 基础解剖
+* **核心内容**：简明串联心脏 MRI 各个标准切面下的正常心脏解剖形态，并穿插展示常见心脏结构异常的对照视角。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=q4JM8h5roNo)
+
+### 4. Cross Sectional Imaging of the Pericardium
+* **发布机构**：Michigan Medicine（密歇根大学医学院放射科 Radiology Vault 系列）｜**讲者**：Mohamed Sayyouh, MD
+* **视频时长**：`00:11:55` ｜ **发布日期**：`2025-07-17`
+* **教学定位**：心包断层解剖与影像思路 / 顶级教学医院放射科
+* **核心内容**：结合 CT 与 MRI 系统讲解心包解剖层次、正常厚度上限、心包隐窝与心包增厚/积液/缩窄的断层识别要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=AlUXJznEqQs)
+
+### 5. Cardiac Anatomy for Radiology - Part 5 - Pericardium
+* **发布机构**：imagingmedsci（FRCR 放射科考试解剖系列）
+* **视频时长**：`00:03:15` ｜ **发布日期**：`2018-02-10`
+* **教学定位**：心包隐窝专项精讲 / 放射专科考前复习
+* **核心内容**：重点辨析大血管周围与心包窦/心包隐窝（如上主动脉隐窝、横窦、斜窦）在 CT/MRI 上的典型位置，避免误诊为纵隔肿大淋巴结或主动脉夹层。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=ybssVGiMYTc)
+
+### 6. MRI Flow and Function
+* **发布机构**：Shawn Teague, MD（心胸放射学专家）
+* **视频时长**：`00:23:47` ｜ **发布日期**：`2013-09-23`
+* **教学定位**：心功能与血流定量专题
+* **核心内容**：详细拆解 CMR 短轴电影容积分割、心肌质量计算、心功能公式（EDV/ESV/SV/EF）及相位对比 (Phase-Contrast) 血流定量在瓣膜反流与分流中的基础应用。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=lXgj2UAU6x0)
+
+---
+
+## 1.2 冠状动脉与心脏静脉系统正常解剖
+> **Normal Coronary Artery & Cardiac Venous Anatomy**
+>
+> **覆盖核心内容**：左右冠状动脉开口与走行、主要分支（LM、LAD、LCX、RCA、D1/D2、OM1/OM2、PDA、PLV、中间支 Ramus）、冠状动脉优势型判定（右优势、左优势、均衡型）、冠状动脉节段划分及冠状静脉窦与心脏静脉系统。
+
+### 1. TMT: Coronary CT Workshop by Dr Parul Garde
+* **发布机构**：Indian Radiologist｜**讲者**：Parul Garde, MD
+* **视频时长**：`00:10:01` ｜ **发布日期**：`2019-09-03`
+* **教学定位**：CCTA 冠脉分支断层定位工作坊
+* **核心内容**：基于实际冠状动脉 CT 图像，系统演示心腔标志与左右冠状动脉主干及各级分支在轴位与多平面重组上的追踪辨识方法。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=cK38dCwecfE)
+
+### 2. Coronary Arterial Anatomy
+* **发布机构**：RadPod（放射科住院医师教学频道）
+* **视频时长**：`00:10:10` ｜ **发布日期**：`2010-05-17`
+* **教学定位**：放射科视角冠脉解剖与优势型精讲
+* **核心内容**：从影像诊断视角梳理冠状动脉正常解剖、主要分支供血心肌区域及右优势型/左优势型/均衡型的判定逻辑。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=WTA7Drgakn4)
+
+### 3. Clinical Anatomy - Cardiac Coronary Vessels (Left and Right Coronary Artery, Venous Sinus)
+* **发布机构**：Armando Hasudungan（医学可视化解剖教学）
+* **视频时长**：`00:07:08` ｜ **发布日期**：`2018-07-10`
+* **教学定位**：冠脉与心脏静脉系统三维构象入门
+* **核心内容**：清晰手绘解析左右冠状动脉分支体系，并完整覆盖**心脏静脉系统**（心大静脉、心中静脉、心小静脉及冠状静脉窦汇入右心房路径），有助于建立断层阅片前的空间框架。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=PEPjuiql72M)
+
+### 4. Full Angiogram Anatomy Review!
+* **发布机构**：Don't Miss A Beat
+* **视频时长**：`00:06:45` ｜ **发布日期**：`2024-05-27`
+* **教学定位**：DSA 导管造影体位与冠脉解剖对照
+* **核心内容**：涵盖左冠（RAO Caudal、LAO Caudal、LAO Cranial）与右冠（LAO、AP Cranial）标准投照体位解剖，便于影像科医师实现 CCTA 三维重建与介入导管造影的跨模态对应。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=5V2fE4fitB8)
+
+> **本节缺口说明**：专门逐段讲解 **SCCT 18 节段冠脉划分模型**的免费公开纯 CCTA 独立视频目前**暂缺适配教学视频**，建议结合 SCCT 2022/2026 冠脉 CT 报告指南图谱对照学习，相关病变定位将在「模块 2.2 CAD-RADS 2.0」中进一步强化。
+
+---
+
+## 1.3 大血管、肺血管及外周血管正常解剖与常见变异
+> **Normal Anatomy & Variants of Great Vessels, Pulmonary Vasculature & Peripheral Arteries**
+>
+> **覆盖核心内容**：主动脉弓分型与常见变异（牛型弓/共干变异、迷走右锁骨下动脉等）、肺动脉叶段分支系统追踪、头颈部弓上动脉、锁骨下及上肢动脉、腹主动脉与内脏分支、下肢动脉 CTA 正常解剖。
+
+### 1. Aortic Arch Types
+* **发布机构**：BMC2（密歇根蓝十字心血管协作质量改进组织）｜**讲者**：Jason T. Ryan, MD
+* **视频时长**：`00:11:46` ｜ **发布日期**：`2023-08-18`
+* **教学定位**：主动脉弓解剖分型与临床意义 / 血管外科视角
+* **核心内容**：系统讲解 I 型、II 型、III 型主动脉弓的影像解剖判定标准、常见弓上分支起源变异及其对血管腔内介入入路规划的影响。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=-vDqoM6Gxzw)
+
+### 2. Podcast 30: Aortic Arches
+* **发布机构**：LearningRadiology.com Official Channel（经典放射学教学网站）
+* **视频时长**：`00:14:56` ｜ **发布日期**：`2013-11-25`
+* **教学定位**：主动脉弓常见变异与畸形影像总览
+* **核心内容**：结合 X 线与 CT 系统梳理常见主动脉弓位置与分支变异（左弓伴迷走右锁骨下动脉、右位主动脉弓、双主动脉弓等）的鉴别要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=pRLsulolBFo)
+
+### 3. Tracing Pulmonary Arteries Systematically
+* **发布机构**：Stepwards（临床医学影像系统阅片教程）
+* **视频时长**：`00:05:51` ｜ **发布日期**：`2020-05-03`
+* **教学定位**：CTPA 肺动脉叶段分支追踪实操
+* **核心内容**：从肺动脉主干出发，示范如何沿支气管伴行关系系统追踪双侧叶、段级肺动脉分支，夯实急性/慢性肺栓塞定位的解剖基础。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=D-_Y-D0E13w)
+
+### 4. Pulmonary CT Angiogram Basics
+* **发布机构**：Thoracic Radiology（心胸放射科医师教学频道）
+* **视频时长**：`00:10:53` ｜ **发布日期**：`2016-11-27`
+* **教学定位**：肺血管 CTPA 正常解剖与基础阅片
+* **核心内容**：面向放射科住院医师讲解肺动脉及肺静脉主干在 CTPA 上的正常解剖走形、窗口调节与基础判读顺序。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=Ibc_ryTwX40)
+
+### 5. CTA Head and Neck
+* **发布机构**：Christopher Lack, MD, PhD
+* **视频时长**：`00:10:14` ｜ **发布日期**：`2021-01-13`
+* **教学定位**：头颈部弓上动脉 CTA 断层解剖
+* **核心内容**：逐层演示主动脉弓上分支、颈总动脉、颈内外动脉分叉、椎动脉及锁骨下动脉在 CTA 断层图像上的正常解剖与毗邻关系（本模块重点关注弓上及颅外段）。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=wRUI2XRtWcw)
+
+### 6. Subclavian Artery Anatomy | Arterial Supply to the Upper Limb
+* **发布机构**：Radiology Tutorials（Radiopaedia 合作解剖课程）
+* **视频时长**：`00:23:03` ｜ **发布日期**：`2023-02-22`
+* **教学定位**：锁骨下及上肢动脉多平面 CT 解剖 / FRCR 备考级
+* **核心内容**：以前斜角肌为标志，结合轴位、冠状位与矢状位 CT 详述锁骨下动脉三段划分及其主要分支（椎动脉、胸廓内动脉、甲状颈干、肋颈干）的精准定位。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=NGDvPAlQ_M4)
+
+### 7. Abdominal Aorta and Branches | How to Read CTA + DSA
+* **发布机构**：Radiology Tutorials（Radiopaedia 合作解剖课程）
+* **视频时长**：`00:20:51` ｜ **发布日期**：`2022-08-18`
+* **教学定位**：腹主动脉与内脏动脉 CTA/DSA 对照解剖
+* **核心内容**：结合多例 Radiopaedia 真实病例，系统讲解腹主动脉及其三大不成对脏支（腹腔干、肠系膜上动脉、肠系膜下动脉）和成对分支在 CTA 与 DSA 上的走行与常见变异。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=aIrdWHtm_og)
+
+### 8. CTA Extremity Pt. 1 | Free Radiology CME
+* **发布机构**：vRad Radiology Education（联合明尼苏达医学会提供 CME）
+* **视频时长**：`00:14:12` ｜ **发布日期**：`2023-01-11`
+* **教学定位**：四肢血管 CTA 解剖与急诊阅片基础
+* **核心内容**：系统介绍上下肢动脉树在 CTA 上的正常走形、节段命名及外周血管损伤/闭塞阅片框架。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=uXOcqDIYDWI)
+
+> **跨章节说明**：肺静脉开口分型与变异将在「模块 6.1 房颤射频消融术前肺静脉评估」中重点收录；上下腔静脉解剖及变异将在「模块 11 体静脉疾病」中集中呈现，避免重复。
+
+---
+
+## 1.4 先天性心脏病节段分析法 (Segmental Approach)
+> **Sequential Segmental Analysis of Congenital Heart Disease**
+>
+> **覆盖核心内容**：序列节段分析法（Van Praagh 与 Anderson 体系对比）、心房位判定（正位 Solitus / 反位 Inversus / 异构 Isomerism）、心室形态学识别（右室调节束/粗大肌小梁 vs 左室光滑间隔）与心室袢 (D-loop / L-loop)、房室连接 (AV Connection) 与心室-大动脉连接 (VA Connection) 规范化描述。
+
+### 1. Segmental Analysis of Congenital Heart Disease
+* **发布机构**：Congenital Heart Academy｜**讲者**：Prof. Robert H. Anderson（序列节段分析法国际奠基权威）
+* **视频时长**：`01:13:48` ｜ **发布日期**：`2020-07-24`
+* **教学定位**：国际泰斗级大师课 / 形态学与命名规范
+* **核心内容**：由 Robert Anderson 教授亲自讲授，对比 Van Praagh 与序列节段分析法，深入解析心房、心室与大动脉连接（Connections vs Junctions）、房室一致/不一致、双入口心室、三尖瓣闭锁及功能性单心室的精准解剖描述逻辑。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=hvnaph4s5ys)
+
+### 2. Systematic Approach to Segmental Analysis of CHD (Chapter 1 of 24)
+* **发布机构**：Dr. Sivakumar Cardiac Academy（Madras Medical Mission 儿科心脏病学中心）
+* **视频时长**：`00:53:56` ｜ **发布日期**：`2019-03-09`
+* **教学定位**：先心病电子教材首章 / 系统化步骤教学
+* **核心内容**：按临床一步步拆解先心病序列节段分析全流程，涵盖内脏心房位、肺/体静脉连接、房室连接、心室大动脉连接及伴随畸形的规范化逻辑。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=5bw-NVxx7DM)
+
+### 3. Echocardiography: The Sequential Segmental Analysis of Complex Congenital Heart Disease
+* **发布机构**：Joe Kreeger（资深小儿心血管影像教育者）
+* **视频时长**：`00:52:05` ｜ **发布日期**：`2024-12-18`
+* **教学定位**：复杂先心病节段分析实战更新版
+* **核心内容**：2024 年全新修订版讲座，通过丰富复杂先心病实例演示如何运用序列节段分析法厘清看似错综复杂的房室与大血管连接异常。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=14copFYsnPo)
+
+### 4. What is Segmental Approach to Congenital Heart Disease?
+* **发布机构**：Johnson's Cardiology
+* **视频时长**：`00:07:54` ｜ **发布日期**：`2022-02-09`
+* **教学定位**：跨模态（超声/CT/MRI）节段分析法精炼导读
+* **核心内容**：短小精悍地概括序列节段分析法的核心三步框架，并强调该方法在超声心动图、心脏 CT 与 CMR 评估复杂先心病中的通用性。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=EdZjlgmferU)
+
+> **本节说明**：目前 YouTube 免费公开资源中以纯 CT/MRI 断层图像为主讲的节段分析法独立长课**暂缺适配教学视频**；上述国际权威课程所传授的形态学辨识标准（如心耳形态、肌小梁特征、圆锥结构与连接分类）完全适用于心脏 CT 与 CMR 断层报告书写。
+
+---
+
+## 1.5 心血管核心影像征象与鉴别思维导论
+> **Core Cardiovascular Imaging Signs & Differential Diagnosis Framework**
+>
+> **覆盖核心内容**：X 线胸片正常心影边缘构成、各心腔扩大典型征象（双房影、支气管分叉角增宽、心尖上翘/下移）、肺循环血流量与肺静脉高压/肺水肿分期（肺血上移、Kerley B 线、蝶翼征）；CMR 晚期钆强化 (LGE) 核心强化模式总览（缺血性心内膜下/透壁型 vs 非缺血性肌壁间/心外膜下/弥漫心内膜下型）。
+
+### 1. Chest Radiography: Cardiothoracic Anatomy
+* **发布机构**：Society of Thoracic Radiology (STR 国际胸部放射学会官方频道)｜**讲者**：Scott Simpson, DO
+* **视频时长**：`00:14:33` ｜ **发布日期**：`2019-02-27`
+* **教学定位**：国际学会官方基础课 / 胸片心影解剖
+* **核心内容**：由 STR 专家系统讲授正侧位胸片心影各弧段构成、心胸解剖投影关系及初步筛查心血管病变的观察顺序。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=4P4UfA2-gkY)
+
+### 2. Acquired Cardiac Disease: Unequal Chamber Dilation
+* **发布机构**：Medality (formerly MRI Online)｜**讲者**：Marc Gosselin, MD
+* **视频时长**：`00:09:36` ｜ **发布日期**：`2022-09-21`
+* **教学定位**：临床阅片思维课 / 不对称心腔扩大鉴别
+* **核心内容**：教授如何从胸片“不对称心腔扩大”这一核心征象切入，结合肺血改变推导背后隐藏的瓣膜病或间隔缺损等获得性心脏病病因。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=MMWn7DrtQZ8)
+
+### 3. Chest X-Ray Interpretation (Final Part) | Pulmonary Edema Stages, Cardiac Chamber Enlargement
+* **发布机构**：STANDARD MEDICAL NOTES｜**讲者**：Rais Khan, MD
+* **视频时长**：`00:24:55` ｜ **发布日期**：`2025-12-08`
+* **教学定位**：肺水肿分期与房室扩大经典征象全梳理
+* **核心内容**：分阶段精讲心源性肺水肿 X 线演变（1 期肺血上移 Cephalization、2 期肺间质水肿与 Kerley A/B 线、3 期肺泡性水肿蝶翼征）及左房、右房、左室、右室扩大的典型 X 线征象。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=6yG3CQvpPCU)
+
+### 4. Inside Your Heart: Cardiac MRI, LGE Patterns, T1/T2 & Trials | Cardiology Ep. 17
+* **发布机构**：Ayman Battisha, MD
+* **视频时长**：`00:13:11` ｜ **发布日期**：`2026-12-15`
+* **教学定位**：CMR 组织特征与 LGE 强化模式鉴别总览
+* **核心内容**：高度浓缩总结 CMR 核心鉴别思维，重点涵盖 **LGE 强化模式图谱**（冠脉供血区心内膜下至透壁强化 = 缺血性；肌壁间 = DCM/结节病；心外膜下 = 心肌炎；弥漫心内膜下伴心肌置零困难 = 淀粉样变；室间隔插入点 = HCM），并结合 Kim 50% 透壁存活标准与 2018 Lake Louise 标准串联临床决策。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=QXTjPs9GVsY)
+
+### 5. Why CMR: Introduction into LGE
+* **发布机构**：Goethe CVI / Webinar Series（德国法兰克福心血管影像中心）
+* **视频时长**：`00:11:57` ｜ **发布日期**：`2015-04-08`
+* **教学定位**：LGE 机制与模式判读经典导论
+* **核心内容**：从病理生理与对比剂动力学机制讲起，直观阐释为何延迟钆强化能够精准区分心肌瘢痕、纤维化与存活心肌，为「模块 3 心肌病」建立扎实阅片思维基础。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=W2foZI9isQE)
+
+---
+
+## 本模块科学性审核与国际指南更新要点
+
+1. **冠状动脉节段划分标准统一（SCCT 18 节段模型）**：原中文教材中部分章节沿用传统 AHA 15/16 节段划分，现行国际心血管 CT 报告规范（**SCCT 2014/2022/2026 指南**及 **CAD-RADS 2.0**）统一推荐采用 **SCCT 18 节段模型**（新增右后侧支、高位/低位钝缘支及中间支第 17 节段明确编码），以确保 CCTA 报告的标准化与科研可比性。
+2. **“牛型弓 (Bovine Arch)”的解剖术语辨析**：临床与影像报告中常将“左颈总动脉起自头臂干或与头臂干共干”俗称为“牛型主动脉弓”，但从比较解剖学上牛的弓上分支为单根总干，二者并不等同。ACR 及主流血管影像文献建议在正式报告中直接采用**精确解剖描述**（如“左颈总动脉与头臂干共干起源”），括号内可酌情注明俗称以便临床沟通。
+3. **心室定量参考值与乳头肌处理原则（SCMR 2020/2025 共识）**：在 CMR 短轴电影计算左室容积 (LVEDV/LVESV) 与左室质量 (LVM) 时，将**乳头肌与肌小梁归入血池还是心肌**会显著影响绝对值与参考范围；科室必须固定单一分割标准并匹配对应的年龄/性别/体表面积 (BSA) 标化参考值。
+4. **先心病异构综合征 (Heterotaxy) 的心房位描述规范**：现代先心病形态学（Anderson 体系）强调通过**心耳形态**（宽基底三角形右心耳 vs 狭长指状左心耳）而非单纯依赖肝脾位置或肺叶分叶来判定心房位（右心房异构 vs 左心房异构），在 CT/MRI 断层阅片中应重点观察双侧心耳与心房形态。
+
 [返回总目录](../README.md)
