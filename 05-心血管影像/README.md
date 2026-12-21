@@ -1997,4 +1997,301 @@
    * **传统非 MR 条件安全型 (Legacy Non-Conditional) 系统**：在严格核查无断裂/废弃/心外膜电极、具备专人监护与程控团队的中心，行 **1.5T MRI 检查已成为国际指南推荐的常规可行方案**（MagnaSafe 等大型多中心注册研究证实安全）。
    * **持续高危禁忌预警**：存在**废弃电极 (Abandoned Leads)、断裂电极、心外膜电极**（高射频产热灼伤风险）或植入未满 6 周尚未内皮化固定的新电极（非紧急情况建议满 6 周后扫描），须严格个体化风险评估，不可常规直接扫描。
 5. **电极穿孔的 CT 评估要点与“光束硬化伪影”陷阱**：怀疑起搏电极穿孔（突发胸痛、心包积液、起搏阈值骤升或膈肌刺激）时，**心电门控胸部/心脏 CT** 是评估电极尖端与心肌外膜关系的首选无创检查；但须牢记高密度金属电极尖端易产生**星芒状线束硬化与晕状伪影 (Blooming Artifact)**，可能造成电极尖端看似“突出心肌外缘 1–2 mm”的假阳性穿孔表象，阅片时应结合**骨窗/宽窗、金属伪影抑制重建 (MAR)、是否伴心包积液及电生理参数**综合判断，切忌孤立下结论。
+
+# 模块 7：先天性心脏病（儿童与成人）
+> **Module 7: Congenital Heart Disease (Pediatric & Adult CHD)**
+
+本模块整合自《心血管影像诊断学（第2版）》《心血管放射诊断学》《牛津心血管 CT 成像（第2版）》《冠状动脉 CTA 病例精粹（第2版）》《CT 血管造影图谱（第2版）》《全身 CT 血管成像诊断学（第2版）》及《心脏影像病例点评 106 例》先心病相关章节，并参照 **RSNA、ARRS、SCMR、SCCT、2020 ESC ACHD 指南及 2025 ACC/AHA ACHD 指南**进行体系整合与术后随访标准更新。
+
+---
+
+## 模块目录导航 (Table of Contents)
+
+- [模块概览](#模块概览)
+- [7.1 左向右分流型先心病](#71-左向右分流型先心病)
+- [7.2 肺静脉异位引流与肺发育异常](#72-肺静脉异位引流与肺发育异常)
+- [7.3 主动脉弓与血管环畸形](#73-主动脉弓与血管环畸形)
+- [7.4 法洛四联症 (TOF) 与右室流出道畸形](#74-法洛四联症-tof-与右室流出道畸形)
+- [7.5 复杂紫绀型先心病与圆锥动脉干畸形](#75-复杂紫绀型先心病与圆锥动脉干畸形)
+- [7.6 先心病术后随访影像](#76-先心病术后随访影像)
+- [本模块科学性审核与国际指南更新要点](#本模块科学性审核与国际指南更新要点)
+
+---
+
+## 模块概览
+
+| 节次 | 专题名称 | 英文检索关键词 (SEO) | 适配视频数 |
+| :--- | :--- | :--- | :---: |
+| **7.1** | 左向右分流型先心病 | ASD, VSD, PDA, AVSD, Aortopulmonary Window, Qp/Qs, ACHD Cardiac CT, Pediatric Cardiac Radiology | 5 |
+| **7.2** | 肺静脉异位引流与肺发育异常 | TAPVR, PAPVR, Scimitar Syndrome, Sinus Venosus ASD, Cor Triatriatum, CT/MRI | 4 |
+| **7.3** | 主动脉弓与血管环畸形 | Coarctation of Aorta (CoA), Interrupted Aortic Arch (IAA), Double Aortic Arch, Vascular Ring, Kommerell Diverticulum | 5 |
+| **7.4** | 法洛四联症 (TOF) 与右室流出道畸形 | Tetralogy of Fallot (TOF), Pulmonary Atresia, MAPCA, Proximal Interruption of PA, Pulmonary Artery Sling | 4 |
+| **7.5** | 复杂紫绀型先心病与圆锥动脉干畸形 | d-TGA, ccTGA (L-TGA), Truncus Arteriosus, DORV, Ebstein Anomaly, HLHS, Heterotaxy Syndrome | 5 |
+| **7.6** | 先心病术后随访影像 | Repaired TOF CMR, Pulmonary Regurgitation, Fontan Circulation, FALD, Glenn Shunt, Arterial Switch (Lecompte) | 5 |
+
+---
+
+## 7.1 左向右分流型先心病
+> **Left-to-Right Shunt Lesions & Pediatric/Adult CHD CT/MRI Overview**
+>
+> **覆盖核心内容**：房间隔缺损（ASD：继发孔型、原发孔型、静脉窦型常伴 PAPVR、无顶冠状静脉窦）、室间隔缺损 (VSD)、动脉导管未闭 (PDA)、房室间隔缺损/心内膜垫缺损 (AVSD)、主-肺动脉窗、艾森门格综合征 (Eisenmenger Syndrome) 影像表现，以及儿童与成人先心病低剂量心脏 CT 扫描规范和 CMR 分流比 ($Q_p/Q_s$) 定量。
+
+### 1. Pediatric Cardiac Radiology Lecture
+* **发布机构**：RSNA Case Collection（北美放射学会官方频道）｜**讲者**：Mary Wyers, MD
+* **视频时长**：`00:58:20` ｜ **发布日期**：`2021-08-23`
+* **教学定位**：RSNA 官方儿科心脏放射学系统主课（全模块导学）
+* **核心内容**：由儿科放射学专家系统讲解儿童先天性心脏病胸片与断层 CT/MRI 核心阅片思路，覆盖左向右分流（ASD、VSD、PDA、AVSD）及常见紫绀型先心病的肺血变化与心影特征。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=s7T53I7ijsA)
+
+### 2. Performing Cardiac CT in Adult Congenital Heart Disease
+* **发布机构**：RWJMS: Division of Cardiovascular Disease（罗格斯大学医学院）
+* **视频时长**：`01:08:44` ｜ **发布日期**：`2025-04-29`
+* **教学定位**：ACHD 心脏 CT 适应证、低剂量策略与扫描实操长课
+* **核心内容**：全面阐述成人先心病行心脏 CT 的适用性标准、辐射剂量优化原则（应对多次随访累积剂量）、多期对比剂注射技巧及分流/复杂畸形最佳扫描实践。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=8K0vtf4HgRg)
+
+### 3. Role of Cardiac CT in ACHD - A Case Based Session
+* **发布机构**：MonteHeart Lectures
+* **视频时长**：`00:53:03` ｜ **发布日期**：`2023-09-16`
+* **教学定位**：病例导向 ACHD 心脏 CT 实战解析
+* **核心内容**：通过系列成人先心病真实病例，展示心脏 CT 在隐匿性分流（如静脉窦型 ASD、PDA、无顶冠状静脉窦）、冠脉伴发异常及术前解剖规划中的独特优势。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=gQuva1hPpoY)
+
+### 4. Part III - Congenital Heart Disease Imaging: X-ray, CT & Key Radiological Signs
+* **发布机构**：Fundamentals of Imaging
+* **视频时长**：`00:16:47` ｜ **发布日期**：`2026-02-21`
+* **教学定位**：先心病经典 X 线与 CT 征象速览（住院医师备考级）
+* **核心内容**：系统对照胸片与 CT 经典先心病征象，涵盖 ASD/VSD/PDA 肺多血与艾森门格综合征、雪人征 (Snowman Sign)、靴形心 (Boot-Shaped Heart)、蛋卧征 (Egg-on-a-String)、弯刀征及箱形心。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=BzsL7mD0kpA)
+
+### 5. Congenital Heart Malformations Made Easy (8 Main Types)
+* **发布机构**：Rhesus Medicine
+* **视频时长**：`00:19:28` ｜ **发布日期**：`2023-10-09`
+* **教学定位**：八大核心先心病病理生理与血流动力学图解
+* **核心内容**：以清晰血流动力学图示串联 VSD、ASD、PDA、艾森门格转化及主要右向左分流畸形，助力快速建立影像所见与血流改变的因果映射。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=Zrxiy0fIjFw)
+
+> **关联教学视频提示**：关于先天性心脏病**序列节段分析法 (Segmental Approach)**，请优先复习「模块 1.4 — *Segmental Analysis of Congenital Heart Disease*（Prof. Robert H. Anderson）」；关于 CMR 相位对比法精确测算分流比 **$Q_p/Q_s$**，请同步复习「模块 0.5」与「模块 1.1」。
+
+---
+
+## 7.2 肺静脉异位引流与肺发育异常
+> **Anomalous Pulmonary Venous Return (TAPVR / PAPVR), Scimitar Syndrome & Cor Triatriatum**
+>
+> **覆盖核心内容**：**完全型肺静脉异位引流 (TAPVR)** 四型（心上型“雪人征”、心内型、心下型易梗阻、混合型）；**部分型肺静脉异位引流 (PAPVR)**（右上肺静脉汇入上腔静脉伴上腔静脉窦型 ASD、左上肺静脉经垂直静脉汇入左无名静脉）；**弯刀综合征 (Scimitar Syndrome)**（右下肺静脉异位汇入下腔静脉 + 右肺发育不良 + 体动脉异常供血）；三房心 (Cor Triatriatum)。
+
+### 1. Adult Congenital Heart Disease: Anomalous Pulmonary Veins
+* **发布机构**：Mayo Clinic（梅奥诊所）｜**讲者**：Naser Ammash, MD
+* **视频时长**：`00:10:26` ｜ **发布日期**：`2017-10-02`
+* **教学定位**：成人 PAPVR 多模态检出与临床管理精讲
+* **核心内容**：系统讲解孤立性或合并 ASD 的部分型肺静脉异位引流临床线索（如不明原因右心扩大）、CT/CMR 精准解剖定位及外科修补指征。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=mdArrNyAPoE)
+
+### 2. Total and Partial Anomalous Pulmonary Venous Connection
+* **发布机构**：Paediatric Lectures for Students & Junior Doctors
+* **视频时长**：`00:21:51` ｜ **发布日期**：`2015-09-11`
+* **教学定位**：TAPVR、PAPVR、弯刀综合征与静脉窦型缺损全谱系课
+* **核心内容**：一站式梳理 TAPVC 四大解剖分型、肺静脉回流梗阻急诊机制、PAPVC 与静脉窦型 ASD 伴发关系以及弯刀综合征典型影像学特征。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=Ml3VS1LJhLg)
+
+### 3. Scimitar Syndrome with Horseshoe Lung: Key Imaging Clues
+* **发布机构**：ARRS（美国伦琴射线学会官方频道）｜**讲者**：Abbey J. Winant, MD, MFA（波士顿儿童医院放射科）
+* **视频时长**：`00:01:07` ｜ **发布日期**：`2025-12-04`
+* **教学定位**：ARRS 官方儿科胸心血管 CTA 征象微课
+* **核心内容**：精炼提炼弯刀综合征合并马蹄肺在 CTA 上的关键诊断线索（右肺发育不良、异位引流静脉汇入下腔静脉、右肺动脉细小及体动脉异常供血分支）。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=qGMEea1CNbs)
+
+### 4. CTBUZZ2023 - A Case Report on Partial Anomalous Pulmonary Venous Drainage
+* **发布机构**：Indian Radiologist｜**讲者**：Smriti Khasa, MD
+* **视频时长**：`00:10:57` ｜ **发布日期**：`2023-09-05`
+* **教学定位**：PAPVR 增强 CT 实战病例精析
+* **核心内容**：结合实际 CT 断层与三维重建图像，逐步展示部分型肺静脉异位引流的追踪方法与报告书写要点（注意与永存左上腔静脉相鉴别）。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=AaMIwM3U2M0)
+
+> **本节缺口说明**：针对**三房心 (Cor Triatriatum Sinister/Dexter)** 的独立放射科 CT/CMR 专题长课目前**暂缺适配教学视频**；断层阅片核心要点在于识别左心房内纤维肌性隔膜将左房分为后上方“副房”（接受肺静脉回流）与前下方“真房”（连接左心耳与二尖瓣），藉此可与二尖瓣上环相鉴别。
+
+---
+
+## 7.3 主动脉弓与血管环畸形
+> **Aortic Arch Anomalies, Coarctation of the Aorta (CoA) & Vascular Rings**
+>
+> **覆盖核心内容**：**主动脉缩窄 (CoA)**（X 线“3 字征”与肋骨下缘切迹、CTA/MRA 缩窄段测量、侧支循环评估与 CMR 降主动脉血流定量、伴发二叶主动脉瓣与颅内动脉瘤筛查）；**主动脉弓离断 (IAA，A/B/C 三型)**；**完全性血管环**（双主动脉弓、右位主动脉弓伴迷走左锁骨下动脉及 Kommerell 憩室与左侧动脉韧带）；不完全性压迫（左位主动脉弓伴迷走右锁骨下动脉、无名动脉压迫综合征）及永存第 5 主动脉弓。
+
+### 1. Coarctation of the Aorta - Imaging and Management
+* **发布机构**：Mayo Clinic（梅奥诊所）
+* **视频时长**：`00:33:30` ｜ **发布日期**：`2022-02-25`
+* **教学定位**：主动脉缩窄全年龄段影像与管理核心长课
+* **核心内容**：全面讲授婴幼儿至成人期 CoA 的多模态影像特征（超声、CTA、CMR 侧支血流评估）、伴发畸形排查、介入支架/外科修补决策及术后再缩窄与假性动脉瘤终身随访。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=zW98POwAFmY)
+
+### 2. 20. Localized Blood Flow: Rings and Slings
+* **发布机构**：Dr. Maldjian's Cardiothoracic Radiology Lectures（罗格斯新泽西医学院心胸放射学系列）
+* **视频时长**：`00:42:21` ｜ **发布日期**：`2025-05-03`
+* **教学定位**：放射科心胸血管环与吊带系统主课（必看）
+* **核心内容**：由资深心胸放射学教授系统讲授迷走锁骨下动脉、右位主动脉弓各亚型、无名动脉压迫综合征、**肺动脉近段中断**与**左肺动脉吊带**在胸片及 CT 上的精准鉴别。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=7gqoaU0Fyhs)
+
+### 3. Aortic Arch Anomalies
+* **发布机构**：APCIS（亚太先心病影像学会学术年会）｜**讲者**：Duminda Samarasinghe, MD
+* **视频时长**：`00:31:28` ｜ **发布日期**：`2017-08-02`
+* **教学定位**：主动脉弓发育胚胎学（Edwards 双弓理论）与全谱系畸形精讲
+* **核心内容**：基于 Edwards 假设双主动脉弓模型，清晰推演双主动脉弓、右位主动脉弓、主动脉缩窄与主动脉弓离断 (IAA) 的解剖形成规律与影像读片逻辑。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=Nirvs_G4lVs)
+
+### 4. Abnormal Aortic Arch Branching
+* **发布机构**：Hatem Hosny（阿斯旺心脏中心教学系列）｜**讲者**：Soha Romeih, MD, PhD（知名先心病 CMR/CT 影像专家）
+* **视频时长**：`00:11:19` ｜ **发布日期**：`2020-06-21`
+* **教学定位**：先心病 CT/MRI 专家精讲 / 主动脉弓分支异常
+* **核心内容**：结合高清断层与三维血管重建，简明梳理各类主动脉弓位置与弓上分支起源异常的规范化报告描述。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=hPVRd34jOvU)
+
+### 5. Vascular Rings 3: Right Arch with Mirror Image and Right Arch with Aberrant Left Subclavian
+* **发布机构**：Pediatric Cardiology
+* **视频时长**：`00:05:39` ｜ **发布日期**：`2020-12-03`
+* **教学定位**：右位主动脉弓两大核心亚型对照微课
+* **核心内容**：精准对比**右位主动脉弓伴镜像分支**（高度合并法洛四联症/永存动脉干等紫绀型先心病，极少形成血管环）与**右位主动脉弓伴迷走左锁骨下动脉及 Kommerell 憩室**（常形成完全性血管环压迫气管食管）。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=q2H4bG0ZmWo)
+
+> **本节缺口说明**：针对极为罕见的**永存第 5 主动脉弓 (Persistent Fifth Aortic Arch)** 的独立免费教学视频目前**暂缺适配教学视频**；阅片中遇主动脉弓下方平行双腔通道（“双筒主动脉弓”）连接升/降主动脉或肺动脉时应警惕该变异。
+
+---
+
+## 7.4 法洛四联症 (TOF) 与右室流出道畸形
+> **Tetralogy of Fallot (TOF), Pulmonary Atresia with MAPCAs & RVOT Anomalies**
+>
+> **覆盖核心内容**：**法洛四联症 (TOF)** 四大畸形（室间隔缺损、主动脉骑跨、右室流出道梗阻/肺动脉狭窄、右室肥厚）术前 CTA 评估（主/左右肺动脉发育 McGoon 比值与 Nakata 指数、**关键冠脉解剖变异如前降支起自右冠跨越右室流出道**、右位主动脉弓伴发率）；**肺动脉闭锁伴室间隔缺损及体-肺侧支动脉 (PA-VSD-MAPCAs)**；**肺动脉近段中断**；**左肺动脉吊带 (Pulmonary Artery Sling)**（绕行气管后方、食管前方压迫气道，常合并气管软骨环狭窄）。
+
+### 1. Cardiac Conversations: Treating MAPCAs with Unifocalization
+* **发布机构**：Boston Children's Hospital（波士顿儿童医院心脏中心）
+* **视频时长**：`00:44:54` ｜ **发布日期**：`2025-11-24`
+* **教学定位**：国际顶级儿科心脏中心专题 / TOF 伴肺动脉闭锁与 MAPCAs
+* **核心内容**：详述法洛四联症伴肺动脉闭锁及大型主-肺动脉侧支血管 (MAPCAs) 的病理生理、CTA/导管造影精准绘制双侧肺段供血图谱（单一供血 vs 双重供血）以及肺动脉单源化 (Unifocalization) 术前规划要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=Lj6NRJwbHM8)
+
+### 2. Care of Patients with Repaired/Unrepaired Tetralogy of Fallot
+* **发布机构**：Egyptian Society Of Cardiology｜**讲者**：Soha Romeih, MD, PhD
+* **视频时长**：`00:35:12` ｜ **发布日期**：`2020-10-26`
+* **教学定位**：先心病影像专家系统课 / 术前与术后法洛四联症全景
+* **核心内容**：全面覆盖未修补与根治术后法洛四联症的形态解剖、多模态影像（超声、CT、CMR）评估重点及长期右心功能管理策略。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=UGlQiwo9zck)
+
+### 3. Vascular Rings 4: Left Arch with Aberrant Right Subclavian and LPA Sling
+* **发布机构**：Pediatric Cardiology
+* **视频时长**：`00:05:26` ｜ **发布日期**：`2020-12-03`
+* **教学定位**：左肺动脉吊带 (LPA Sling) 解剖路径精析
+* **核心内容**：清晰对比左位主动脉弓伴迷走右锁骨下动脉（走形于食管后方）与**左肺动脉吊带**（异位起自右肺动脉后壁并穿行于气管与食管之间，形成特征性气管后压迹与食管前压迹）的解剖鉴别。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=J4mwno05JT8)
+
+### 4. STR Cardiothoracic Case Webinar (Uncorrected TOF with Pulmonary Atresia & MAPCAs)
+* **发布机构**：Society of Thoracic Radiology (STR) / Jeffrey Kanne, MD
+* **视频时长**：`00:59:12` ｜ **发布日期**：`2021-02-20`
+* **教学定位**：STR 学会病例精读（请直接定位至 `32:52–38:55` 观看成人未纠治 TOF-PA-MAPCA 病例）
+* **核心内容**：通过一例成人未纠治法洛四联症伴肺动脉闭锁及粗大 MAPCAs 真实病例，演示高分辨胸部增强 CT 上肺动脉发育不良及纵隔迂曲侧支血管的典型辨识要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=_rErm2VTOs8)
+
+> **关联教学视频提示**：**肺动脉近段中断 (Proximal Interruption of Pulmonary Artery)** 及左肺动脉吊带的深度放射科 CT 教学亦完整包含于 `7.3` 视频 2（*Localized Blood Flow: Rings and Slings*）。
+
+---
+
+## 7.5 复杂紫绀型先心病与圆锥动脉干畸形
+> **Complex Cyanotic CHD & Conotruncal Anomalies**
+>
+> **覆盖核心内容**：**完全型大动脉转位 (d-TGA)**（房室一致、心室大动脉不一致；胸片“蛋卧征”）与**先天性矫正型大动脉转位 (ccTGA / L-TGA)**（双重不一致，形态右心室承担体循环、易并发三尖瓣反流与完全性房室传导阻滞）；**永存动脉干 (Truncus Arteriosus)**；**右室双出口 (DORV)**；**Ebstein 畸形**（三尖瓣隔瓣/后瓣显著下移 > 8 mm/m² 致右室房化）；**左心发育不良综合征 (HLHS)** 与功能性单心室；**内脏异位/异构综合征 (Heterotaxy / Isomerism)**（右心房异构/无脾 vs 左心房异构/多脾）。
+
+### 1. Congenital Heart Disease II – Imaging of Complex Congenital Lesions
+* **发布机构**：Houston Methodist DeBakey CV Education｜**讲者**：Valeria Duarte, MD（成人先心病中心专家）
+* **视频时长**：`00:45:56` ｜ **发布日期**：`2020-04-07`
+* **教学定位**：复杂先心病多模态影像系统核心长课
+* **核心内容**：系统讲解复杂紫绀型与圆锥动脉干先心病（含大动脉转位、单心室、复杂间隔与流出道畸形）的超声、CT 与 CMR 综合阅片框架。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=eYSIjcPXU6I)
+
+### 2. Transposition of the Great Arteries: D-TGA, L-TGA
+* **发布机构**：Houston Methodist DeBakey CV Education｜**讲者**：Thomas Young, MD
+* **视频时长**：`00:17:15` ｜ **发布日期**：`2019-01-07`
+* **教学定位**：d-TGA 与 ccTGA (L-TGA) 权威对比专讲
+* **核心内容**：清晰对比完全型大动脉转位 (d-TGA)（含心房调转 Mustard/Senning 与大动脉调转术 Arterial Switch 演变）与先天性矫正型大动脉转位 (L-TGA) 的解剖连接、体循环右室衰竭及影像随访重点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=DouSN-_CbTo)
+
+### 3. Ebstein's Anomaly
+* **发布机构**：Houston Methodist DeBakey CV Education｜**讲者**：Ari Cedars, MD
+* **视频时长**：`00:15:49` ｜ **发布日期**：`2019-01-07`
+* **教学定位**：Ebstein 畸形解剖、功能右室定量与手术评估专讲
+* **核心内容**：详述 Ebstein 畸形三尖瓣下移机制、房化右室与功能性右室 (fRV) 划分、CMR 右室容积定量优势、合并 ASD/WPW 预激综合征及锥形重建术 (Cone Reconstruction) 指征。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=eBnuIjnG5Mc)
+
+### 4. Heterotaxy / Isomerism
+* **发布机构**：Congenital Heart Academy｜**讲者**：Prof. Meryl Cohen（费城儿童医院 CHOP 心脏影像权威）
+* **视频时长**：`00:57:36` ｜ **发布日期**：`2020-10-26`
+* **教学定位**：国际顶级专家大师课 / 内脏异位与心房异构综合征
+* **核心内容**：深度解析右心房异构（常伴无脾、双侧三叶肺、TAPVR、完全型 AVSD 与肺动脉闭锁）与左心房异构（常伴多脾、双侧二叶肺、**下腔静脉中断伴奇静脉延续**及心动过缓）的胸腹多器官系统影像谱。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=mMWSb2txptw)
+
+### 5. Chapter 24 of 24: Heterotaxy Syndromes - Asplenia and Polysplenia
+* **发布机构**：Dr. Sivakumar Cardiac Academy
+* **视频时长**：`00:20:24` ｜ **发布日期**：`2019-03-17`
+* **教学定位**：无脾与多脾综合征解剖-影像特征速查课
+* **核心内容**：结构化对比右异构与左异构综合征的支气管树分叉、心耳形态、体肺静脉回流异常及腹部脏器排列特征。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=z3dsp7k_2rM)
+
+> **本节缺口说明**：针对**永存动脉干 (Truncus Arteriosus)**、**右室双出口 (DORV)** 及**左心发育不良综合征 (HLHS)** 的纯成人/儿童断层 CT/CMR 独立长课目前**暂缺适配教学视频**，已由本节视频 1 及 `7.1` RSNA 儿科心脏放射学长课综合覆盖；HLHS 三期姑息手术（Norwood → Glenn → Fontan）解剖路径请衔接下一节 `7.6` 联合学习。
+
+---
+
+## 7.6 先心病术后随访影像
+> **Postoperative Congenital Heart Disease Surveillance Imaging**
+>
+> **覆盖核心内容**：**法洛四联症根治术后**（慢性肺动脉反流 PR、CMR 定量右室容积确定肺动脉瓣置换 PVR 时机、右室流出道室壁瘤与外周肺动脉狭窄）；**体-肺分流术**（改良 Blalock-Taussig-Thomas 分流血栓与狭窄）；**双向 Glenn 与 Fontan 术后**（腔-肺连接通路狭窄/血栓、CT 延迟静脉期规避“假性血栓”伪影、体-肺侧支与静脉-静脉侧支、**Fontan 相关肝病 FALD** 终身监测）；**大动脉调转术 (Arterial Switch / Lecompte 术)** 术后肺动脉分支受压狭窄、新主动脉根部扩张及移植冠脉开口狭窄。
+
+### 1. Cardiac MRI (CMR) Role in Assessment of Post Operative Congenital Heart Disease (CHD) - A Primer
+* **发布机构**：Dr Vimal Raj（资深心血管放射学专家）
+* **视频时长**：`00:16:40` ｜ **发布日期**：`2021-11-20`
+* **教学定位**：放射科先心病术后 CMR 与 CT 优选核心导论
+* **核心内容**：系统总结术后先心病（重点涵盖法洛四联症术后与 Fontan 术后）为何首选 CMR 进行无辐射终身随访、关键测量参数清单及何时需联合心脏 CT 补充评估。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=tPGKGhn7moc)
+
+### 2. Inside Your Heart: Adult Congenital Heart Disease, ToF, Fontan & 2025 ACHD | Cardiology Ep. 87
+* **发布机构**：Ayman Battisha, MD
+* **视频时长**：`00:14:49` ｜ **发布日期**：`2026-12-18`
+* **教学定位**：2025 ACC/AHA ACHD 指南高密度更新（TOF 换瓣阈值与 Fontan 肝病监测）
+* **核心内容**：精准同步 **2025 ACC/AHA ACHD 最新指南**核心变革：法洛四联症术后无症状重度 PR 换瓣阈值进一步聚焦 **CMR 右室收缩末期容积指数 `RVESVi > 80 mL/m²`**（及 `RVEDVi ≥ 160 mL/m²`）、Fontan 术后强制年度 **FALD（Fontan 相关肝病）影像监测**，以及 BT 分流、Mustard/Senning 与 Arterial Switch 术后要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=sc5kgWeoqAc)
+
+### 3. The Role of MRI and CT Imaging (Fontan Survivor Symposium)
+* **发布机构**：UCLA Health（加州大学洛杉矶分校 Ahmanson 成人先心病中心）｜**讲者**：Ashley Prosper, MD（UCLA 心胸放射科专家）
+* **视频时长**：`00:15:47` ｜ **发布日期**：`2020-02-06`
+* **教学定位**：UCLA 放射科专家专讲 / Fontan 术后心-肝联合 CT/MRI 评估
+* **核心内容**：从放射科实操出发，深度剖析 Fontan 术后腔-肺管道通畅性、侧支循环评估、**Fontan 静脉血流混匀伪影避坑**，以及心-肝一站式 MRI 监测 Fontan 相关肝纤维化/肝硬化与富血供再生结节（鉴别肝细胞癌 HCC）的临床规范。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=RybJj5A5Iy8)
+
+### 4. Pulmonary Incompetence Dilemma
+* **发布机构**：Hatem Hosny｜**讲者**：Soha Romeih, MD, PhD
+* **视频时长**：`00:11:11` ｜ **发布日期**：`2020-06-06`
+* **教学定位**：法洛四联症术后肺动脉反流 CMR 定量与换瓣时机精讲
+* **核心内容**：专题剖析 TOF 根治术后长期重度肺动脉反流导致右室不可逆重构的临界点，阐述 CMR 相位对比反流分数、右室容积 (RVEDVi/RVESVi) 及心肌纤维化在精准把握外科/经导管肺动脉瓣置换 (TPVR) 时机中的决定性作用。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=8kb3F8JtFT4)
+
+### 5. Medical Animation: Fontan Operation
+* **发布机构**：Cincinnati Children's（辛辛那提儿童医院心脏研究所）
+* **视频时长**：`00:02:40` ｜ **发布日期**：`2018-07-11`
+* **教学定位**：Glenn 与 Fontan 术后解剖构型三维可视化速览
+* **核心内容**：高质量三维医学动画直观演示双向 Glenn（上腔静脉-肺动脉吻合）及心外管道/开窗 Fontan（下腔静脉-肺动脉吻合）的血流改道机制，帮助放射科医师迅速建立术后复杂断层解剖空间感。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=hIpvCUwml3c)
+
+> **本节缺口说明**：专门针对**大动脉调转术 (Arterial Switch Operation / Lecompte 术)** 术后冠状动脉再植开口狭窄及肺动脉分支受压的纯放射科 CT/CMR 独立长课目前**暂缺适配教学视频**，核心阅片要点已提炼于下方「科学性审核」。
+
+---
+
+## 本模块科学性审核与国际指南更新要点
+
+1. **法洛四联症 (TOF) 根治术后肺动脉瓣置换 (PVR) 的 CMR 定量核心阈值（2020 ESC & 2025 ACC/AHA ACHD 指南）**：
+   * CMR 是评估 TOF 术后右心室容积、射血分数及肺动脉反流分数 (PRF) 的绝对金标准。
+   * 对于**无症状**重度肺动脉反流患者，现行国际指南推荐的肺动脉瓣置换（外科或经导管 TPVR）关键 CMR 阈值聚焦于进行性右室扩大与功能减退：**`RVEDVi ≥ 160 mL/m²` 或 `RVESVi ≥ 80 mL/m²`**（2025 指南进一步强调 `RVESVi` 对预测术后右室容积能否恢复正常的更高价值），以及 RVEF 下降、中重度三尖瓣反流或 QRS ≥ 180 ms。
+2. **Fontan 术后 CTA 的致命阅片陷阱——“假性血栓 (Pseudothrombus)”与双期扫描规范**：
+   * 由于 Fontan 循环缺乏右室泵血，来自上腔静脉（经上肢注射高浓度对比剂）与来自下腔静脉（未强化的回流静脉血）的血流在心外管道或侧隧道内分层缓流、混匀极慢。**常规单一动脉期 CTPA 极易在 Fontan 管道或肺动脉内造成类似大面积肺栓塞/管道血栓的充盈缺损假象**。
+   * **国际标准操作规范**：对 Fontan 患者行胸部/心脏 CTA 时，应采用**双部位同步注射**（上肢 + 下肢静脉）或**单上肢注射加扫 60–90 秒延迟静脉期**，确保腔-肺管道均匀强化后方可确诊或排除真实血栓。
+   * 同时，依据 2025 ACHD 指南，Fontan 术后患者须终身监测 **Fontan 相关肝病 (FALD)**（淤血性肝纤维化、肝硬化及肝细胞癌风险），胸部/心脏 CT/MRI 扫描下界应留心观察肝脏形态及局灶性富血供结节。
+3. **大动脉调转术 (Arterial Switch / Lecompte 术) 术后 CTA 三大必查项**：
+   * 在 d-TGA 术后成人随访中，因行 **Lecompte 术式**将肺动脉分叉前置骑跨于升主动脉前方，心脏 CTA 必须逐一核查：① **左右肺动脉分支受压牵拉狭窄**；② **新主动脉根部 (Neo-aortic Root) 进行性扩张**及新主动脉瓣反流；③ **再植冠状动脉开口扭曲、受压或狭窄**（即使无症状亦可致猝死，心脏 CTA 是首选无创筛查工具）。
+4. **传统术语规范提醒（BT 分流 → BTT 分流）**：国际心血管与先心病学会现已普遍将原“Blalock-Taussig (BT) 分流术”规范更名为 **Blalock-Taussig-Thomas (BTT) 分流术**，以表彰做出奠基性贡献的外科先驱 Vivien Thomas。
+5. **主动脉缩窄 (CoA) 的 CMR 血流定量与颅内动脉瘤筛查**：评估 CoA 血流动力学严重程度时，除测量最窄处内径外，**CMR 二维相位对比血流定量**若显示**膈肌水平降主动脉血流量显著大于缩窄远端近段降主动脉血流量**，直接证实存在显著的肋间/胸廓内动脉侧支循环代偿（提示血流动力学重度缩窄）。此外，成人 CoA 合并二叶主动脉瓣比例高达 50%–75%，且颅内动脉瘤患病率约 10%，指南建议成人 CoA 至少完成一次脑血管 MRA/CTA 筛查。
 [返回总目录](../README.md)
