@@ -2294,4 +2294,277 @@
    * 在 d-TGA 术后成人随访中，因行 **Lecompte 术式**将肺动脉分叉前置骑跨于升主动脉前方，心脏 CTA 必须逐一核查：① **左右肺动脉分支受压牵拉狭窄**；② **新主动脉根部 (Neo-aortic Root) 进行性扩张**及新主动脉瓣反流；③ **再植冠状动脉开口扭曲、受压或狭窄**（即使无症状亦可致猝死，心脏 CTA 是首选无创筛查工具）。
 4. **传统术语规范提醒（BT 分流 → BTT 分流）**：国际心血管与先心病学会现已普遍将原“Blalock-Taussig (BT) 分流术”规范更名为 **Blalock-Taussig-Thomas (BTT) 分流术**，以表彰做出奠基性贡献的外科先驱 Vivien Thomas。
 5. **主动脉缩窄 (CoA) 的 CMR 血流定量与颅内动脉瘤筛查**：评估 CoA 血流动力学严重程度时，除测量最窄处内径外，**CMR 二维相位对比血流定量**若显示**膈肌水平降主动脉血流量显著大于缩窄远端近段降主动脉血流量**，直接证实存在显著的肋间/胸廓内动脉侧支循环代偿（提示血流动力学重度缩窄）。此外，成人 CoA 合并二叶主动脉瓣比例高达 50%–75%，且颅内动脉瘤患病率约 10%，指南建议成人 CoA 至少完成一次脑血管 MRA/CTA 筛查。
+# 模块 8：主动脉疾病（胸主动脉与腹主动脉）
+> **Module 8: Aortic Diseases (Thoracic & Abdominal Aorta)**
+
+本模块整合自《心血管影像诊断学（第2版）》《心血管放射诊断学》《牛津心血管 CT 成像（第2版）》《CT 血管造影图谱（第2版）》《全身 CT 血管成像诊断学（第2版）》《心脏影像病例点评 106 例》及《血管与介入影像病例点评 171 例》主动脉相关章节，并参照 **ACR、ARRS、STR、NASCI、2022 ACC/AHA 主动脉疾病指南及 2024 ESC 主动脉指南**进行体系整合与标准更新。
+
+---
+
+## 模块目录导航 (Table of Contents)
+
+- [模块概览](#模块概览)
+- [8.1 急性主动脉综合征 (AAS)](#81-急性主动脉综合征-aas)
+- [8.2 胸主动脉瘤与腹主动脉瘤 (TAA/AAA)](#82-胸主动脉瘤与腹主动脉瘤-taaaaa)
+- [8.3 遗传性结缔组织病与主动脉炎](#83-遗传性结缔组织病与主动脉炎)
+- [8.4 创伤性主动脉损伤 (BTAI) 与主动脉闭塞性病变](#84-创伤性主动脉损伤-btai-与主动脉闭塞性病变)
+- [8.5 主动脉腔内修复术 (TEVAR/EVAR) 与外科术后评估](#85-主动脉腔内修复术-tevarevar-与外科术后评估)
+- [本模块科学性审核与国际指南更新要点](#本模块科学性审核与国际指南更新要点)
+
+---
+
+## 模块概览
+
+| 节次 | 专题名称 | 英文检索关键词 (SEO) | 适配视频数 |
+| :--- | :--- | :--- | :---: |
+| **8.1** | 急性主动脉综合征 (AAS) | Acute Aortic Syndrome, Aortic Dissection, IMH, PAU, True vs False Lumen, Malperfusion | 6 |
+| **8.2** | 胸主动脉瘤与腹主动脉瘤 (TAA/AAA) | Thoracic & Abdominal Aortic Aneurysm, Impending Rupture, Mycotic Aneurysm, Aortoenteric Fistula | 5 |
+| **8.3** | 遗传性结缔组织病与主动脉炎 | Marfan Syndrome, Loeys-Dietz Syndrome, Takayasu Arteritis, Giant Cell Arteritis, Aortitis PET/CT | 5 |
+| **8.4** | 创伤性主动脉损伤 (BTAI) 与主动脉闭塞性病变 | Blunt Traumatic Aortic Injury (BTAI), Isthmus Pseudoaneurysm, Leriche Syndrome, Collaterals | 5 |
+| **8.5** | 主动脉腔内修复术 (TEVAR/EVAR) 与外科术后评估 | TEVAR, EVAR, Endoleak Types I–V, Stent Graft Infection, Post-Repair CT Surveillance | 5 |
+
+---
+
+## 8.1 急性主动脉综合征 (AAS)
+> **Acute Aortic Syndromes: Dissection (AD), Intramural Hematoma (IMH) & Penetrating Atherosclerotic Ulcer (PAU)**
+>
+> **覆盖核心内容**：主动脉夹层（Stanford A/B 型及“非 A 非 B 型”、真假腔鉴别——鸟嘴征 Beak Sign、蜘蛛网征 Cobweb Sign、真腔偏小与内膜钙化内移）、**分支血管静态/动态受累与终末器官灌注不良 (Malperfusion)**、主动脉壁间血肿 (IMH，平扫高密度新月形增厚)、穿透性动脉粥样硬化性溃疡 (PAU) 及夹层假象（升主动脉搏动伪影）排除。
+
+### 1. Acute Aortic Syndromes
+* **发布机构**：ARRS（美国伦琴射线学会官方频道）｜**讲者**：Christopher Lee, MD
+* **视频时长**：`00:21:26` ｜ **发布日期**：`2021-09-07`
+* **教学定位**：ARRS 急诊放射学官方核心主课
+* **核心内容**：系统覆盖值班急诊常见急性主动脉综合征（经典夹层、IMH、PAU）的 CTA 诊断规范、高危并发症预警及常见阅片误诊陷阱。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=cIQdzUgU79o)
+
+### 2. MultiModality Imaging of Acute Aortic Syndromes
+* **发布机构**：NASCI Education（北美心血管影像学会官方频道）
+* **视频时长**：`00:20:23` ｜ **发布日期**：`2016-02-13`
+* **教学定位**：学会官方多模态精讲（胸片、超声、CT、MRI）
+* **核心内容**：按临床急诊阅片顺序详述胸片提示征象、CT 平扫识别 IMH、PAU 与经典夹层，以及结构化报告必查项（升主动脉受累、真假腔判定、分支受累、器官缺血、主动脉瓣反流及心包/胸腔积血）。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=1pnFF8O7s4I)
+
+### 3. CT Evaluation of Aortic Dissection and Intramural Hematoma
+* **发布机构**：RadQuiz｜**讲者**：Naveed Ahmad, MD
+* **视频时长**：`00:30:40` ｜ **发布日期**：`2021-05-04`
+* **教学定位**：主动脉夹层与壁间血肿 CT 深度实战课
+* **核心内容**：结合大量断层病例系统演练急性主动脉夹层与 IMH 的 CT 扫描方案设计、鉴别诊断要点及并发症追踪。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=tJV9DbKXfw8)
+
+### 4. CT Findings of Aortic Dissection Branch Vessel Obstruction
+* **发布机构**：Michigan Medicine（密歇根大学医学院放射科 Radiology Vault 系列）｜**讲者**：Bill Sherk, MD（介入放射学专家）
+* **视频时长**：`00:06:16` ｜ **发布日期**：`2023-10-05`
+* **教学定位**：顶级教学医院微课 / 动态与静态分支血管梗阻（灌注不良）
+* **核心内容**：精准剖析主动脉夹层引发内脏及下肢终末器官缺血的两大机制——**动态梗阻 (Dynamic Obstruction)** 与**静态梗阻 (Static Obstruction)** 在 CTA 上的识别特征与介入处理意义。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=ldkNDx8pe4w)
+
+### 5. True vs False Lumen of Aortic Dissection
+* **发布机构**：Shades of Radiology
+* **视频时长**：`00:05:43` ｜ **发布日期**：`2020-04-23`
+* **教学定位**：真假腔核心鉴别征象图解速记
+* **核心内容**：以清晰示意图与 CT 对照，直观讲透真假腔判别的全部经典征象（连续性追踪、鸟嘴征、蜘蛛网征、横截面积比例及对比剂强化时相差异）。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=ouGvIMKN8G8)
+
+### 6. Penetrating Atherosclerotic Ulcer
+* **发布机构**：Radiology Snippets
+* **视频时长**：`00:01:09` ｜ **发布日期**：`2019-10-25`
+* **教学定位**：PAU 典型 CT 征象速览
+* **核心内容**：简明展示穿透性动脉粥样硬化性溃疡突破内弹力层向管壁外突出的特征性龛影表现及其继发 IMH、假性动脉瘤与破裂风险。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=VRxrTHC_LDM)
+
+---
+
+## 8.2 胸主动脉瘤与腹主动脉瘤 (TAA/AAA)
+> **Thoracic & Abdominal Aortic Aneurysms, Impending Rupture, Infected Aneurysms & Fistulas**
+>
+> **覆盖核心内容**：胸主动脉（根部、升部、弓部、降部）**双斜位垂直中心线标准测量法**；腹主动脉瘤 (AAA) 干预直径阈值与随访间隔；**先兆破裂与破裂危急征象**（高密度新月征 High-Attenuating Crescent Sign、主动脉披挂征 Draped Aorta Sign、钙化壁中断、腹膜后血肿与造影剂外渗）；**感染性（原称霉菌性）动脉瘤**；**主动脉-肠道瘘 (Aortoenteric Fistula)** 与主动脉-下腔静脉瘘。
+
+### 1. CT: Thoracic Aorta
+* **发布机构**：Society of Thoracic Radiology (STR 国际胸部放射学会官方频道)｜**讲者**：Diana Litmanovich, MD（哈佛医学院贝斯以色列女执事医疗中心）
+* **视频时长**：`00:18:59` ｜ **发布日期**：`2023-11-06`
+* **教学定位**：STR 官方核心课 / 胸主动脉标准测量与病变报告规范
+* **核心内容**：重点讲授胸主动脉心电门控采集要点、各解剖节段（窦部、窦管交界、升/弓/降主动脉）**双斜位精确测量技术**，以及胸主动脉瘤与急性主动脉综合征的结构化报告要素。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=MPwR1Bi6h0Q)
+
+### 2. Abdominal Aortic Emergencies | Interesting Radiology Cases
+* **发布机构**：vRad Radiology Education｜**讲者**：Benjamin W. Strong, MD
+* **视频时长**：`00:11:33` ｜ **发布日期**：`2019-08-27`
+* **教学定位**：腹主动脉急症高危病例精析（全谱系急症覆盖）
+* **核心内容**：通过高密度真实病例连续展示**先兆破裂、显性破裂、包裹性破裂、主动脉-十二指肠瘘、主动脉-下腔静脉瘘、感染性（霉菌性）动脉瘤及支架移植物感染**的核心 CT 征象与漏诊陷阱。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=PcOh7Zx8UxE)
+
+### 3. Aneurysms & Vascular Syndromes Masterclass: True vs. Pseudo, Marfan, and Aortic Coarctation
+* **发布机构**：Medical Radiology by RADIOBITE
+* **视频时长**：`00:06:34` ｜ **发布日期**：`2026-03-12`
+* **教学定位**：真假动脉瘤、先兆破裂征象与主动脉肠道瘘考点串讲
+* **核心内容**：精炼串联真性 vs 假性动脉瘤机制、AAA 先兆破裂核心征象（高密度新月征、主动脉披挂征）、感染性囊状动脉瘤及十二指肠水平部/升部主动脉肠道瘘的“必查征象”。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=c8FO9FXwXV8)
+
+### 4. CT Features of an Unstable Abdominal Aortic Aneurysm
+* **发布机构**：Radiology Educational Videos
+* **视频时长**：`00:01:36` ｜ **发布日期**：`2026-03-10`
+* **教学定位**：不稳定腹主动脉瘤动态演变病例微课
+* **核心内容**：结合前后随访 CT 对比演示腹主动脉瘤后壁紧贴椎体（披挂征）、短期快速增大及瘤周脂肪条索等提示即将破裂的急诊预警表现。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=hYI3dBD1X2w)
+
+### 5. AORTIC DISEASES Explained | Aneurysm, Dissection, AAA, TEVAR & EVAR — Complete Clinical Masterclass
+* **发布机构**：Med Mantra
+* **视频时长**：`00:11:02` ｜ **发布日期**：`2026-11-16`
+* **教学定位**：主动脉疾病全景临床-影像衔接速览
+* **核心内容**：简明整合胸/腹主动脉瘤自然病程、手术干预指征、抗冲击治疗原则、遗传性主动脉病及开放/腔内修复随访全貌。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=D76Eeqp3TTc)
+
+---
+
+## 8.3 遗传性结缔组织病与主动脉炎
+> **Heritable Thoracic Aortic Diseases (Marfan / Loeys-Dietz) & Aortitis (Takayasu / GCA)**
+>
+> **覆盖核心内容**：**马方综合征 (Marfan Syndrome)**（典型梨形/郁金香球根状主动脉窦环扩张 Annuloaortic Ectasia、硬脊膜膨出）；**Loeys-Dietz 综合征**（显著动脉迂曲指数、多部位动脉瘤、在较小主动脉径线即易发生夹层）；**大动脉炎 (Takayasu Arteritis)**（年轻女性、管壁向心性环形增厚伴“双环征”、管腔狭窄闭塞与 2022 ACR/EULAR 分类标准）；**巨细胞动脉炎 (GCA)**（老年人群、胸主动脉炎与动脉瘤扩张）；**18F-FDG PET-CT** 在大血管炎活动度监测及疗效评估中的核心地位；慢性主动脉周围炎 (IgG4-RD)。
+
+### 1. Understanding Imaging Modalities (E3 Summit)
+* **发布机构**：The Marfan Foundation（马方与 Loeys-Dietz 基金会国际峰会）｜**讲者**：Gisela Teixido-Tura, MD（西班牙巴塞罗那 Vall d'Hebron 医院主动脉专家）
+* **视频时长**：`01:14:08` ｜ **发布日期**：`2021-01-04`
+* **教学定位**：遗传性主动脉病多模态影像监测权威长课
+* **核心内容**：全面讲解马方综合征、Loeys-Dietz 综合征及血管型 Ehlers-Danlos 综合征 (vEDS) 中超声、CT 与无辐射 MRI/MRA 的终身监测选择、精确测量位点及风险分层。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=5NvUA-ne5E4)
+
+### 2. HAD2018 | Predictors of Aortic Risk Beyond Size
+* **发布机构**：Loeys-Dietz Syndrome Foundation Canada｜**讲者**：Shaine Morris, MD（得州儿童医院/贝勒医学院主动脉病中心主任）
+* **视频时长**：`00:27:29` ｜ **发布日期**：`2019-01-05`
+* **教学定位**：超越管径的新型影像生物标志物专讲（动脉迂曲度与僵硬度）
+* **核心内容**：深度解析为何 Loeys-Dietz 等遗传性结缔组织病不能仅凭主动脉直径判断夹层风险，重点介绍头颈/胸腹**动脉迂曲指数 (Arterial Tortuosity)** 及血管壁僵硬度等 MRI/CT 预测指标。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=2yJNg4roPrs)
+
+### 3. Advanced Aortic Imaging – PET/CT of the Aorta
+* **发布机构**：Houston Methodist DeBakey CV Education｜**讲者**：M. Atkins Jr., MD & Mouaz Al-Mallah, MD
+* **视频时长**：`00:55:06` ｜ **发布日期**：`2020-04-06`
+* **教学定位**：主动脉炎与移植物感染分子影像核心大师课
+* **核心内容**：系统阐述 **18F-FDG PET-CT** 联合 CTA 在大血管炎（巨细胞动脉炎与大动脉炎）确诊、区分活动期与瘢痕静止期、监测免疫抑制疗效以及鉴别**主动脉移植物感染**中的不可替代价值。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=6VTGVzdB_vo)
+
+### 4. Insights into Takayasu Arteritis Diagnosis: A Clinical Perspective
+* **发布机构**：MIRIS MedEd (CLIRNET)
+* **视频时长**：`00:14:49` ｜ **发布日期**：`2026-12-18`
+* **教学定位**：大动脉炎 2022 ACR/EULAR 标准与多模态影像诊断精讲
+* **核心内容**：系统串联大动脉炎临床线索、**2022 ACR/EULAR 分类标准**以及 CTA、MRA、多普勒超声与 PET 在检出主动脉及弓上/肾动脉管壁增厚与狭窄中的综合应用。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=TavSySbUxnA)
+
+### 5. Inside Your Heart: Autoimmune CVD, SLE, RA, Vasculitis & ORAL Surveillance | Cardiology Ep. 93
+* **发布机构**：Ayman Battisha, MD
+* **视频时长**：`00:15:17` ｜ **发布日期**：`2026-12-19`
+* **教学定位**：大/中/小血管炎心血管影像与风湿心脏病学精要（建议定位 `04:15–06:16`）
+* **核心内容**：高度浓缩对比巨细胞动脉炎（颞动脉超声“晕环征”与 FDG-PET 主动脉炎）、大动脉炎、结节性多动脉炎及 ANCA 相关血管炎的心血管受累特征与系统影像随访要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=qxAGgh-9NXE)
+
+> **本节缺口说明**：针对**慢性主动脉周围炎 / IgG4 相关性腹膜后纤维化 (IgG4-RD Periaortitis)** 的独立免费放射科长课目前**暂缺适配教学视频**；典型 CT 表现为腹主动脉前外侧软组织包绕（通常不引起主动脉向椎体前方显著移位，藉此可与腹膜后淋巴瘤鉴别），常伴双侧输尿管内移与肾积水。
+
+---
+
+## 8.4 创伤性主动脉损伤 (BTAI) 与主动脉闭塞性病变
+> **Blunt Traumatic Aortic Injury (BTAI) & Aortoiliac Occlusive Disease (Leriche Syndrome)**
+>
+> **覆盖核心内容**：**钝性创伤性主动脉损伤 (BTAI)** 好发部位（主动脉峡部，左锁骨下动脉开口远端 2 cm 内）、**SVS I–IV 级分级体系**（I 级内膜撕裂、II 级壁间血肿、III 级假性动脉瘤、IV 级破裂）、纵隔血肿间接征象与**动脉导管憩室 (Ductus Diverticulum) 正常变异鉴别**；**主-髂动脉闭塞性疾病（Leriche 综合征）**CTA 定位、经典侧支循环路径（Winslow 胸廓内-腹壁上下动脉通路与 Riolan 弓内脏通路）及主动脉假性缩窄。
+
+### 1. Aortic Trauma
+* **发布机构**：Stanford Radiology（斯坦福大学医学院放射科官方频道）｜**讲者**：Jody Shen, MD
+* **视频时长**：`00:23:34` ｜ **发布日期**：`2021-10-25`
+* **教学定位**：斯坦福放射科权威核心课 / BTAI 分级与征象精讲
+* **核心内容**：系统讲解急性创伤性主动脉损伤的生物力学机制、CTA 直接与间接影像征象、**SVS I–IV 级标准分级**对保守治疗 vs 急诊 TEVAR 的决策意义及常见假阳性伪影规避。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=qn4lXtqPHME)
+
+### 2. Aortic Trauma | Interesting Radiology Cases
+* **发布机构**：vRad Radiology Education｜**讲者**：Benjamin W. Strong, MD
+* **视频时长**：`00:15:48` ｜ **发布日期**：`2019-04-03`
+* **教学定位**：多部位主动脉撕裂伤实战病例集锦
+* **核心内容**：涵盖主动脉峡部撕裂与横断、弓部/升部/降部创伤性撕裂、创伤性主-肺动脉瘘等高难度急诊病例，强化不同解剖部位创伤的识别敏锐度。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=lMGERhBIBwY)
+
+### 3. Thoracic Trauma CT Part 2 (Aorta) | Free Radiology CME
+* **发布机构**：vRad Radiology Education（联合明尼苏达医学会 CME）
+* **视频时长**：`00:15:25` ｜ **发布日期**：`2025-12-17`
+* **教学定位**：2025 急诊胸部创伤主动脉评估 CME 课程
+* **核心内容**：从多发伤全身 CT 阅片实战出发，讲解主动脉创伤的标准化排查流程及其与脊柱 Chance 骨折等高能量减速伤的伴发警示。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=EdcEGIoo48c)
+
+### 4. Traumatic Thoracic Aortic Injury (Isthmus Pseudoaneurysm)
+* **发布机构**：Radiology Made Easy（FRCR Part 2B 放射专科系列）
+* **视频时长**：`00:02:43` ｜ **发布日期**：`2026-12-11`
+* **教学定位**：主动脉峡部假性动脉瘤 vs 动脉导管憩室鉴别速记
+* **核心内容**：高度浓缩对比 III 级创伤性假性动脉瘤（锐角悬垂、内膜瓣、纵隔血肿）与良性动脉导管憩室（光滑钝角、无血肿），同步梳理卧位创伤胸片 6 大线索及 SVS 分级处理路径。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=4K6hIcAyQnM)
+
+### 5. Aortoiliac Occlusive Disease (Leriche Syndrome) & Classic Collateral Pathways
+* **发布机构**：Radiology Made Easy（FRCR Part 2B 放射专科系列）
+* **视频时长**：`00:02:48` ｜ **发布日期**：`2026-12-11`
+* **教学定位**：Leriche 综合征 CTA 侧支路径与外科致命陷阱精讲
+* **核心内容**：系统解析肾下腹主动脉及双髂总动脉闭塞的经典 **Winslow 体壁侧支通路（胸廓内动脉 → 腹壁上/下动脉 → 髂外动脉）**，特别强调报告中必须向心胸外科预警**严禁贸然切取 LIMA/RIMA 行 CABG**（否则可致灾难性双下肢急性缺血坏死）。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=XlYUK_H8L3c)
+
+> **本节缺口说明**：针对罕见良性变异**主动脉假性缩窄 (Pseudocoarctation)** 的独立免费视频目前**暂缺适配教学视频**；其核心鉴别要点在于主动脉弓高位迂曲成角但**无明显管腔狭窄、无跨病变压力阶差、无肋间侧支循环扩张及肋骨切迹**，属于无需干预病变。
+
+---
+
+## 8.5 主动脉腔内修复术 (TEVAR/EVAR) 与外科术后评估
+> **Post-Repair Aortic Imaging: TEVAR / EVAR, Endoleaks (Types I–V) & Surgical Complications**
+>
+> **覆盖核心内容**：TEVAR 与 EVAR 术前中心线测量（锚定区长度、成角、钙化与入路评估）及术后并发症——**I–V 型内漏分型与血流动力学来源**（I 型近/远端锚定区漏、II 型肠系膜下/腰动脉逆行分支漏、III 型支架接缝/破损漏、IV 型覆膜微孔渗漏、V 型无显性渗漏之张力性瘤囊扩张 Endotension）、支架移位/折断/分支闭塞、移植物感染（瘤周异常气体与高代谢）及脊髓缺血风险。
+
+### 1. Thoracic Endovascular Aortic Repair (TEVAR)
+* **发布机构**：CSCS Canadian Society of Cardiac Surgeons（加拿大心脏外科学会官方频道）｜**讲者**：Michael Moon, MD（阿尔伯塔大学）
+* **视频时长**：`00:48:32` ｜ **发布日期**：`2021-01-26`
+* **教学定位**：学会官方长篇主课 / TEVAR 术前测量、左锁骨下动脉处理与内漏识别
+* **核心内容**：系统讲授 B 型主动脉夹层与降主动脉瘤 TEVAR 术前支架尺寸测算、左锁骨下动脉覆盖/重建决策、脊髓缺血高危因素以及术后各类内漏的影像识别。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=iCf71KbpcJs)
+
+### 2. Endovascular Aneurysm Repair EVAR | Abdominal Aortic Aneurysm AAA
+* **发布机构**：MIRIS MedEd (CLIRNET)
+* **视频时长**：`00:27:05` ｜ **发布日期**：`2026-12-17`
+* **教学定位**：EVAR 术前中心线规划、复杂开窗/分支支架与术后监测全解析
+* **核心内容**：全面覆盖肾下 AAA 的 EVAR 术前 CTA 中心线瘤颈测量、复杂近肾/胸腹主动脉瘤开窗/分支支架 (FEVAR/BEVAR)、I–V 型内漏、支架肢体闭塞与终身 CT/超声随访规范。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=hoXICnja_xw)
+
+### 3. Endovascular Aneurysm Repair (EVAR) and Endoleaks Explained
+* **发布机构**：Dr. Elder's Anatomy Channel
+* **视频时长**：`00:19:19` ｜ **发布日期**：`2023-06-05`
+* **教学定位**：I–V 型内漏解剖机制与影像分型系统精讲
+* **核心内容**：条理清晰地逐一拆解 EVAR 术式结构与 **I 型（Ia/Ib）、II 型（IIa/IIb）、III 型、IV 型及 V 型内漏**的发生部位、发生机制与临床处理优先级差异。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=3v1qGbCPuG4)
+
+### 4. Endoleaks after Endovascular Repair of Thoracic Aortic Aneurysms (EVAR)
+* **发布机构**：Johns Hopkins Medicine（约翰斯·霍普金斯大学血管外科）
+* **视频时长**：`00:02:31` ｜ **发布日期**：`2017-06-27`
+* **教学定位**：权威医学中心内漏机制三维可视化速览
+* **核心内容**：以精准三维动画直观展示各型内漏血液返流进入孤立瘤囊的动力学路径，便于放射科医师在 CT 多期图像上快速溯源内漏类型。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=EgMYmonFNOw)
+
+### 5. Treatment of Type II Endoleaks
+* **发布机构**：Sanctuary of Endovascular Therapies｜**讲者**：Matt Sweet, MD（华盛顿大学血管外科专家）
+* **视频时长**：`00:19:45` ｜ **发布日期**：`2017-11-10`
+* **教学定位**：最常见 II 型内漏自然病程与介入干预指征进阶课
+* **核心内容**：深入探讨占所有内漏半数以上的 II 型内漏在随访中瘤囊变化规律、何时可安全保守观察以及伴瘤囊持续扩张时的经动脉/经腰穿刺栓塞影像引导策略。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=4hUDIbghiUE)
+
+> **关联教学视频与缺口说明**：
+> * **主动脉支架移植物感染 (Stent Graft Infection)** 的 CT 与 18F-FDG PET-CT 确诊要点，请联动复习本模块 `8.2` 视频 2（vRad）及 `8.3` 视频 3（Houston Methodist PET/CT）。
+> * 专门讲解**开放主动脉外科置换术后正常影像演变（如高密度 Teflon 毛毡环 Felt Ring、套叠吻合口、象鼻术 Elephant Trunk）**与假性动脉瘤鉴别的独立放射科免费长课目前**暂缺适配教学视频**，核心避坑规范已整理于文末「科学性审核」。
+
+---
+
+## 本模块科学性审核与国际指南更新要点
+
+1. **胸主动脉直径标准测量规范（2022 ACC/AHA & 2024 ESC 指南）**：
+   * 评估主动脉根部（瓦氏窦）及升主动脉时，**必须采用心电门控 CTA/MRA** 以消除心脏搏动伪影（非门控扫描易在升主动脉近段产生酷似 A 型夹层的“假性内膜瓣”伪影）。
+   * 所有径线均须在**双斜位垂直于血管中心线的横断面**上测量（切忌在单纯轴位斜切测量导致显著高估）；CT/MRI 推荐使用**外缘至外缘（外径）**以与主动脉壁病变保持一致，若存在显著壁间血栓或管壁增厚，报告应同时注明最大外径与残余管腔内径。
+2. **主动脉夹层现代分型扩展（“非 A 非 B 型”与 SVS/STS 分区）**：
+   * 除经典 Stanford A/B 型外，2020 SVS/STS 共识及 2024 ESC 指南已正式确立 **“非 A 非 B 型 (Non-A Non-B)”** 概念（破口位于弓部或降主动脉且夹层累及主动脉弓，但未累及升主动脉），其治疗策略显著不同于单纯 B 型夹层。
+   * 报告描述破口与夹层近远端累及范围时，建议同步标注 **SVS/STS 0–11 解剖分区**（0 区升主动脉、1 区无名动脉至左颈总动脉、2 区左颈总至左锁骨下动脉、3 区左锁骨下动脉远端 2 cm 等），直接服务于外科与 TEVAR 锚定区规划。
+3. **感染性动脉瘤术语规范与腹主动脉瘤先兆破裂危急预警**：
+   * 传统教材常沿用的“霉菌性动脉瘤 (Mycotic Aneurysm)”实际绝大多数由细菌（如金黄色葡萄球菌、沙门氏菌）而非真菌引起，现行国际指南推荐规范称为 **感染性原位主动脉瘤 (Infected Native Aortic Aneurysm, INAA)**。
+   * 腹主动脉瘤平扫及增强 CT 若检出**高密度新月征**（附壁血栓内新鲜出血）、**主动脉披挂征**（后壁轮廓模糊并包绕贴合腰椎前缘）、局限性钙化环中断或瘤周条索渗出，提示**先兆破裂或包裹性破裂**，应按危急值立即电话通知血管外科。
+4. **BTAI 分级指导治疗与“动脉导管憩室”鉴别**：
+   * 钝性创伤性主动脉损伤 (BTAI) 约 80%–90% 发生于主动脉峡部。依据 SVS 分级，**I 级（单纯内膜撕裂 < 1 cm）**通常首选严密血压/心率控制与 48–72 小时 CTA 复查（多数可自愈），而 **II–IV 级**通常需急诊或亚急诊 TEVAR 腔内修复。
+   * 阅片须警惕位于峡部前内侧的正常胚胎残留——**动脉导管憩室 (Ductus Diverticulum)**，其典型特征为基底宽大、边缘光滑、与主动脉壁呈**钝角移行**且无纵隔血肿，切忌误报为 III 级创伤性假性动脉瘤（锐角悬垂、不规则囊袋、常伴内膜瓣及纵隔血肿）。
+5. **TEVAR/EVAR 三期 CTA 扫描与开放术后“毛毡环 (Felt Ring)”避坑**：
+   * 评估内漏的标准 CTA 应包含**平扫 + 动脉期 + 延迟静脉期（60–120 秒）**（或双能 CT 虚拟平扫 + 延迟期）：平扫用于鉴别高密度钙化与造影剂，延迟期用于避免漏诊低流速 **II 型内漏**。**I 型与 III 型内漏**属高压力直接通道，有明确破裂风险须尽早干预；**II 型内漏**如瘤囊稳定多可定期随访。
+   * 开放主动脉置换术常在吻合口外周加固 **Teflon 毛毡环 (Felt Ring)**，在 CT 上呈环状或斑片状高密度影，极易在仅观察增强期时被误判为**吻合口假性动脉瘤或造影剂外渗**——**务必对照平扫图像**，凡平扫即呈同等高密度且形态规则位于吻合口处者即为术后正常毛毡环改变。
 [返回总目录](../README.md)
