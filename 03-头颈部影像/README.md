@@ -1,5 +1,7 @@
 # 头颈部影像（Head and Neck Imaging）
 
+**临床阅片入口**：[影像征象与鉴别诊断（Imaging Findings）](#head-neck-findings) — 从异常征象出发，练习鉴别诊断。
+
 头颈部影像学（Head and Neck Imaging / Head and Neck Radiology）教学视频索引，涵盖头颈部 CT、MRI、颈部间隙解剖、疾病诊断与鉴别诊断。
 
 ## 头颈部影像诊断学（原著第3版）
@@ -1140,9 +1142,27 @@
 
 ---
 
+<a name="head-neck-findings"></a>
+
 ## 第 33 部分 独立鉴别诊断专题
 
 以影像征象、病变部位和临床表现为起点，与原书各疾病条目交叉学习。重复课程属于关联教学视频，并非新增独立视频。
+
+**零基础读片入口：发现异常后，先定位、判断成分和伴随征象，再进入下方原有鉴别诊断课程。**
+
+| 入口征象 | 首先观察与鉴别 | 关联教学视频（原有） |
+| --- | --- | --- |
+| 颈部囊性肿块 | 看中线/侧颈及间隙、囊壁、强化和淋巴结；鉴别发育性囊肿、感染及囊性转移。成人可疑囊性颈部肿块不能默认良性。 | [Imaging of Cystic Neck Masses, Part 1](https://www.youtube.com/watch?v=g9D_w30Bu1o) |
+| 咽旁脂肪移位或颈部实性肿块 | 以脂肪与血管移位判断病变起源，再比较肿块成分及强化。 | [Parapharyngeal fat- A Diagnostic clue for neck space lesions](https://www.youtube.com/watch?v=iV25IBhhbIY) |
+| 甲状腺低回声结节或钙化 | 综合成分、回声、形状、边界、强回声灶；按 ACR TI-RADS 评分，不能单凭低回声诊断癌。 | [ACR TI-RADS Webinar Part I: This Is How We Do It](https://www.youtube.com/watch?v=s0f1cU7rxXA) |
+| 鼻窦单侧不透亮或骨质异常 | 比较窦内成分、骨壁重塑或破坏、窦外蔓延；鉴别炎症、真菌及肿瘤。 | [How to read a Sinus CT](https://www.youtube.com/watch?v=HVAsxDhVkns) |
+
+<details>
+<summary>科学性提醒（点击展开）</summary>
+
+成人可疑囊性颈部肿块应继续明确病因，见 [AAO-HNS 成人颈部肿块评估指南](https://www.guidelinecentral.com/guideline/6906/)；甲状腺评估见 [ACR TI-RADS](https://www.acr.org/clinical-resources/clinical-tools-and-reference/reporting-and-data-systems/ti-rads)。
+
+</details>
 
 | 教学专题 | YouTube 视频原始地址 | 授课者 / 频道 | 年份 | 学习重点 |
 | :--- | :--- | :--- | :--- | :--- |
