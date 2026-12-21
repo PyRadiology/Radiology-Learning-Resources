@@ -2,6 +2,19 @@
 
 [返回本系统目录](README.md) · [上一章](10-胸膜、胸壁与膈肌疾病.md) · [下一章](12-全书总复习与病例自测.md)
 
+<details>
+<summary><strong>零基础先修：正常影像解剖（初学者先看，点击展开）</strong></summary>
+
+**观看顺序：** 先认识正常胸片和CT，重点观察胸壁骨骼、胸膜与心纵隔；再学习创伤、术后与ICU。
+
+1. [Chest X-ray: Introduction and Approach](https://www.youtube.com/watch?v=2scYh2J4GRY)（关联教学视频）
+2. [Introduction to CT Chest - Anatomy and Approach](https://www.youtube.com/watch?v=tJPfcmA-WWs)（关联教学视频）
+3. [How to read chest CT: mediastinal anatomy](https://www.youtube.com/watch?v=cgLDdoaQYug)（theRadiologist，2021）
+
+已经掌握本节正常影像者可直接进入下方疾病专题。
+
+</details>
+
 | 主题 | 精选出处与页码 | 适配 YouTube 视频 | 频道 / 讲者 | 时长 |
 | :--- | :--- | :--- | :--- | :---: |
 | 胸部创伤（气道/肺、主动脉/食管、气血胸、肋骨与膈肌破裂） | `[DI]` 第十部分 (p.832–868) | [Don’t Miss These LIFE-SAVING Findings in Thoracic Trauma!](https://www.youtube.com/watch?v=xlLdetpC6VA) | Conceptual Radiology | 29:51 |

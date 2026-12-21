@@ -2,6 +2,18 @@
 
 [返回本系统目录](README.md) · [上一章](02-先天性与发育异常.md) · [下一章](04-肺部感染与免疫缺陷宿主.md)
 
+<details>
+<summary><strong>零基础先修：正常影像解剖（初学者先看，点击展开）</strong></summary>
+
+**观看顺序：** 先识别鼻咽、口咽黏膜及深部间隙的边界。
+
+1. [Imaging Anatomy of Neck Spaces (part 2)](https://www.youtube.com/watch?v=KacpsqeP-f4)（关联教学视频）
+2. [Imaging Anatomy of Neck Spaces (part 1)](https://www.youtube.com/watch?v=Azz_AuJMIZM)（关联教学视频）
+
+已经掌握本节正常影像者可直接进入下方疾病专题。
+
+</details>
+
 | 主题 | 精选出处与页码 | 适配 YouTube 视频 | 频道 / 讲者 | 时长 |
 | :--- | :--- | :--- | :--- | :---: |
 | 大气道肿瘤、气管狭窄/软化/增厚及哮喘 | `[DI]` 第三部分 (p.170–214, 260) | [Framework for Tracheal Disorders & Bronchiectasis](https://www.youtube.com/watch?v=Zmxw8IMDlgQ) | Radiology Frameworks | 37:42 |

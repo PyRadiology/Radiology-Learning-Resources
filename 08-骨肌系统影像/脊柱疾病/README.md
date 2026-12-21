@@ -1,5 +1,7 @@
 # 脊柱疾病影像学习资源（Spine and Spinal Cord Imaging）
 
+**初学者学习顺序：** 进入各疾病专题后，先展开页面开头的「零基础先修」学习正常影像解剖，再看疾病视频；已经熟悉正常影像者可直接查阅疾病。
+
 **临床阅片入口**：[脊柱与脊髓征象与鉴别诊断](../征象导向诊断.md#spine-findings) — 从异常征象出发，练习鉴别诊断。
 
 脊柱与脊髓影像学（Spine and Spinal Cord Imaging / Spine MRI）教学视频索引，涵盖脊柱 CT、MRI、退行性疾病、脊柱创伤、感染、肿瘤及脊髓病变。
@@ -23,9 +25,14 @@
 
 ## 零基础先修：脊柱与脊髓解剖、正常影像
 
+<details>
+<summary><strong>零基础先修：正常影像解剖（初学者先看，点击展开）</strong></summary>
+
 - **脊柱三维解剖**：[Vertebral Column - Introduction | 3D Anatomy Tutorial](https://www.youtube.com/watch?v=s8WfisaAY6Q)（AnatomyZone）。
 - **正常颈椎骨性影像解剖**：[Cervical Spine Anatomy Explained (Bony Anatomy on Imaging)](https://www.youtube.com/watch?v=7saf9yyb4FM)（Radiology Tutorials；原有视频）。
 - **脊柱和脊髓 MRI 解剖与序列**：[How to Read Spine MRI: Anatomy & Approach](https://www.youtube.com/watch?v=8vfJf_KADWI)（Navigating Radiology；原有视频，04:02 起序列，09:18 起解剖）。
+
+</details>
 
 <a name="一分章教学视频列表第-124-章"></a>
 

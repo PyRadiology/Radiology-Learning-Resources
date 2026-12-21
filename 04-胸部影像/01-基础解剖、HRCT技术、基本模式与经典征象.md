@@ -2,6 +2,19 @@
 
 [返回本系统目录](README.md) · [下一章](02-先天性与发育异常.md)
 
+<details>
+<summary><strong>零基础先修：正常影像解剖（初学者先看，点击展开）</strong></summary>
+
+**观看顺序：** 先从正常胸片、CT断层及次级肺小叶开始，初次学习先看前两课。
+
+1. [Chest X-ray: Introduction and Approach](https://www.youtube.com/watch?v=2scYh2J4GRY)（关联教学视频）
+2. [Introduction to CT Chest - Anatomy and Approach](https://www.youtube.com/watch?v=tJPfcmA-WWs)（关联教学视频）
+3. [The Secondary Pulmonary Lobule](https://www.youtube.com/watch?v=_r7muCVdG_E)（关联教学视频）
+
+已经掌握本节正常影像者可直接进入下方疾病专题。
+
+</details>
+
 | 主题 | 精选出处与页码 | 适配 YouTube 视频 | 频道 / 讲者 | 时长 |
 | :--- | :--- | :--- | :--- | :---: |
 | 正常胸部 X 线片 | `[Müller]` 第 1 章 (p.3–28) | [Chest X-ray: Introduction and Approach](https://www.youtube.com/watch?v=2scYh2J4GRY) <br> [Chest X-ray Anatomy](https://www.youtube.com/watch?v=wI2wC-trYxM) | Navigating Radiology <br> Radiology Tutorials | 27:24 <br> 24:44 |

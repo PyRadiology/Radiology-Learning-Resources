@@ -2,6 +2,18 @@
 
 [返回本系统目录](README.md) · [上一章](02-前列腺良性疾病.md) · [下一章](04-鉴别诊断与病例分析.md)
 
+<details>
+<summary><strong>零基础先修：正常影像解剖（初学者先看，点击展开）</strong></summary>
+
+**观看顺序：** 先识别鼻咽、口咽黏膜及深部间隙的边界。
+
+1. [Imaging Anatomy of Neck Spaces (part 2)](https://www.youtube.com/watch?v=KacpsqeP-f4)（关联教学视频）
+2. [Imaging Anatomy of Neck Spaces (part 1)](https://www.youtube.com/watch?v=Azz_AuJMIZM)（关联教学视频）
+
+已经掌握本节正常影像者可直接进入下方疾病专题。
+
+</details>
+
 ## 07. PI-RADS v2.1评分系统
 
 - 英文标题：PI-RADS — Genitourinary Longitudinal Course Sample

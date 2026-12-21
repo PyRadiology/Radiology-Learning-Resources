@@ -2,6 +2,18 @@
 
 [返回本系统目录](README.md) · [上一章](05-男性尿道与阴茎.md)
 
+<details>
+<summary><strong>零基础先修：正常影像解剖（初学者先看，点击展开）</strong></summary>
+
+**观看顺序：** 先辨认阴茎海绵体及精囊的正常MRI，再进行肿瘤分期。
+
+1. [Radiological Anatomy of the Penis](https://www.youtube.com/watch?v=lzVBx-hnIKM)（关联教学视频）
+2. [Male Pelvis MRI Anatomy | Sagittal View Explained](https://www.youtube.com/watch?v=0Gi-PlyvRhk)（关联教学视频）
+
+已经掌握本节正常影像者可直接进入下方疾病专题。
+
+</details>
+
 | 专题 | 视频或课程录像 | 专题影像图谱与病例 |
 | --- | --- | --- |
 | **阴茎癌 MRI 局部分期** | [EAU Uroweb：The Evolving Landscape of Penile Cancer](https://uroweb.org/education-events/urowebinar-the-evolving-landscape-of-penile-cancer)（官方录像，临床分期及淋巴结管理总览）。本模块 CTisus 为 CT 病例 | [欧洲放射学大会 ECR：A Pictorial Essay on MRI of Penile Malignancies](https://epos.myesr.org/poster/esr/ecr2019/C-0634)（MRI 图谱，重点沿尿道海绵体与阴茎海绵体追踪侵犯）。分期适用条件对照 [EAU–ASCO 指南](https://uroweb.org/guidelines/penile-cancer/chapter/diagnostic-evaluation-and-staging) |

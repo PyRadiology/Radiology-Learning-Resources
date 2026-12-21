@@ -1,5 +1,7 @@
 # 泌尿系统影像学（Urinary Tract Imaging）
 
+**初学者学习顺序：** 进入各疾病专题后，先展开页面开头的「零基础先修」学习正常影像解剖，再看疾病视频；已经熟悉正常影像者可直接查阅疾病。
+
 **临床阅片入口**：[泌尿系统征象与鉴别诊断](../征象导向诊断.md#urinary-findings) — 从异常征象出发，练习鉴别诊断。
 
 泌尿系统影像学（Urinary Tract Imaging / Uroradiology）教学视频索引，涵盖肾脏、肾集合系统、输尿管、膀胱及尿道的影像诊断与鉴别诊断。
@@ -12,10 +14,15 @@
 
 ## 零基础先修：泌尿系统解剖与正常影像
 
+<details>
+<summary><strong>零基础先修：正常影像解剖（初学者先看，点击展开）</strong></summary>
+
 - **整体解剖**：[Urinary system anatomy introduction](https://www.youtube.com/watch?v=xgRFDFTHz7M)（Sam Webster）——肾、输尿管、膀胱、尿道。
 - **正常肾脏断层解剖**：[Normal Renal Anatomy](https://www.youtube.com/watch?v=AZxgHXnzGy4)（Yale Radiology）。
 - **正常肾脏与膀胱超声**：[Ultrasound of the Normal Kidney](https://www.youtube.com/watch?v=gcGHNdrgYW8)（MetroHealth Emergency Ultrasound）。
 - **尿路造影与 CTU 入门**：[All About Uroradiology](https://www.youtube.com/watch?v=P_kRLrdftZ0)（Dr. Khaleel Ahmed）。
+
+</details>
 
 ## 章节导航
 

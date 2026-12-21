@@ -2,6 +2,18 @@
 
 [返回本系统目录](README.md) · [下一章](02-前列腺癌分子影像与多学科前沿.md)
 
+<details>
+<summary><strong>零基础先修：正常影像解剖（初学者先看，点击展开）</strong></summary>
+
+**观看顺序：** 先学习前列腺分区与正常MRI，再观看病变和评分。
+
+1. [Prostate MRI — Zonal Anatomy](https://www.youtube.com/watch?v=zkyRc-qCOoI)（关联教学视频）
+2. [Introduction to Prostate MRI and PI-RADS: Approach and Principles](https://www.youtube.com/watch?v=TfUt-Ai8DF4)（关联教学视频）
+
+已经掌握本节正常影像者可直接进入下方疾病专题。
+
+</details>
+
 > **对应目录**：教材 A 第二章第 2–4 节（前列腺解剖、检查技术、囊肿、炎症/脓肿、结核、BPH、前列腺癌、间质肿瘤）；教材 B 第 14 章第 1–4 节
 
 | 细分主题 | 推荐视频（直达链接） | 讲者 / 机构 | 时长 | 年份 | 核心亮点与指南适配 |

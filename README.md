@@ -19,6 +19,8 @@ A Chinese-language radiology learning resource index for medical students, radio
 - 低年资放射科医生
 - 希望系统学习 CT、MRI 和 X 线诊断的医学工作者
 
+**零基础学习者：** 进入相应系统后，从正常影像解剖与检查基础开始；每个疾病教学页的「零基础先修」默认折叠，首次学习建议先展开。
+
 ## 学习资源目录
 
 | 序号 | 学习分类 | 更新状态 |

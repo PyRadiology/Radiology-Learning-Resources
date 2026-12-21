@@ -1,5 +1,7 @@
 # 头颈部影像（Head and Neck Imaging）
 
+**初学者学习顺序：** 进入各疾病专题后，先展开页面开头的「零基础先修」学习正常影像解剖，再看疾病视频；已经熟悉正常影像者可直接查阅疾病。
+
 **临床阅片入口**：[影像征象与鉴别诊断（Imaging Findings）](33-独立鉴别诊断专题.md#head-neck-findings) — 从异常征象出发，练习鉴别诊断。
 
 头颈部影像学（Head and Neck Imaging / Head and Neck Radiology）教学视频索引，涵盖头颈部 CT、MRI、颈部间隙解剖、疾病诊断与鉴别诊断。
