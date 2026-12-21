@@ -2567,4 +2567,316 @@
 5. **TEVAR/EVAR 三期 CTA 扫描与开放术后“毛毡环 (Felt Ring)”避坑**：
    * 评估内漏的标准 CTA 应包含**平扫 + 动脉期 + 延迟静脉期（60–120 秒）**（或双能 CT 虚拟平扫 + 延迟期）：平扫用于鉴别高密度钙化与造影剂，延迟期用于避免漏诊低流速 **II 型内漏**。**I 型与 III 型内漏**属高压力直接通道，有明确破裂风险须尽早干预；**II 型内漏**如瘤囊稳定多可定期随访。
    * 开放主动脉置换术常在吻合口外周加固 **Teflon 毛毡环 (Felt Ring)**，在 CT 上呈环状或斑片状高密度影，极易在仅观察增强期时被误判为**吻合口假性动脉瘤或造影剂外渗**——**务必对照平扫图像**，凡平扫即呈同等高密度且形态规则位于吻合口处者即为术后正常毛毡环改变。
+# 模块 9：肺血管疾病
+> **Module 9: Pulmonary Vascular Diseases**
+
+本模块以《肺血管影像图谱》（*Atlas of Pulmonary Vascular Imaging*，Conrad Wittram 著）为纵深核心，整合《心血管影像诊断学（第2版）》《心血管放射诊断学》《牛津心血管 CT 成像（第2版）》及《全身 CT 血管成像诊断学（第2版）》肺血管相关章节，并依据 **2022 ESC/ERS 肺动脉高压指南、2019 ESC 急性肺栓塞指南、ACR 适用性标准及 Chapel Hill 血管炎命名共识 (CHCC)** 进行术语规范与前沿更新。
+
+---
+
+## 模块目录导航 (Table of Contents)
+
+- [模块概览](#模块概览)
+- [9.1 急性肺栓塞 (Acute PE)](#91-急性肺栓塞-acute-pe)
+- [9.2 慢性肺栓塞、CTEPD 与慢性血栓栓塞性肺动脉高压 (CTEPH)](#92-慢性肺栓塞ctepd-与慢性血栓栓塞性肺动脉高压-cteph)
+- [9.3 非血栓性肺栓塞与肺动脉原位血栓形成](#93-非血栓性肺栓塞与肺动脉原位血栓形成)
+- [9.4 CTPA 误诊原因、伪影陷阱与多模态补充](#94-ctpa-误诊原因伪影陷阱与多模态补充)
+- [9.5 肺动脉高压 (PH) 与肺静脉闭塞性疾病 (PVOD / PCH)](#95-肺动脉高压-ph-与肺静脉闭塞性疾病-pvod--pch)
+- [9.6 肺血管先天异常、瘤样病变、血管炎与肿瘤](#96-肺血管先天异常瘤样病变血管炎与肿瘤)
+- [本模块科学性审核与国际指南更新要点](#本模块科学性审核与国际指南更新要点)
+
+---
+
+## 模块概览
+
+| 节次 | 专题名称 | 英文检索关键词 (SEO) | 适配视频数 |
+| :--- | :--- | :--- | :---: |
+| **9.1** | 急性肺栓塞 (Acute PE) | Acute Pulmonary Embolism, CTPA, Right Ventricular Strain, Pulmonary Infarction, Hampton Hump | 4 |
+| **9.2** | 慢性肺栓塞、CTEPD 与 CTEPH | Chronic Pulmonary Embolism, CTEPD, CTEPH, Intimal Webs, Mosaic Attenuation, BPA | 3 |
+| **9.3** | 非血栓性肺栓塞与肺动脉原位血栓形成 | Non-Thrombotic Pulmonary Embolism, Fat Embolism, Septic Emboli, Tumor, Cement, Air Embolism | 4 |
+| **9.4** | CTPA 误诊原因、伪影陷阱与多模态补充 | CTPA Pitfalls, Transient Interruption of Contrast, Dual-Energy CT Perfusion, V/Q Scan | 5 |
+| **9.5** | 肺动脉高压 (PH) 与肺静脉闭塞性疾病 (PVOD / PCH) | Pulmonary Hypertension, 2022 ESC/ERS Guidelines, PVOD, PCH, Right Ventricular Remodeling | 7 |
+| **9.6** | 肺血管先天异常、瘤样病变、血管炎与肿瘤 | Pulmonary AVM, Pulmonary Sequestration, Pulmonary Artery Aneurysm, Vasculitis (GPA/EGPA), PA Sarcoma | 6 |
+
+---
+
+## 9.1 急性肺栓塞 (Acute PE)
+> **Acute Pulmonary Embolism: Direct/Indirect CTPA Signs & Right Ventricular Strain**
+>
+> **覆盖核心内容**：急性血栓性肺栓塞 CTPA 直接征象（中心性充盈缺损、“轨道征 Tram-Track Sign”、“马鞍形”骑跨栓子、与管壁呈锐角、受累血管管径扩张）；间接征象（外周楔形肺梗死/反晕征 Reversed Halo Sign、胸腔积液）；**右心室负荷/严重程度 CT 评估**（四腔心 RV/LV 横径比 > 0.9–1.0、室间隔变平或左凸、对比剂反流至下腔静脉及肝静脉）；妊娠期肺栓塞影像路径。
+
+### 1. Acute Pulmonary Embolism
+* **发布机构**：ARRS（美国伦琴射线学会官方频道）｜**讲者**：Ioannis Vlahos, MD（国际心胸放射学权威）
+* **视频时长**：`00:20:51` ｜ **发布日期**：`2021-09-07`
+* **教学定位**：ARRS 急诊放射学官方核心主课
+* **核心内容**：系统讲授急诊值班中急性肺栓塞的 CTPA 直接/间接征象、右心功能不全预警评估、偶发性肺栓塞处理原则及多模态检查策略。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=PHusJXwj7RM)
+
+### 2. Imaging of Pulmonary Embolism
+* **发布机构**：Radiology Channel（Radiopaedia 官方频道）｜**讲者**：Sally Ayesa, MD
+* **视频时长**：`00:33:45` ｜ **发布日期**：`2024-04-12`
+* **教学定位**：CTPA 系统阅片、右心负荷定量与妊娠期路径全解析
+* **核心内容**：对比 CTPA 与 V/Q 显像适用场景，分步示范 CTPA 系统阅片顺序、MIP 重组辅助检出亚段栓子、**右心室负荷征象判读**及妊娠期患者影像选择规范。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=H7CCtdvp20E)
+
+### 3. CT Pulmonary Angiogram: Pulmonary Embolism, Case-Based Course
+* **发布机构**：Navigating Radiology
+* **视频时长**：`00:10:33` ｜ **发布日期**：`2023-05-31`
+* **教学定位**：可交互 DICOM 病例实战阅片教学
+* **核心内容**：结合真实病例逐层演练肺动脉树追踪、急性栓子形态学辨识及肺梗死征象观察，配套在线病例链接便于同步实操。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=ciCYQWm0VTE)
+
+### 4. Basics of Pulmonary Embolism (on Chest CTA): Mini-Lecture
+* **发布机构**：RADIOLOGY ESPRESSO｜**讲者**：Chris Cox, MD
+* **视频时长**：`00:07:15` ｜ **发布日期**：`2022-12-07`
+* **教学定位**：住院医师急诊速览 / 核心征象精炼总结
+* **核心内容**：简明提炼 CTPA 诊断急性肺栓塞与右心负荷增重的高产关键征象，适合急诊夜班前快速复习。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=3yN9j2Sf7zo)
+
+> **关联教学视频提示**：关于 CTPA 肺动脉叶段分支系统追踪方法，请先复习「模块 1.3 — *Tracing Pulmonary Arteries Systematically*」及「*Pulmonary CT Angiogram Basics*」。
+
+---
+
+## 9.2 慢性肺栓塞、CTEPD 与慢性血栓栓塞性肺动脉高压 (CTEPH)
+> **Chronic Pulmonary Embolism, CTEPD & Chronic Thromboembolic Pulmonary Hypertension (CTEPH)**
+>
+> **覆盖核心内容**：区分不伴肺动脉高压的 **CTEPD** 与伴肺动脉高压的 **CTEPH**；慢性肺栓塞 CTPA 直接征象（偏心性贴壁充盈缺损与管壁呈钝角、血管内条带/蹼状影 Webs & Bands、受累血管变细/突然截断或囊袋样闭塞、钙化血栓）；间接征象（**马赛克灌注征 Mosaic Attenuation**、**体循环支气管动脉显著迂曲增粗**、肺动脉高压及右心重构）；肺动脉内膜剥脱术 (PEA) 与球囊肺动脉成形术 (BPA) 评估。
+
+### 1. CTEPH and YOU: How is CTEPH Diagnosed?
+* **发布机构**：Vasculearn Network｜**讲者**：Gustavo Heresi, MD（克利夫兰医学中心肺血管中心主任）& Anjali Vaidya, MD（天普大学肺高压中心主任）
+* **视频时长**：`00:53:57` ｜ **发布日期**：`2022-08-09`
+* **教学定位**：国际顶级 CTEPH 中心权威长课 / CTEPH 与 CTEPD 诊断路径
+* **核心内容**：系统讲解急性 PE 后持续呼吸困难患者的 CTEPD / CTEPH 筛查路径、V/Q 显像作为首选初筛工具的核心地位、CTPA 慢性征象识别与右心导管确诊流程。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=n96nMt5xjU8)
+
+### 2. Chronic Thromboembolic Pulmonary Hypertension (CTEPH)
+* **发布机构**：Sri Sathya Sai Institute of Higher Medical Sciences（教学医院专题课）
+* **视频时长**：`00:24:42` ｜ **发布日期**：`2017-03-18`
+* **教学定位**：CTEPH 病理生理、影像特征与外科可切除性评估
+* **核心内容**：全面梳理 CTEPH 发病机制、胸片/超声/V/Q/CTPA 及肺动脉造影表现、与急性 PE 的鉴别要点及肺动脉内膜剥脱术 (PEA) 术前解剖分级。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=LetszbDTT68)
+
+### 3. Practice Tips With Dr. Lichaa: BPA on CTEPH
+* **发布机构**：DocWire
+* **视频时长**：`00:03:06` ｜ **发布日期**：`2023-02-27`
+* **教学定位**：不能外科手术 CTEPH 的球囊肺动脉成形术 (BPA) 病变分型微课
+* **核心内容**：简明介绍肺动脉内环状狭窄、蹼状病变、次全/完全闭塞等慢性病变特征与球囊肺动脉成形术 (BPA) 介入靶点选择要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=anBGKeV2lSs)
+
+> **关联教学视频与缺口说明**：
+> * 慢性肺栓塞 CT 直接征象（蹼状/条带影、偏心贴壁血栓、支气管动脉侧支扩张）亦在 `9.5` 视频 2（*Role of CT in Assessment of Pulmonary Hypertension*）及 `9.4` 视频 4（*V/Q Imaging for PE & CTEPH*）中有重点讲解。
+> * 专门以纯高分辨 CTPA 病例逐项拆解 **CTEPH 手术可切除性分型（UCSD I–IV 级）**的免费独立长课目前**暂缺适配教学视频**。
+
+---
+
+## 9.3 非血栓性肺栓塞与肺动脉原位血栓形成
+> **Non-Thrombotic Pulmonary Embolism & In-Situ Pulmonary Artery Thrombosis**
+>
+> **覆盖核心内容**：**脂肪栓塞 (Fat Embolism)**（长骨骨折/骨科术后、弥漫磨玻璃影/小叶间隔增厚/小叶中心结节，常无肺动脉内可见脂肪密度栓子）；**脓毒性肺栓塞 (Septic Emboli)**（双肺外周多发空洞结节伴“供血血管征 Feeding Vessel Sign”）；**骨水泥 (PMMA) 栓塞**（椎体成形术后肺动脉内极高密度分支状铸型影）；**肿瘤栓塞与肿瘤血栓性微血管病 (PTTM)**（“树芽征”样外周肺动脉串珠状扩张）；**空气/导管/滑石粉/羊水栓塞**；以及**肺动脉原位血栓形成**（肺动脉残端血栓、肺高压原位血栓、放疗/肿瘤/感染相关原位血栓）。
+
+### 1. Case of the Week: Fat Embolism
+* **发布机构**：RSNA Case Collection（北美放射学会官方频道）
+* **视频时长**：`00:04:02` ｜ **发布日期**：`2022-05-06`
+* **教学定位**：RSNA 官方经典病例精讲 / 肺脂肪栓塞综合征
+* **核心内容**：对应 RSNA 病例库（`doi:10.1148/cases.20226247`），系统解析创伤后肺脂肪栓塞的典型胸部 CT 实质改变（磨玻璃影、斑片实变与小叶中心结节）及临床-影像鉴别要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=iARq1PjWXQM)
+
+### 2. STR Cardiothoracic Case Webinar 7/2/2020
+* **发布机构**：Society of Thoracic Radiology (STR) / Jeffrey Kanne, MD
+* **视频时长**：`00:42:45` ｜ **发布日期**：`2020-07-03`
+* **教学定位**：STR 学会实战病例精读（重点定位：`00:12` 脂肪栓塞肺损伤、`13:58` 起搏电极断端肺动脉栓塞、`20:23` 系统性硬化伴 PVOD）
+* **核心内容**：由权威胸部放射学家通过真实高难病例演示脂肪栓塞、医源性异物（电极尖端）肺栓塞及肿瘤侵犯肺静脉等少见肺血管急症的 CT 识别。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=_6kdFaqTfhM)
+
+### 3. CT Pulmonary Embolism Study (incl. Non-Thrombotic PE Spectrum)
+* **发布机构**：Avnish Radiology
+* **视频时长**：`00:12:14` ｜ **发布日期**：`2024-12-13`
+* **教学定位**：非血栓性肺栓塞全谱系分类总览
+* **核心内容**：系统盘点气体/空气栓塞、脂肪栓塞、肿瘤栓塞、脓毒性栓塞、羊水栓塞、导管/金属异物栓塞、滑石粉栓塞及骨水泥 (PMMA) 栓塞的来源与 CTPA 识别思路。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=F-XBaqrLCTQ)
+
+### 4. Embolism Explained: Types, Causes, Pathophysiology & Clinical Management
+* **发布机构**：Spinal Cord
+* **视频时长**：`00:04:49` ｜ **发布日期**：`2026-02-27`
+* **教学定位**：各类非血栓性栓塞病理生理对比速览
+* **核心内容**：简明对比血栓性、脂肪、空气、羊水及脓毒性栓塞的发病机制与临床急诊线索，帮助建立准确的病史-影像关联。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=phjUMsp8FUY)
+
+> **本节缺口说明**：针对**骨水泥 (PMMA) 栓塞、肿瘤血栓性微血管病 (PTTM)** 及**肺动脉原位血栓形成（如肺切除后肺动脉残端血栓、肺静脉血栓伪像）**的独立长篇放射科专项免费视频目前**暂缺适配教学视频**，核心鉴别要点已提炼于文末「科学性审核」。
+
+---
+
+## 9.4 CTPA 误诊原因、伪影陷阱与多模态补充
+> **CTPA Diagnostic Pitfalls, Artifacts, Dual-Energy CT Perfusion & V/Q Scanning**
+>
+> **覆盖核心内容**：**CTPA 假阳性/假阴性四大成因**（患者因素：深吸气引发的**对比剂一过性中断 TIC** 与 Valsalva 效应；技术因素：呼吸/心搏运动伪影、射线硬化、扫描过早/过晚；解剖因素：肺门/支气管旁淋巴结、肺静脉未强化、血管分叉部分容积效应；病理因素：黏液栓阻塞支气管伴邻近血管假象、肺动脉肉瘤）；**双能/光谱 CT 肺灌注碘图 (DECT PBV)** 检出外周微小栓子及辨别线束硬化伪影；**核医学通气-灌注 (V/Q) 显像**判读规范。
+
+### 1. Pitfalls in Interpreting CT Pulmonary Angiograms
+* **发布机构**：Mark Hammer, MD（哈佛医学院/布莱根妇女医院胸部放射学专家）
+* **视频时长**：`00:17:58` ｜ **发布日期**：`2020-03-22`
+* **教学定位**：CTPA 伪影与拟表型避坑必看主课
+* **核心内容**：逐一拆解临床阅片中最易导致过度诊断肺栓塞的各类伪影（对比剂一过性中断 TIC、呼吸/心搏阶梯伪影、肺静脉流空、支气管旁淋巴结、黏液嵌塞）及实用排除技巧。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=0_Z2YIU_Ty0)
+
+### 2. Lung Subtraction versus Dual Energy (ECR 2014)
+* **发布机构**：Canon Medical Systems Europe（欧洲放射学大会 ECR 专题报告）｜**讲者**：Prof. Mathias Prokop（荷兰拉德堡德大学放射科主任，国际 CT 泰斗）
+* **视频时长**：`00:13:22` ｜ **发布日期**：`2014-03-31`
+* **教学定位**：国际 CT 泰斗专讲 / 双能 CT 碘图与肺减影灌注对比
+* **核心内容**：深度剖析常规 CTPA 漏诊亚段小栓子的物理瓶颈，系统比较双能 CT 碘灌注图 (DECT) 与肺减影成像 (Lung Subtraction) 在检出楔形灌注缺损、定位隐匿栓子及判断预后中的优势与局限。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=fVKzBhfXqms)
+
+### 3. A Short Lecture: DECT (Dual Energy CT) in CTPA in the Evaluation of PE
+* **发布机构**：Radiology Courses Online
+* **视频时长**：`00:05:32` ｜ **发布日期**：`2024-09-02`
+* **教学定位**：双能 CT 肺动脉成像临床应用与伪影速览
+* **核心内容**：简明演示双能 CT 在 CTPA 阅片中的三大实战价值：碘图识别外周灌注缺损、低单能级 (40–50 keV) 挽救强化欠佳 CTPA 以及识别心搏/线束硬化所致碘图假性缺损。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=8u1LciDDSo4)
+
+### 4. V/Q Imaging for the Detection of Pulmonary Embolism
+* **发布机构**：Health4TheWorld Academy｜**讲者**：Leonard M. Freeman, MD（阿尔伯特·爱因斯坦医学院核医学泰斗）
+* **视频时长**：`01:02:12` ｜ **发布日期**：`2021-09-10`
+* **教学定位**：核医学大师长课 / V/Q 显像诊断急性 PE 与 CTEPH
+* **核心内容**：系统讲授肺通气/灌注 (V/Q) 显像（含 V/Q SPECT）的原理、修订版 PIOPED 判读标准、不匹配灌注缺损鉴别诊断以及在肾功能不全、碘过敏、妊娠及 CTEPH 筛查中的不可替代作用。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=tuGRzxKvCo0)
+
+### 5. [NM] Ventilation Perfusion (V/Q) Scan | Search Pattern
+* **发布机构**：Search Pattern｜**讲者**：Long Tu, MD（耶鲁大学放射科）
+* **视频时长**：`00:12:06` ｜ **发布日期**：`2022-01-06`
+* **教学定位**：住院医师 V/Q 显像系统阅片模板
+* **核心内容**：提供结构化、可落地的 V/Q 显像阅片顺序（先看胸片对照 → 评估通气相 → 评估灌注相多体位投影 → 判定匹配/不匹配缺损与不确定结果处理）。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=0alPnJuOQI0)
+
+> **本节缺口说明**：针对**无对比剂/对比增强肺动脉 MRA** 用于妊娠期或碘过敏患者排除急性 PE 的独立长篇教学视频目前**暂缺适配教学视频**，临床实操中须注意 MRA 对亚段级小栓子敏感性显著低于 CTPA，仅作为特定高危人群的补充替代方案。
+
+---
+
+## 9.5 肺动脉高压 (PH) 与肺静脉闭塞性疾病 (PVOD / PCH)
+> **Pulmonary Hypertension (2022 ESC/ERS Guidelines), PVOD & PCH**
+>
+> **覆盖核心内容**：**2022 ESC/ERS 肺动脉高压最新血流动力学定义（mPAP > 20 mmHg，PVR > 2 WU）与 5 大临床分类**；肺动脉高压胸片与 CT 征象（主肺动脉干直径 ≥ 29 mm、PA/Ao 比值 > 1.0、节段动脉/伴行支气管比值 > 1.0、右室肥厚与扩大、室间隔左偏“D 字征”）；**肺静脉闭塞性疾病 (PVOD) 与肺毛细血管瘤病 (PCH)** 的 HRCT 核心三联征（**光滑小叶间隔增厚 + 模糊小叶中心磨玻璃结节 + 纵隔淋巴结肿大**，伴肺动脉高压而左心房/主肺静脉正常）及**严禁盲目使用肺动脉高压靶向扩血管药（诱发致命肺水肿）**的临床警示。
+
+### 1. X-ray and CT for Evaluation of Pulmonary Hypertension
+* **发布机构**：ask pvri（国际肺血管研究院 PVRI 官方频道）｜**讲者**：Prof. Sanjeev Sharma（全印医学科学研究所 AIIMS 心血管放射科主任）
+* **视频时长**：`00:41:29` ｜ **发布日期**：`2020-05-22`
+* **教学定位**：国际权威肺血管组织长课 / 肺动脉高压 X 线与 CT 全景评估
+* **核心内容**：系统讲解胸片与多排螺旋 CT 在肺动脉高压检出、病因分群鉴别（1–5 型影像线索）以及右心功能形态学评估中的规范化应用。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=S07q48J4e5o)
+
+### 2. Role of CT in Assessment of Pulmonary Hypertension - A Quick Summary
+* **发布机构**：Dr Vimal Raj（资深心血管放射学专家）
+* **视频时长**：`00:12:37` ｜ **发布日期**：`2021-11-20`
+* **教学定位**：放射科肺动脉高压 CT 阅片与报告框架速览
+* **核心内容**：提炼肺动脉高压 CT 定量测量标准、PAH/左心/肺病/CTEPH 分类鉴别线索及结构化报告必报内容。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=8XnmeXId-9k)
+
+### 3. Inside Your Heart: Pulmonary Hypertension, 2022 ESC & Sotatercept ZENITH | Cardiology Ep. 80
+* **发布机构**：Ayman Battisha, MD
+* **视频时长**：`00:14:20` ｜ **发布日期**：`2026-12-18`
+* **教学定位**：2022 ESC/ERS 肺高压指南新定义与 5 大分群高密度更新
+* **核心内容**：精准同步 **2022 ESC/ERS 指南**将 PH 界值下调至 `mPAP > 20 mmHg`、毛细血管前 PH 界值 `PVR > 2 WU`，清晰梳理 1–5 群鉴别、V/Q 必筛 CTEPH 及避免在 2 群左心肺高压误用 1 群靶向药等临床红线。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=Rzninhx33Es)
+
+### 4. Pulmonary Hypertension Explained | New Definition, 5 Groups and Diagnosis (ESC/ERS)
+* **发布机构**：Clinical Sketch
+* **视频时长**：`00:13:08` ｜ **发布日期**：`2026-11-15`
+* **教学定位**：2022 ESC/ERS 指南三步诊断路径与右室重构可视化精讲
+* **核心内容**：结合三维动画演示右室压力超负荷（肥厚、扩张、室间隔变平与左室 D 字征），系统串联超声概率分级、V/Q、CT、CMR 及右心导管三步诊断算法。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=C_qw313zJlA)
+
+### 5. STR Cardiothoracic Case Webinar 12/3/2020 (Severe PH from PVOD)
+* **发布机构**：Society of Thoracic Radiology (STR) / Jeffrey Kanne, MD
+* **视频时长**：`01:01:16` ｜ **发布日期**：`2020-12-03`
+* **教学定位**：STR 学会实战病例（请定位至 `00:00–04:09` 观看 PVOD 经典高分辨 CT 病例）
+* **核心内容**：直观展示肺静脉闭塞性疾病 (PVOD) 在胸部 CT 上的典型三联征（肺动脉显著扩张伴光滑小叶间隔增厚、小叶中心磨玻璃影及纵隔淋巴结肿大）。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=1GUhR29Lq1E)
+
+### 6. Pulmonary Veno-Occlusive Disease (PVOD) - Deep Dives in Pulmonary Pathology
+* **发布机构**：6Patterns（梅奥诊所肺病理-影像多学科团队）
+* **视频时长**：`00:13:21` ｜ **发布日期**：`2020-10-05`
+* **教学定位**：PVOD 影像-病理对照深度解析
+* **核心内容**：从肺小静脉纤维闭塞病理机制出发，深入解释为何 PVOD 在 HRCT 上呈现出酷似左心衰竭的肺间质水肿表现但左心房与肺毛细血管楔压正常。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=J4Xe5w1dCcs)
+
+### 7. Pulmonary Capillary Hemangiomatosis (PCH) - Deep Dives in Pulmonary Pathology
+* **发布机构**：6Patterns（梅奥诊所肺病理-影像多学科团队）
+* **视频时长**：`00:15:34` ｜ **发布日期**：`2020-10-19`
+* **教学定位**：PCH 影像-病理对照解析（与 PVOD 同谱系疾病）
+* **核心内容**：阐明肺毛细血管瘤病 (PCH) 与 PVOD 在 2022 ESC/ERS 分类中归属同一亚群（伴静脉/毛细血管受累特征的 PAH）的病理重叠及弥漫小叶中心磨玻璃结节 CT 特征。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=s65wTnXs0nY)
+
+---
+
+## 9.6 肺血管先天异常、瘤样病变、血管炎与肿瘤
+> **Congenital Pulmonary Vascular Anomalies, Aneurysms, Vasculitis & Primary Pulmonary Artery Sarcoma**
+>
+> **覆盖核心内容**：**肺动静脉畸形 (PAVM)**（单纯型 vs 复杂型、与遗传性出血性毛细血管扩张症 HHT/Osler-Weber-Rendu 综合征关联、供血动脉径 ≥ 2–3 mm 栓塞预防脑脓肿与反常栓塞）；**肺隔离症 (Pulmonary Sequestration)**（叶内型 vs 叶外型、体动脉异常供血与静脉引流鉴别）；**肺动脉瘤与假性动脉瘤**（Rasmussen 结核空洞壁假性动脉瘤、Hughes-Stovin 综合征、白塞病）；**肺血管炎**（肉芽肿性多血管炎 GPA、嗜酸性肉芽肿性多血管炎 EGPA、显微镜下多血管炎 MPA、白塞病、抗 GBM 病）；**原发性肺动脉肉瘤**（与急性/慢性肺栓塞鉴别——“管腔膨胀扩张征”、血管外侵犯、不均匀强化及 FDG-PET 显著高代谢）。
+
+### 1. Pulmonary Arteriovenous Malformations: Disease, Economic Burden, and Treatment Options
+* **发布机构**：HMP Global（血管与介入医学继续教育）
+* **视频时长**：`00:54:55` ｜ **发布日期**：`2019-03-01`
+* **教学定位**：肺动静脉畸形 (PAVM) 与 HHT 影像诊断及介入栓塞长课
+* **核心内容**：全面覆盖 PAVM 解剖分型、增强与平扫 CT 精准测量供血动脉管径、发泡超声筛查、反常脑栓塞/脑脓肿风险以及经导管弹簧圈/血管塞栓塞治疗与术后再通随访。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=KTlPtQ6jZII)
+
+### 2. Chest X-ray: Pulmonary AVM You Must Not Miss
+* **发布机构**：BW's Radiology Education
+* **视频时长**：`00:03:00` ｜ **发布日期**：`2026-03-20`
+* **教学定位**：胸片 PAVM 典型征象与避坑微课
+* **核心内容**：聚焦胸片上易被误诊为孤立性肺结节（甚至贸然穿刺引发致命大咯血）的肺动静脉畸形识别要点——寻找连接肺门的迂曲增粗供血动脉与引流静脉。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=LAvDkkEs5pA)
+
+### 3. Classic Intralobar Sequestration on CT
+* **发布机构**：Jonathan Chung, MD（芝加哥大学医学中心胸部放射科主任）
+* **视频时长**：`00:01:56` ｜ **发布日期**：`2020-08-06`
+* **教学定位**：权威胸部放射学家精讲 / 叶内型肺隔离症 CTA 特征
+* **核心内容**：结合经典病例快速示范下叶后基底段囊实性病变及直接起自胸/腹主动脉的异常体循环供血动脉在 CTA 上的确诊要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=l2Bqh9IlPro)
+
+### 4. CT Evaluations of Pulmonary Artery Aneurysms - Part 1
+* **发布机构**：CTisus（约翰斯·霍普金斯大学影像团队）｜**讲者**：Elliot K. Fishman, MD
+* **视频时长**：`00:16:36` ｜ **发布日期**：`2025-08-11`
+* **教学定位**：2025 CTisus 肺动脉瘤与假性动脉瘤系统专题课
+* **核心内容**：通过高分辨 CTA 与三维重建病例，系统讲解肺动脉真性动脉瘤（肺高压、先心病、马方、白塞病）与假性动脉瘤（创伤、导管损伤、感染/Rasmussen 动脉瘤）的形态鉴别与破裂预警。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=7QK1vfxkgZ8)
+
+### 5. Imaging in Pulmonary Vasculitis: When Do We Blame the Vessels?
+* **发布机构**：Society of Chest Imaging and Interventions (SCII)｜**讲者**：Muthu Kumar Sakthivel, MD（北卡罗来纳大学教堂山分校心胸放射科助理教授）
+* **视频时长**：`00:58:15` ｜ **发布日期**：`2024-04-12`
+* **教学定位**：肺血管炎全谱系 CT 鉴别长篇大师课（对标 Chapel Hill 新命名）
+* **核心内容**：按大/中/小血管受累系统梳理**大动脉炎、白塞病（肺动脉瘤伴原位血栓）、GPA（原 Wegener，多发空洞结节与气道狭窄）、EGPA（原 Churg-Strauss，游走性浸润与哮喘）、MPA（弥漫性肺泡出血）及抗 GBM 病**的胸部影像特征与鉴别思路。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=uh4TzSBNuOw)
+
+### 6. Pulmonary Artery Sarcoma
+* **发布机构**：CTisus（约翰斯·霍普金斯大学影像团队）｜**讲者**：Elliot K. Fishman, MD
+* **视频时长**：`00:02:33` ｜ **发布日期**：`2023-10-10`
+* **教学定位**：原发性肺动脉肉瘤 CT 鉴别精要病例
+* **核心内容**：展示酷似大面积骑跨型肺栓塞的原发性肺动脉内膜肉瘤病例，强调肿块占据主肺动脉/瓣膜区、使管腔膨胀扩张、跨壁侵犯及抗凝无效等核心鉴别线索。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=I0A2YcRHEIc)
+
+> **关联教学视频提示**：
+> * 原发性肺动脉肉瘤的更多真实病例对比亦见「模块 5.5 — *CT Detection and Evaluation of Cardiac Masses - Part 3*（`10:09–12:20`）」。
+> * 先天性**肺动脉近段中断**与**左肺动脉吊带**详见「模块 7.3 — *Localized Blood Flow: Rings and Slings*」；**弯刀综合征与肺静脉异位引流**详见「模块 7.2」。
+
+---
+
+## 本模块科学性审核与国际指南更新要点
+
+1. **2022 ESC/ERS 肺动脉高压 (PH) 血流动力学定义重大下调与 CTEPD 新概念**：
+   * 原始教材沿用的旧标准为 `mPAP ≥ 25 mmHg`，**2022 ESC/ERS 指南已正式将肺动脉高压诊断门槛下调至静息 `mPAP > 20 mmHg`**，毛细血管前肺动脉高压（含 PAH、肺病相关 PH、CTEPH）的肺血管阻力界值由 > 3 WU 下调至 **`PVR > 2 WU`**（同时 `PAWP ≤ 15 mmHg`）。
+   * 正式区分 **CTEPD（慢性血栓栓塞性肺疾病，静息无肺动脉高压但存在慢性血栓阻塞及运动受限）**与 **CTEPH（合并静息肺动脉高压）**；对所有不明原因肺动脉高压患者，**V/Q 显像仍是排除 CTEPH 的首选筛查工具**（阴性预测值近 100%，单凭常规 CTPA 阴性不足以完全排除远端小血管 CTEPH）。
+2. **肺血管炎国际标准命名全面更新（Chapel Hill 命名共识 CHCC）**：
+   * 修正《肺血管影像图谱》原书目录中沿用的旧人名命名[cite: 42]：
+     * `Wegener 肉芽肿` → **肉芽肿性多血管炎 (Granulomatosis with Polyangiitis, GPA)**
+     * `Churg-Strauss 综合征` → **嗜酸性肉芽肿性多血管炎 (Eosinophilic Granulomatosis with Polyangiitis, EGPA)**
+     * `过敏性紫癜` → **IgA 血管炎 (IgA Vasculitis, IgAV)**
+     * `Goodpasture 综合征` → **抗肾小球基底膜病 (Anti-GBM Disease)**
+3. **CTPA 两大高频致命陷阱——TIC 伪影与原发性肺动脉肉瘤**：
+   * **对比剂一过性中断 (Transient Interruption of Contrast, TIC)**：多见于年轻/妊娠期患者扫描前深吸气，导致下腔静脉未强化血液瞬间涌入右心稀释肺动脉对比剂，形成弥漫性或局灶性低密度假象。识别关键在于观察**同层面升主动脉与肺动脉远端强化良好，仅肺动脉中段或下叶分支强化短暂中断**，必要时嘱患者浅吸气或呼气末屏气复查。
+   * **原发性肺动脉内膜肉瘤 vs 肺栓塞**：凡见主肺动脉/左右肺动脉干巨大充盈缺损、**跨肺动脉瓣或右室流出道生长、使受累管腔膨胀性增粗（“管壁蚀刻征 Wall Eclipsing Sign”）、延迟期轻度不均匀强化或突破管壁侵犯纵隔**，且抗凝后无缩小甚至进展者，必须高度警惕肺动脉肉瘤，推荐 **CMR（增强及 DWI）与 18F-FDG PET-CT** 进一步定性。
+4. **PVOD / PCH 的 HRCT 识别与临床用药生死红线**：
+   * 在 2022 ESC/ERS 分类中，PVOD 与 PCH 合并归类为 **1.6 亚群（伴显著肺静脉/毛细血管受累特征的 PAH）**。
+   * 放射科医师在肺动脉高压患者的胸部 CT 上若同时发现 **“光滑小叶间隔增厚 + 模糊小叶中心磨玻璃结节 + 纵隔淋巴结肿大”** 三联征且左心大小正常，必须在报告中明确提示 **PVOD/PCH 可能**——因为对该类患者贸然启动标准 1 群 PAH 扩血管靶向药（如前列环素、ERA、PDE5i），会因肺动脉扩张而毛细血管后回流受阻诱发**致命性急性肺水肿**。
+5. **非血栓性栓塞与肺动静脉畸形 (PAVM) 的临床警示**：
+   * **骨水泥 (PMMA) 肺栓塞**：见于椎体成形术 (PVP/PKP) 后，CT 平扫/肺窗即可见肺动脉分支内**极高密度（> 1000 HU）树枝状铸型影**，切忌误认为血管钙化或金属伪影。
+   * **肺动静脉畸形 (PAVM)**：即使孤立、无症状，只要胸片或平扫 CT 见境界清楚肺结节伴明显粗大血管影相连，**严禁未经增强 CT 排查即行经皮肺穿刺活检**，以免引发灾难性大咯血或脑空气栓塞。
 [返回总目录](../README.md)
