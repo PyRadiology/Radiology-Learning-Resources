@@ -1,5 +1,7 @@
 # 妇科影像学（Gynecologic Imaging）
 
+**临床阅片入口**：[妇科征象与鉴别诊断](../征象导向诊断.md#female-findings) — 从异常征象出发，练习鉴别诊断。
+
 妇科影像学（Gynecologic Imaging / Female Pelvic Imaging）教学视频索引，涵盖盆腔 MRI、子宫、宫颈、卵巢及附件病变、O-RADS 与妇科肿瘤影像分期。
 
 ## 《妇科影像诊断学（第 2 版）》教学视频与指南配套目录
