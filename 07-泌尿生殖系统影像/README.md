@@ -1,5 +1,7 @@
 # 泌尿生殖系统影像（Genitourinary Imaging）
 
+**临床阅片入口**：[影像征象与鉴别诊断（Imaging Findings）](征象导向诊断.md) — 从异常征象出发，练习鉴别诊断。
+
 Genitourinary Imaging
 
 泌尿生殖系统影像学（Genitourinary Radiology）学习索引，按泌尿系统、男科及妇科影像分类，提供 CT、MRI、超声相关教学资源与指南入口。
