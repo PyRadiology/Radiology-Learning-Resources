@@ -36,6 +36,7 @@
 | :--- | :--- | :--- | :--- | :---: |
 | 正常胸部 X 线片 | `[Müller]` 第 1 章 (p.3–28) | [Chest X-ray: Introduction and Approach](https://www.youtube.com/watch?v=2scYh2J4GRY) <br> [Chest X-ray Anatomy](https://www.youtube.com/watch?v=wI2wC-trYxM) | Navigating Radiology <br> Radiology Tutorials | 27:24 <br> 24:44 |
 | 正常胸部 CT 与支气管肺段解剖 | `[Müller]` 第 2 章 (p.29–68) | [Introduction to CT Chest - Anatomy and Approach](https://www.youtube.com/watch?v=tJPfcmA-WWs) <br> [Lobar and Segmental Lung Anatomy on CT](https://www.youtube.com/watch?v=HHYzFgJ7sjU) | Navigating Radiology <br> Thoracic Radiology | 36:54 <br> 09:05 |
+| 次级肺小叶正常解剖（先修） | `[Webb]` 第 1–2 章 | [The Secondary Pulmonary Lobule](https://www.youtube.com/watch?v=_r7muCVdG_E) | Thoracic Radiology | — |
 | HRCT 技术、协议、伪影与次级肺小叶解剖 | `[Webb]` 第 1–2 章 (p.3–67) | [How to Read a CT Chest: Protocols, Windows & Systematic Approach](https://www.youtube.com/watch?v=8Ju8LrKkFTc) <br> [HRCT: Centrilobular Disease](https://www.youtube.com/watch?v=gUfj64me3XQ) | Pulmonology Insights <br> STR (**Dr. David Naidich**) | 19:48 <br> 16:03 |
 | HRCT 模式：线影及网影 | `[Webb]` 第 3 章 (p.80–109) | [Framework for Reticular & Septal Interstitial Patterns in the Lung](https://www.youtube.com/watch?v=a3i-GoHPeI0) | Radiology Frameworks | 34:39 |
 | HRCT 模式：多发结节分布算法 | `[Webb]` 第 4 章 (p.116–145) | [Algorithmic Approach to Multiple Lung Nodules](https://www.youtube.com/watch?v=TYiERbT9X_s) | Thoracic Radiology | 10:28 |
@@ -161,6 +162,11 @@
 
 ## 模块 8：心血管、肺血管疾病与肺水肿
 
+**正常影像先修（零基础）**
+
+- **胸部血管及心脏断层解剖**：[Chest Anatomy on actual CT Scan Simplified with Labels](https://www.youtube.com/watch?v=uoeIrQXjwcI)（Medcrine）
+- **正常心脏 CT**：[How to identify normal heart structures on a cardiac CT scan](https://www.youtube.com/watch?v=NSHm-fl5Vsg)（Medmastery；本模块原有视频）
+
 | 主题 | 精选出处与页码 | 适配 YouTube 视频 | 频道 / 讲者 | 时长 |
 | :--- | :--- | :--- | :--- | :---: |
 | 主动脉与大血管疾病（急性主动脉综合征、动脉瘤、大动脉炎、SVC 梗阻） | `[DI]` 第九部分 (p.732–752) | [CT: Thoracic Aorta](https://www.youtube.com/watch?v=MPwR1Bi6h0Q) <br> [Acute Aortic Syndromes](https://www.youtube.com/watch?v=cIQdzUgU79o) | STR (Dr. Diana Litmanovich) <br> ARRS (Dr. Christopher Lee) | 18:59 <br> 21:26 |
@@ -201,6 +207,12 @@
 ---
 
 ## 模块 10：胸膜、胸壁与膈肌疾病
+
+**正常影像先修（零基础）**
+
+- **胸膜及胸膜腔基础解剖**：[Pleural Space: Part 1 of 3](https://www.youtube.com/watch?v=mD9goLXYhYU)（FSUMedMedia（Florida State University College of Medicine））
+- **正常胸部超声与胸膜识别**：[Basics and Probe Selection: Lung Ultrasound, Part 1](https://www.youtube.com/watch?v=tYUve9VrycE)（Harvard Medical School Continuing Education）
+- **正常膈肌与膈肌麻痹超声对照**：[Ultrasonography of Normal and Paralyzed Diaphragms](https://www.youtube.com/watch?v=ci4E3ELjnlY)（NEJM Group）
 
 | 主题 | 精选出处与页码 | 适配 YouTube 视频 | 频道 / 讲者 | 时长 |
 | :--- | :--- | :--- | :--- | :---: |
