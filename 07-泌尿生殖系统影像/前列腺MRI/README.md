@@ -1,5 +1,7 @@
 # 前列腺 MRI 学习资源（Prostate MRI）
 
+**临床阅片入口**：[前列腺 MRI 征象与鉴别诊断](../征象导向诊断.md#male-findings) — 从异常征象出发，练习鉴别诊断。
+
 Prostate MRI Learning Resources
 
 前列腺磁共振（Prostate MRI）专题教学资源，涵盖前列腺分区解剖、扫描序列、PI-RADS、良恶性病变鉴别及前列腺癌影像分期。
