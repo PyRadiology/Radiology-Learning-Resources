@@ -19,6 +19,12 @@
 
 ---
 
+## 零基础先修：脊柱与脊髓解剖、正常影像
+
+- **脊柱三维解剖**：[Vertebral Column - Introduction | 3D Anatomy Tutorial](https://www.youtube.com/watch?v=s8WfisaAY6Q)（AnatomyZone）。
+- **正常颈椎骨性影像解剖**：[Cervical Spine Anatomy Explained (Bony Anatomy on Imaging)](https://www.youtube.com/watch?v=7saf9yyb4FM)（Radiology Tutorials；原有视频）。
+- **脊柱和脊髓 MRI 解剖与序列**：[How to Read Spine MRI: Anatomy & Approach](https://www.youtube.com/watch?v=8vfJf_KADWI)（Navigating Radiology；原有视频，04:02 起序列，09:18 起解剖）。
+
 ## 一、分章教学视频列表（第 1–24 章）
 
 ### 第 1 章：脊柱、脊髓和颅颈连接部先天畸形
