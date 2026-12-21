@@ -74,6 +74,10 @@
 
 ## 第5部分 腮腺间隙
 
+**正常影像先修（零基础）**
+
+- **涎腺正常 CT 解剖**：[SALIVARY GLANDS: CT ANATOMY TIPS](https://www.youtube.com/watch?v=bu2afXRRidE)（Barton F. Branstetter；本部分原有视频）
+
 - **P72 腮腺间隙概述** → [Imaging of the Salivary Glands (Part - 1)](https://www.youtube.com/watch?v=gb7Poig8QBE)｜作者：Revise Radiology｜时长：16:14｜年份：2023
 - **感染性和炎性疾病**
   - **P76 急性腮腺炎** → [Salivary Glands Ultrasound Normal Vs Abnormal Images](https://www.youtube.com/watch?v=poGrtzLVDLk)｜作者：Dr. Sam's Imaging Library｜时长：08:29｜年份：2023
@@ -159,6 +163,10 @@
 ---
 
 ## 第10部分 内脏间隙
+
+**正常影像先修（零基础）**
+
+- **颈部正常超声入门**：[BASICS OF NECK ULTRASOUND | LYMPH NODES | THYROID GLAND](https://www.youtube.com/watch?v=dInDrV5kP1g)（Dr. Sanjeev Mani；关联教学视频）
 
 - **P220 内脏间隙概述** → [Infrahyoid Neck](https://www.youtube.com/watch?v=Dn7-jsMxk18)｜作者：Nicholas A. Koontz, MD｜时长：1:34:24｜年份：2020
 - **炎性疾病**
@@ -315,6 +323,10 @@
   - 🎥 视频：[Imaging of Oral Cavity Cancer - Complete Lecture](http://www.youtube.com/watch?v=34XDwfgKgOk) | 👤 作者/频道：Health4TheWorld Academy | ⏱ 时长：`34:48` | 📅 发布：`2019-10`
 
 ## 第 15 部分 下颌骨-上颌骨及颞下颌关节
+
+**正常影像先修（零基础）**
+
+- **颞下颌关节影像解剖**：[Temporomandibular Joint 1](https://www.youtube.com/watch?v=H8VEsxqYxx0)（Barton Branstetter；本页原有视频），先看前半段解剖，再学退变。
 
 | 页码 | 图书目录条目 | YouTube 视频直链（原始地址） | 作者 / 频道 | 时长 | 年份 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -714,6 +726,10 @@
 
 ## 第 24 部分 颅底和面部创伤
 
+**正常影像先修（零基础）**
+
+- **面骨正常 CT 解剖**：[Facial Bones | Viscerocranium Anatomy | Radiology Anatomy Part 1 | CT Brain](https://www.youtube.com/watch?v=1ga5AZl5iIw)（Radiology Tutorials）
+
 | 页码 | 图书目录条目 | YouTube 视频直链（原始地址） | 作者 / 频道 | 时长 | 年份 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 964 | 颅底和面部创伤概述 | [Recognizing Facial Fractures on CT Scans](http://www.youtube.com/watch?v=TgefcFjPZ_c) | Clover Learning | 07:27 | 2025 |
@@ -933,6 +949,10 @@
 ---
 
 ## 第 26 部分 桥小脑角-内耳道
+
+**正常影像先修（零基础）**
+
+- **内耳道正常 MRI 解剖**：[Anatomy of the Internal Auditory Canal - Inner Ear MRI](https://www.youtube.com/watch?v=7PPuPNBRfoc)（Medality；Dr. David Yousem）
 
 ### 简介和概述
 
