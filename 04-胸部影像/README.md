@@ -1,5 +1,7 @@
 # 胸部影像学（Thoracic Imaging）
 
+**临床阅片入口**：[影像征象与鉴别诊断（Imaging Findings）](#thoracic-findings) — 从异常征象出发，练习鉴别诊断。
+
 胸部影像诊断学习资源，涵盖胸部 X 线、肺部 CT、高分辨率 CT（HRCT）、肺结节、肺肿瘤、间质性肺病（ILD）、气道疾病及纵隔疾病的教学视频与鉴别诊断。
 
 > **合并书目与代号说明**
@@ -243,10 +245,14 @@
 | :--- | :--- | :--- | :--- | :---: |
 | 常见肺部疾病 HRCT 特征汇总与综合病例考核 | `[Webb]` 第 24 章 (p.748) | [CT Patterns of Lung Disease](https://www.youtube.com/watch?v=OR3D44fLlm0) <br> [Interstitial Lung Disease \| Chest Radiology Board Review](https://www.youtube.com/watch?v=2FfTf8FC8oA) | Medality (Dr. Jannette Collins) <br> Radiology Frameworks | 1:08:00 <br> 52:29 |
 
+<a name="thoracic-findings"></a>
+
 ### 独立鉴别诊断专题
 
 | 入口征象 | 读片时先比较 | 关联教学视频 |
 | --- | --- | --- |
+| 胸片右上叶不张伴逆 S 征（Golden S sign） | 观察水平裂移位及肺门中央阻塞性肿块；优先警惕中央型肺癌，亦可由淋巴结或其他肿块引起。不是肺癌特异征。 | [Golden S sign - radiology video tutorial (x-ray)](https://www.youtube.com/watch?v=u7Ge-uNFdrk)（Radiology Channel；新增） |
+| 孤立肺结节或肿块 | 先辨实性/亚实性、边缘、钙化、大小及既往变化；鉴别炎症、良性结节和肿瘤。 | [Framework for Nonspecific Lung Nodules & Masses](https://www.youtube.com/watch?v=rWSEH2fwl4k)（原有视频） |
 | 磨玻璃影、实变或铺路石征 | 起病速度、局灶或弥漫、重力依赖及伴随间隔增厚。比较水肿、感染、出血、机化性肺炎和肺泡蛋白沉积症 | [STR：实变与急性肺损伤](https://www.youtube.com/watch?v=yEFqCkwZH3k) |
 | 树芽征、弥漫微结节 | 先分小叶中心、淋巴周围或随机分布。小叶中心分布再追踪气道与误吸线索 | [STR：小叶中心病变](https://www.youtube.com/watch?v=gUfj64me3XQ) |
 | 马赛克衰减 | 比较高低衰减区内血管口径，结合呼气相，区分气道、血管和实质病变 | [STR：马赛克衰减](https://www.youtube.com/watch?v=sSwUNNTc97o) |
@@ -256,6 +262,13 @@
 | 肺炎样实变与肿瘤 | 比较前片、气道通畅性、局灶性和范围变化。单个空气支气管征不能定性 | [STR：肺癌典型与非典型 CT](https://www.youtube.com/watch?v=AnBciKH4Voo) |
 | 肺门增大、纵隔淋巴结或肿块 | 先区分血管、淋巴结与其他肿块，再看 ITMIG 分区、成分及邻近结构关系 | [纵隔分区](https://www.youtube.com/watch?v=SxBRRBFG1Gc) |
 | 良恶性胸膜病变 | 比较胸膜结节、环周或纵隔胸膜受累、积液及侵袭征象。脓胸等炎性病变可有重叠 | [胸膜疾病](https://www.youtube.com/watch?v=nERzyH5AKcY) |
+
+<details>
+<summary>逆 S 征科学性提醒（点击展开）</summary>
+
+[Insights into Imaging：Chest imaging using signs, symbols, and naturalistic images](https://pmc.ncbi.nlm.nih.gov/articles/PMC6893008/)。需结合中央阻塞病因与临床，不能只凭逆 S 征确诊肺癌。新增视频为原始播放地址，未逐一完整观看及实测地区播放。
+
+</details>
 
 ### 综合病例自测
 
