@@ -75,6 +75,12 @@
 
 ## 第三篇 宫颈（第 45–55 章）
 
+**正常影像先修（零基础）**
+
+- **宫颈三维解剖**：[Clinical Reproductive Anatomy - Cervix - 3D Anatomy Tutorial](https://www.youtube.com/watch?v=xR11HMCFuME)（AnatomyZone）
+- **正常宫颈超声（01:06:24 起）**：[Gynecological & Obstetric Ultrasound Normal Vs Abnormal Scan](https://www.youtube.com/watch?v=GTtYvrKxQgw&t=3984s)（Dr. Sam's Imaging Library；第一篇原有视频）
+- **正常女性盆腔 MRI 信号（10:48 起）**：[Introduction to Gyne MRI (Female Pelvis): Case-Based Course](https://www.youtube.com/watch?v=9rT9L1GlwzU&t=648s)（Navigating Radiology；第一篇原有视频）
+
 | 对应章节 | 推荐视频（直达链接） | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
 | :--- | :--- | :--- | :---: | :---: | :--- |
 | 第 45、49 章 宫颈癌 FIGO 2018 权威精讲 | ['An overview of the new FIGO classification of cervical cancer' by Dr Rosemarie Forstner](https://www.youtube.com/watch?v=Lyb4fHNqHQE) | 剑桥大学放射科 *(Dr. Rosemarie Forstner)* | 38:43 | 2022 | **ESUR 女性盆腔指南核心作者亲授**：详解 FIGO 2018 新分期、保育手术（距宫颈内口距离）MRI 测量、宫旁低信号环判读、IIIC1r/2r 淋巴结、PET/CT 价值及膀胱大疱性水肿陷阱。 |
@@ -89,6 +95,11 @@
 ---
 
 ## 第四篇 阴道和外阴（第 56–79 章）
+
+**正常影像先修（零基础）**
+
+- **阴道与外阴基础解剖**：[Female Pelvic Anatomy: Vulva vs Vagina](https://www.youtube.com/watch?v=2P3HyjHY6ec)（Proactive Pelvic Health Centre；大体解剖介绍）
+- **女性盆腔正常 MRI 解剖**：[MRI anatomy of the female pelvis with Silvia Magnaldi](https://www.youtube.com/watch?v=ZaVOqqp28M0)（Dr. Silvia Magnaldi；盆腔整体 MRI 入门，非外阴专项）
 
 | 对应章节 | 推荐视频（直达链接） | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
 | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -105,6 +116,11 @@
 ---
 
 ## 第五篇 卵巢（第 80–118 章）
+
+**正常影像先修（零基础）**
+
+- **正常妇科影像解剖（子宫、输卵管、卵巢）**：[Gynecologic Radiology Anatomy](https://www.youtube.com/watch?v=sD-aFMQxT08)（Radiology Education by Joseph W. Owen, MD）
+- **卵巢正常超声（55:35 起）**：[Gynecological & Obstetric Ultrasound Normal Vs Abnormal Scan](https://www.youtube.com/watch?v=GTtYvrKxQgw&t=3335s)（Dr. Sam's Imaging Library；第一篇原有视频）
 
 | 对应章节 | 推荐视频（直达链接） | 讲者 / 机构 | 时长 | 年份 | 核心亮点与适配说明 |
 | :--- | :--- | :--- | :---: | :---: | :--- |
