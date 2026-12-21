@@ -2879,4 +2879,715 @@
 5. **非血栓性栓塞与肺动静脉畸形 (PAVM) 的临床警示**：
    * **骨水泥 (PMMA) 肺栓塞**：见于椎体成形术 (PVP/PKP) 后，CT 平扫/肺窗即可见肺动脉分支内**极高密度（> 1000 HU）树枝状铸型影**，切忌误认为血管钙化或金属伪影。
    * **肺动静脉畸形 (PAVM)**：即使孤立、无症状，只要胸片或平扫 CT 见境界清楚肺结节伴明显粗大血管影相连，**严禁未经增强 CT 排查即行经皮肺穿刺活检**，以免引发灾难性大咯血或脑空气栓塞。
+
+# 模块 10：弓上动脉、内脏血管与外周动脉疾病
+> **Module 10: Supra-Aortic, Visceral & Peripheral Arterial Diseases**
+
+本模块整合自《心血管影像诊断学（第2版）》《心血管放射诊断学》《牛津心血管 CT 成像（第2版）》《CT 血管造影图谱（第2版）》《全身 CT 血管成像诊断学（第2版）》及《血管与介入影像病例点评 171 例》颅外颈动脉、上肢、肾血管、肠系膜及下肢动脉相关章节，并参照 **ACR、RSNA、AJNR、SCBT-MR/SABI、2024 ESC 外周动脉与主动脉疾病指南及 2024 ACC/AHA 下肢动脉疾病 (PAD) 指南**进行体系重构与规范更新。
+
+---
+
+## 模块目录导航 (Table of Contents)
+
+- [模块概览](#模块概览)
+- [10.1 颅外段颈动脉与椎动脉病变](#101-颅外段颈动脉与椎动脉病变)
+- [10.2 锁骨下动脉与上肢动脉疾病](#102-锁骨下动脉与上肢动脉疾病)
+- [10.3 肾动脉与肾血管疾病](#103-肾动脉与肾血管疾病)
+- [10.4 肠系膜及内脏动脉疾病](#104-肠系膜及内脏动脉疾病)
+- [10.5 下肢动脉疾病与术后评估](#105-下肢动脉疾病与术后评估)
+- [本模块科学性审核与国际指南更新要点](#本模块科学性审核与国际指南更新要点)
+
+---
+
+## 模块概览
+
+| 节次 | 专题名称 | 英文检索关键词 (SEO) | 适配视频数 |
+| :--- | :--- | :--- | :---: |
+| **10.1** | 颅外段颈动脉与椎动脉病变 | Carotid Stenosis NASCET, Carotid Plaque-RADS, Carotid & Vertebral Artery Dissection, Biffl Scale | 6 |
+| **10.2** | 锁骨下动脉与上肢动脉疾病 | Upper Extremity CTA, Subclavian Steal Syndrome, Thoracic Outlet Syndrome (TOS), Arterial Compression | 3 |
+| **10.3** | 肾动脉与肾血管疾病 | Renal Artery Stenosis CTA, Fibromuscular Dysplasia (FMD), Renal Doppler, Renovascular Hypertension | 4 |
+| **10.4** | 肠系膜及内脏动脉疾病 | Acute Mesenteric Ischemia CT, MALS, Visceral Artery Aneurysm, Splenic Pseudoaneurysm, GI Bleed CTA | 6 |
+| **10.5** | 下肢动脉疾病与术后评估 | Lower Extremity CTA Runoff, Peripheral Arterial Disease (PAD), Acute Limb Ischemia, Popliteal Entrapment | 3 |
+
+---
+
+## 10.1 颅外段颈动脉与椎动脉病变
+> **Extracranial Carotid & Vertebral Artery Diseases (NASCET, Plaque-RADS & Dissection)**
+>
+> **覆盖核心内容**：头颈部 CTA 标准化系统阅片顺序；颈内动脉粥样硬化狭窄 **NASCET 径线测量法**（严禁混淆径线狭窄率与面积狭窄率）与近闭塞 (Near-Occlusion) 识别；**Carotid Plaque-RADS** 易损斑块评分（溃疡、斑块内出血 IPH、富含脂质坏死核）；颅外段颈/椎动脉自发性与创伤性夹层（CTA“鼠尾征/火焰征”、MRI T1 抑脂管壁高信号新月征）及 **Biffl (Denver) 钝性脑血管损伤 I–V 级分级**。
+
+### 1. How to Read a CT Angiogram (CTA) of the Head and Neck
+* **发布机构**：LearnNeuroradiology（神经放射学权威教学平台）
+* **视频时长**：`00:17:55` ｜ **发布日期**：`2021-02-02`
+* **教学定位**：住院医师必看 / 头颈 CTA 标准化阅片模板
+* **核心内容**：建立结构化头颈 CTA 阅片顺序（先非血管结构，再由右至左系统追踪颈总/颈内动脉及双侧椎动脉），避免遗漏颅外段狭窄、夹层与偶发占位。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=R-ivlJR2qGQ)
+
+### 2. CTA Carotid Plaque-RADS
+* **发布机构**：AJNR（《美国神经放射学杂志》官方频道）｜**讲者**：Francis Deng, MD
+* **视频时长**：`00:17:33` ｜ **发布日期**：`2026-05-28`
+* **教学定位**：2026 AJNR 官方前沿解读 / 超越狭窄率的颈动脉易损斑块评分
+* **核心内容**：系统讲解基于 CTA 的 **Carotid Plaque-RADS** 分级体系，解析斑块溃疡、低衰减脂质核等易损特征在轻中度狭窄患者卒中风险分层中的增量价值与读片者间一致性。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=unpjU0CUsHI)
+
+### 3. Vascular Imaging of the Head and Neck - Case D
+* **发布机构**：LearnNeuroradiology
+* **视频时长**：`00:11:03` ｜ **发布日期**：`2021-08-10`
+* **教学定位**：创伤性颈/椎动脉夹层与假性动脉瘤病例精讲（Biffl 分级）
+* **核心内容**：通过高能量车祸伤真实可滚动病例，演示双侧颈内动脉及椎动脉内膜瓣、管腔不规则狭窄与假性动脉瘤的识别，系统讲授 **Biffl (Denver) 1–5 级分级**。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=WaTK0e7EPYY)
+
+### 4. Neuroradiology Board Review 3 Case 18 (Internal Carotid Artery Dissection)
+* **发布机构**：LearnNeuroradiology
+* **视频时长**：`00:03:23` ｜ **发布日期**：`2020-09-01`
+* **教学定位**：颈内动脉夹层 MRI 确诊征象微课
+* **核心内容**：结合 Horner 综合征病例，重点展示 **T1 抑脂序列 (T1-FS) 管壁内高信号高铁血红蛋白新月征**在 MRA 管腔狭窄轻微时的决定性确诊价值。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=D13GILsdEO8)
+
+### 5. Vertebral Artery Anatomy Explained (V1–V4 Segments) | Radiology Anatomy
+* **发布机构**：Radiology Tutorials（Radiopaedia 2026 大会专题课）
+* **视频时长**：`00:14:58` ｜ **发布日期**：`2026-10-19`
+* **教学定位**：2026 椎动脉 V1–V4 分段断层定位精讲
+* **核心内容**：精准界定椎动脉 V1（开口至 C6 横突孔）、V2（横突孔段）、V3（寰枢椎迂曲段，夹层高发区）与 V4（颅内段）的影像解剖标志，助力准确报告病变部位。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=7ufWyo1CDUQ)
+
+### 6. Carotid Stenosis: Diameter vs Area Reduction
+* **发布机构**：Steve Knight
+* **视频时长**：`00:02:23` ｜ **发布日期**：`2025-04-30`
+* **教学定位**：NASCET 测量核心避坑微课 / 径线狭窄率 vs 面积狭窄率
+* **核心内容**：直观阐明为何 NASCET 标准必须采用**管腔直径缩窄百分比**（而非横截面积缩窄百分比，70% 径线狭窄约对应 91% 面积狭窄），避免报告严重高估狭窄程度导致过度手术。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=uP86M4Qi8OA)
+
+---
+
+## 10.2 锁骨下动脉与上肢动脉疾病
+> **Subclavian & Upper Extremity Arterial Diseases (Subclavian Steal & TOS)**
+>
+> **覆盖核心内容**：上肢动脉 CTA 扫描与后处理规范；**锁骨下动脉盗血综合征 (Subclavian Steal Syndrome)**（左锁骨下动脉近段重度狭窄/闭塞致同侧椎动脉逆向血流，注意冠脉-锁骨下动脉盗血综合征）；**胸廓出口综合征 (TOS)** 的动脉型/静脉型/神经型解剖压迫机制与动态外展体位 CTA/MRA 评估；上肢急性缺血与大动脉炎受累。
+
+### 1. Upper Extremity CTA
+* **发布机构**：Meetings By Mail（SCBT-MR / SABI 第 39 届年会专题课）｜**讲者**：Dennis Foley, MD（威斯康星医学院，国际血管影像泰斗）
+* **视频时长**：`00:45:02` ｜ **发布日期**：`2020-04-08`
+* **教学定位**：国际权威学会年会长课 / 上肢动脉 CTA 全景精讲
+* **核心内容**：由血管 CT 泰斗系统讲授上肢动脉 CTA 检查技术（对比剂注射侧选择以避免锁骨下静脉线束硬化伪影）、胸廓出口综合征动态体位扫描、锁骨下动脉狭窄、创伤与手部动脉病变判读。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=uTU6tnphbi0)
+
+### 2. Thoracic Outlet Syndrome (TOS), Animation
+* **发布机构**：Alila Medical Media
+* **视频时长**：`00:03:14` ｜ **发布日期**：`2020-10-19`
+* **教学定位**：胸廓出口三大解剖间隙与分型机制图解
+* **核心内容**：清晰区分神经型 TOS、静脉型 TOS（Paget-Schroetter 劳力性锁骨下静脉血栓）与动脉型 TOS（常伴颈肋或第一肋骨异常所致锁骨下动脉狭窄/狭窄后扩张与远端栓塞）。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=fX8O_tuS8lA)
+
+### 3. Subclavian Artery Steal Syndrome (SSS)
+* **发布机构**：HPRV By Dr Chor Ath
+* **视频时长**：`00:03:01` ｜ **发布日期**：`2019-06-14`
+* **教学定位**：锁骨下动脉盗血综合征血流动力学速览
+* **核心内容**：简明演示锁骨下动脉近段（椎动脉开口近侧）闭塞引发同侧椎动脉血流逆转的影像学与多普勒表现。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=vwHKTUGuLkI)
+
+> **关联教学视频提示**：锁骨下动脉三段正常断层解剖请复习「模块 1.3 — *Subclavian Artery Anatomy*」；大动脉炎累及弓上及锁骨下动脉请见「模块 8.3」。
+
+---
+
+## 10.3 肾动脉与肾血管疾病
+> **Renal Artery & Renovascular Diseases (Atherosclerosis, FMD, Aneurysm & PAN)**
+>
+> **覆盖核心内容**：**肾动脉 CTA 规范化评估**（副肾动脉变异定位、动脉粥样硬化性狭窄好发于近端/开口 2 cm 内 vs **纤维肌性发育不良 FMD** 好发于中远段呈“串珠征 String-of-Beads”）；肾动脉多普勒超声筛查参数；肾动脉夹层、肾动脉瘤（伴钙化环与破裂阈值）与肾动静脉瘘；**结节性多动脉炎 (PAN)** 双肾多发微小动脉瘤与楔形肾梗死。
+
+### 1. CTA of the Renal Arteries: What You Need to Know - Part 1
+* **发布机构**：CTisus（约翰斯·霍普金斯大学影像团队）｜**讲者**：Elliot K. Fishman, MD
+* **视频时长**：`00:21:03` ｜ **发布日期**：`2020-11-30`
+* **教学定位**：放射科肾动脉 CTA 系统核心主课
+* **核心内容**：结合大量高分辨 CTA 与三维重建病例，详述肾动脉正常解剖与副肾动脉变异、动脉粥样硬化狭窄、FMD、肾动脉瘤、夹层及动静脉瘘的精准检出与后处理技巧。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=-32urCICngw)
+
+### 2. TMT: Renal Doppler Part I
+* **发布机构**：Indian Radiologist｜**讲者**：Alpana Joshi, MD
+* **视频时长**：`00:09:31` ｜ **发布日期**：`2018-05-27`
+* **教学定位**：肾动脉狭窄多普勒超声筛查核心课
+* **核心内容**：系统讲解肾动脉多普勒直接指标（肾动脉峰值流速 PSV、肾/主动脉流速比 RAR）与间接指标（叶间动脉迟缓-低平波 Tardus-Parvus 波形）的测量规范。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=Gcev8Y3TpUY)
+
+### 3. Renal Artery Stenosis
+* **发布机构**：Maximus Medicus
+* **视频时长**：`00:07:25` ｜ **发布日期**：`2026-07-02`
+* **教学定位**：动脉粥样硬化 vs FMD 鉴别与现行循证管理精要
+* **核心内容**：清晰对比老年动脉粥样硬化性肾动脉狭窄（多首选优化药物治疗，支架置入严格限指征）与中青年女性 FMD（球囊成形术疗效显著）的病理、影像与治疗分水岭。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=W_3Bg2U4eTo)
+
+### 4. Headaches In An 18-Year-Old Male | Rapid Review Case 66 (FMD)
+* **发布机构**：Radiology Made Easy（FRCR 放射专科病例）
+* **视频时长**：`00:01:57` ｜ **发布日期**：`2026-07-14`
+* **教学定位**：青年 FMD 肾动脉狭窄肾实质灌注延迟病例微课
+* **核心内容**：展示单侧肾动脉狭窄所致肾脏体积缩小、持续性高密度肾图与排泄延迟的经典影像逻辑，强化 FMD 全身血管（含颈动脉）联动筛查意识。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=JtS-_lTnKVY)
+
+> **本节缺口说明**：针对**结节性多动脉炎 (Polyarteritis Nodosa, PAN)** 肾内微小动脉瘤 CTA/DSA 表现的独立长篇免费教学视频目前**暂缺适配教学视频**；临床阅片中见青年/中年高血压伴双肾多发皮质楔形梗死及肾内中小动脉串珠状微动脉瘤（直径 2–5 mm）时应高度提示 PAN。
+
+---
+
+## 10.4 肠系膜及内脏动脉疾病
+> **Mesenteric & Visceral Arterial Diseases (Mesenteric Ischemia, MALS, Aneurysms & GI Bleed CTA)**
+>
+> **覆盖核心内容**：**急性肠系膜缺血 (AMI)**（动脉栓塞/血栓、肠系膜静脉血栓、非闭塞性肠系膜缺血 NOMI）早期与晚期 CT 征象（肠壁强化减低/消失、肠壁变薄“纸样肠壁”、肠壁积气 Pneumatosis Intestinalis、门静脉积气）；**正中弓状韧带压迫综合征 (MALS)**（矢状位腹腔干近端“鱼钩样 J-Hook”压迹及吸/呼气相动态变化）；**内脏动脉瘤与假性动脉瘤**（脾动脉瘤最常见，假性动脉瘤无论大小均须急诊栓塞）；**急性消化道出血三期 CTA 定位**（平扫 + 动脉期 + 门静脉期对比鉴别活动性造影剂外渗与假阳性高密度肠内容物）；自发性内脏动脉夹层。
+
+### 1. Imaging of Bowel Ischemia | Free Radiology CME
+* **发布机构**：vRad Radiology Education（联合明尼苏达医学会 CME）
+* **视频时长**：`00:35:29` ｜ **发布日期**：`2026-04-15`
+* **教学定位**：2026 急诊放射学肠缺血 CME 核心长课（必看）
+* **核心内容**：系统讲解动脉闭塞性、静脉性及非闭塞性肠缺血的病因机制，重点强调早期可逆期 CT 征象识别与肠坏死不可逆期鉴别，助力急诊值班快速决策。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=9osaolkicuk)
+
+### 2. Imaging of Arterial and Venous Mesenteric Ischemia
+* **发布机构**：CTisus（约翰斯·霍普金斯大学影像团队）｜**讲者**：Elliot K. Fishman, MD
+* **视频时长**：`00:17:21` ｜ **发布日期**：`2020-11-02`
+* **教学定位**：动脉与静脉肠系膜缺血 CT 鉴别大师课
+* **核心内容**：通过高分辨多期 CTA 病例对比动脉栓塞（肠壁变薄无强化）与肠系膜上静脉血栓（肠壁显著水肿增厚呈靶征、系膜渗出明显）的迥异 CT 表现。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=-y-pGwMpowc)
+
+### 3. CT Evaluation of GI Bleeding - Part 1
+* **发布机构**：CTisus（约翰斯·霍普金斯大学影像团队）｜**讲者**：Elliot K. Fishman, MD
+* **视频时长**：`00:19:23` ｜ **发布日期**：`2022-09-05`
+* **教学定位**：急性消化道出血三期 CTA 定位权威主课（视频简介附 Part 2–4 链接）
+* **核心内容**：详述急性消化道出血无口服阳性对比剂之**三期 CTA 方案（平扫 + 动脉期 + 延迟/门脉期）**，演示活动性造影剂外渗（动脉期点片状高密度影在延迟期形态扩散增大）的精准定位与假阳性排除。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=4zOjsLgOQfE)
+
+### 4. Beware Visceral Artery Pseudoaneurysms - High Risk of Rupture!
+* **发布机构**：Abdominal Radiology Case Conference｜**讲者**：Aarti Sekhar, MD（埃默里大学医学院腹部放射学教授）
+* **视频时长**：`00:03:19` ｜ **发布日期**：`2019-07-08`
+* **教学定位**：内脏动脉假性动脉瘤高危预警精讲
+* **核心内容**：聚焦胰腺炎、创伤或术后继发的内脏动脉假性动脉瘤，强调其极高致命破裂风险及在常规门脉期易被漏诊的陷阱（提示加扫动脉期的重要性）。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=z-LFdkIZiYQ)
+
+### 5. Sudden Onset Left Upper Quadrant Abdominal Pain | Rapid Review Case 99 (Splenic Artery Aneurysm)
+* **发布机构**：Radiology Made Easy（FRCR 放射专科病例）
+* **视频时长**：`00:03:26` ｜ **发布日期**：`2026-07-30`
+* **教学定位**：妊娠期脾动脉瘤破裂 CTA 与弹簧圈栓塞病例
+* **核心内容**：结合育龄/妊娠女性急腹症真实病例，总结真性脾动脉瘤（妊娠/门脉高压高危破裂）与假性动脉瘤的干预阈值差异及急诊介入栓塞路径。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=xTzdg9e0YT0)
+
+### 6. Mesenteric Ischemia Made Easy | Ischemic Colitis, Acute Mesenteric Ischemia & CACS (MALS)
+* **发布机构**：Step 2 CK
+* **视频时长**：`00:08:49` ｜ **发布日期**：`2026-06-27`
+* **教学定位**：急性肠缺血、缺血性结肠炎与 MALS (CACS) 综合对比
+* **核心内容**：系统串联急性肠系膜缺血、分水岭区缺血性结肠炎及腹腔干压迫综合征 (**MALS / CACS**) 的临床红旗、CTA 诊断特征与治疗选择。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=zQP1gemFOsc)
+
+> **本节缺口说明**：针对**自发性孤立性肠系膜上动脉/腹腔干夹层 (SISMAD / SICAD)** 的独立长篇免费放射科教学视频目前**暂缺适配教学视频**；CTA 典型表现为肠系膜上动脉起始部远端 1–3 cm 处内膜瓣、假腔血栓或夹层动脉瘤，报告须明确真腔残余管径、远端分支灌注及有无肠缺血征象。
+
+---
+
+## 10.5 下肢动脉疾病与术后评估
+> **Lower Extremity Arterial Diseases (PAD, Acute Limb Ischemia, Non-Atherosclerotic & Post-Op)**
+>
+> **覆盖核心内容**：**双下肢 CTA (Runoff CTA)** 扫描定时技巧（防“跑过造影剂”或静脉污染）与重度钙化（糖尿病/CKD 胫腓动脉）判读陷阱；下肢动脉硬化闭塞症 (PAD) 节段分级与侧支重建；急性下肢缺血 (ALI) 栓塞 vs 血栓鉴别；非动脉粥样硬化性下肢动脉病（**血栓闭塞性脉管炎/Buerger 病**螺旋状侧支、**腘动脉陷迫综合征 PAES**、**囊性外膜病变 CAD**、**永存坐骨动脉 PSA**）；下肢支架内再狭窄与旁路移植物术后评估。
+
+### 1. Facebook Live: CTA of the Extremities
+* **发布机构**：CTisus（约翰斯·霍普金斯大学影像团队）｜**讲者**：Elliot K. Fishman, MD
+* **视频时长**：`00:17:41` ｜ **发布日期**：`2021-04-22`
+* **教学定位**：CTisus 四肢动脉 CTA 实战与临床病例精讲
+* **核心内容**：系统分享上下肢动脉 CTA 在动脉硬化闭塞症、急性缺血、创伤性血管损伤及术后移植物评估中的扫描参数、三维重建与判读经验。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=AZI-Me3Poyo)
+
+### 2. Facebook Live: CT Angiography Protocols
+* **发布机构**：CTisus（约翰斯·霍普金斯大学影像团队）｜**讲者**：Elliot K. Fishman, MD
+* **视频时长**：`00:21:42` ｜ **发布日期**：`2020-04-30`
+* **教学定位**：全身及下肢 CTA 扫描协议优化专题
+* **核心内容**：重点解决下肢 Runoff CTA 临床痛点（不对称流速下对比剂追踪延迟、床进速度匹配、双能去骨与小腿远端血管延迟补扫策略）。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=fC5AnY-UxYI)
+
+### 3. CT Angiography of Both Lower Limbs | Arterial Anatomy & Peripheral Vascular Disease Explained
+* **发布机构**：RadTech Info
+* **视频时长**：`00:10:54` ｜ **发布日期**：`2026-03-15`
+* **教学定位**：双下肢 CTA Runoff 节段解剖与 PAD 评估入门
+* **核心内容**：自腹主动脉至足背/足底动脉逐段梳理双下肢 CTA 解剖、狭窄闭塞评估要点及糖尿病足/间歇性跛行检查流程。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=tgPtLkAIzwg)
+
+> **关联教学视频与缺口说明**：
+> * 四肢动脉创伤（造影剂外渗、假性动脉瘤与动静脉瘘）急诊 CTA 评估请复习「模块 1.3 — *CTA Extremity Pt. 1 | Free Radiology CME*（vRad）」；腹主动脉-髂动脉闭塞 (Leriche 综合征) 详见「模块 8.4」。
+> * 针对**腘动脉陷迫综合征 (PAES)、囊性动脉外膜病变 (CAD)、永存坐骨动脉 (PSA)** 及**血栓闭塞性脉管炎 (Buerger 病)** 的独立长篇放射科免费教学视频目前**暂缺适配教学视频**，核心影像鉴别要点已系统整理于下方「科学性审核」。
+
+---
+
+## 本模块科学性审核与国际指南更新要点
+
+1. **颈动脉狭窄测量与易损斑块评估双轨规范（NASCET + Carotid Plaque-RADS）**：
+   * 颅外段颈内动脉狭窄 CTA 报告须统一采用 **NASCET 径线公式**：`狭窄率 = [1 - (最窄处残余管腔直径 / 狭窄远端正常颈内动脉直径)] × 100%`。当存在重度狭窄伴远端颈内动脉塌陷变细（**近闭塞 Near-Occlusion**）时，直接套用 NASCET 公式会严重低估狭窄率，此时应直接定性报告为“颈内动脉近闭塞”而非给出具体百分比。
+   * 依据 2024 年发布的 **Carotid Plaque-RADS** 共识，除狭窄率外，应主动报告斑块溃疡、斑块内出血 (IPH，MRI T1/MPRAGE 高信号) 及脂质坏死核等易损特征，以识别轻中度狭窄中的高危卒中人群。
+2. **正中弓状韧带压迫综合征 (MALS) 切忌仅凭单期 CT 过度诊断**：
+   * 约 10%–24% 的健康无症状人群在常规呼气相或静息腹部 CT 上可见腹腔干起始部受膈肌正中弓状韧带压迫呈“鱼钩样 (J-Hook)”狭窄。
+   * 放射科报告须强调：**仅见解剖学压迫不等同于 MALS 临床综合征**；典型 MALS 需满足“**呼气末压迫显著加重、深吸气末压迫减轻或缓解**”的动态变化，并结合餐后腹痛、体重减轻及排除其他胃肠病因综合确诊。
+3. **内脏动脉瘤与假性动脉瘤干预阈值（SVS 2020 指南）**：
+   * **真性脾动脉瘤**：无症状非育龄患者干预阈值已由早期教材的 2 cm 更新放宽至 **≥ 3 cm**；但**育龄期/妊娠期女性**（破裂母婴病死率极高）及肝移植候选者，无论大小均建议积极干预。
+   * **内脏动脉假性动脉瘤**（常见于胰腺炎、创伤、胆道/胰腺术后）：缺乏完整三层血管壁，破裂风险极高，**无论直径大小均属于急诊/限期绝对干预指征**（首选经导管弹簧圈/覆膜支架栓塞）。
+4. **下肢非动脉粥样硬化性动脉病核心鉴别（中青年/无动脉硬化危险因素患者）**：
+   * **腘动脉陷迫综合征 (PAES)**：多见于年轻男性运动员，腓肠肌内侧头解剖异常导致主动跖屈/被动背屈时腘动脉受压闭塞，**MRI（评估异常肌肉走形）联合动态足跖屈位 CTA/MRA** 是确诊金标准。
+   * **囊性动脉外膜病变 (CAD)**：多见于中年男性，腘动脉外膜内黏液囊肿压迫管腔呈特征性**“弯刀征 (Scimitar Sign)”或“沙漏征”**，MRI T2WI 呈高信号囊性病灶紧贴管壁、无强化。
+   * **永存坐骨动脉 (PSA)**：胚胎期轴动脉未退化，自髂内动脉经坐骨大孔下行至腘动脉（常伴股浅动脉发育不良），易并发**臀部搏动性动脉瘤及远端栓塞**，切忌误行臀部肿块穿刺。
+   * **血栓闭塞性脉管炎 (Buerger 病)**：年轻重度吸烟男性，累及膝下中小动脉（近端大动脉正常无钙化），典型呈**“螺旋状/开瓶器样侧支循环 (Corkscrew Collaterals)”**。
+5. **双下肢 CTA 重度钙化与“过早/过晚扫描”质控要点（2024 ESC / ACC/AHA PAD 指南）**：
+   * 糖尿病及慢性肾病患者的膝下胫腓动脉常呈环形中膜钙化 (Mönckeberg 钙化)，在常规 CTA 上因晕状效应极易高估狭窄；阅片须采用**宽窗（血管/骨窗过渡）联合轴位原始薄层图像**仔细核对，切忌仅依赖 MIP/VR 三维重建下诊断。
+
+  # 模块 11：体静脉疾病、静脉血栓栓塞症与血管通路
+> **Module 11: Systemic Venous Diseases, Venous Thromboembolism (VTE) & Vascular Access**
+
+本模块整合自《心血管影像诊断学（第2版）》《心血管放射诊断学》《牛津心血管 CT 成像（第2版）》《CT 血管造影图谱（第2版）》《全身 CT 血管成像诊断学（第2版）》及《血管与介入影像病例点评 171 例》体静脉、深静脉血栓、下腔静脉滤器及透析通路相关章节，并参照 **ACR、SIR、KDOQI 及 ESC/SVS** 现行国际指南进行体系整合与临床安全要点更新。
+
+---
+
+## 模块目录导航 (Table of Contents)
+
+- [模块概览](#模块概览)
+- [11.1 上腔静脉病变与先天变异](#111-上腔静脉病变与先天变异)
+- [11.2 下腔静脉病变与先天变异](#112-下腔静脉病变与先天变异)
+- [11.3 静脉压迫综合征](#113-静脉压迫综合征)
+- [11.4 下肢深静脉血栓 (DVT) 与栓塞后综合征 (PTS)](#114-下肢深静脉血栓-dvt-与栓塞后综合征-pts)
+- [11.5 下腔静脉滤器 (IVC Filter) 与血液透析血管通路影像评估](#115-下腔静脉滤器-ivc-filter-与血液透析血管通路影像评估)
+- [本模块科学性审核与国际指南更新要点](#本模块科学性审核与国际指南更新要点)
+
+---
+
+## 模块概览
+
+| 节次 | 专题名称 | 英文检索关键词 (SEO) | 适配视频数 |
+| :--- | :--- | :--- | :---: |
+| **11.1** | 上腔静脉病变与先天变异 | Superior Vena Cava (SVC) Syndrome, Collateral Pathways, PLSVC, Central Venous Catheter | 3 |
+| **11.2** | 下腔静脉病变与先天变异 | Inferior Vena Cava (IVC) Anomalies, Duplicated IVC, Azygos Continuation, Budd-Chiari Syndrome | 4 |
+| **11.3** | 静脉压迫综合征 | May-Thurner Syndrome, Nutcracker Syndrome, Pelvic Congestion Syndrome (PCS), Venous Compression | 4 |
+| **11.4** | 下肢深静脉血栓 (DVT) 与栓塞后综合征 (PTS) | Deep Vein Thrombosis (DVT) Ultrasound, CT Venography, Post-Thrombotic Syndrome | 3 |
+| **11.5** | 下腔静脉滤器 (IVC Filter) 与血液透析血管通路影像评估 | IVC Filter Complications CT, Filter Tilt, Perforation, Hemodialysis AV Fistula, Graft Duplex | 6 |
+
+---
+
+## 11.1 上腔静脉病变与先天变异
+> **Superior Vena Cava (SVC) Pathology & Congenital Variants**
+>
+> **覆盖核心内容**：**上腔静脉综合征 (SVC Syndrome)** 病因谱（恶性肿瘤外压/侵犯、导管/起搏电极相关良性血栓、纤维素性纵隔炎）、**奇静脉/半奇静脉、胸廓内静脉及胸壁浅静脉侧支循环路径**（含肝左叶/IV 段特征性“热斑征 Hot Quadrate Sign”）；**永存左上腔静脉 (PLSVC)** 汇入扩张的冠状静脉窦（常见变异，偶可汇入左心房致右向左分流）；中心静脉导管 (CVC/PICC) 异位与并发症。
+
+### 1. SVC Syndrome (Oncologic Emergencies)
+* **发布机构**：Strong Medicine
+* **视频时长**：`00:07:15` ｜ **发布日期**：`2023-01-25`
+* **教学定位**：上腔静脉综合征 CT 影像与临床急症精讲
+* **核心内容**：结合 Radiopaedia 经典增强 CT 与胸片病例，系统梳理上腔静脉受压、腔内血栓形成、侧支静脉扩张及腔内支架置入术后影像评估要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=9pQ-L67mvzI)
+
+### 2. Superior Vena Cava and the Azygos System Clinical Anatomy - SVC Obstruction
+* **发布机构**：Armando Hasudungan
+* **视频时长**：`00:09:38` ｜ **发布日期**：`2019-02-19`
+* **教学定位**：上腔静脉与奇静脉系统侧支回流解剖图解
+* **核心内容**：清晰绘制上腔静脉梗阻水平位于**奇静脉入口以上 vs 入口以下**时截然不同的侧支代偿血流路径，帮助放射科医师在增强 CT 上精准定位梗阻平面。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=zEzQCLkgZ84)
+
+### 3. Persistent Left Superior Vena Cava
+* **发布机构**：SonoQuest
+* **视频时长**：`00:01:16` ｜ **发布日期**：`2025-10-15`
+* **教学定位**：永存左上腔静脉 (PLSVC) 解剖路径速览
+* **核心内容**：简明展示胚胎期左侧前主静脉未退化形成的 PLSVC 沿主动脉弓左侧下行汇入冠状静脉窦的典型解剖走行，便于鉴别左侧纵隔异常血管及识别左侧锁骨下静脉置管“沿脊柱左侧下行”的正常变异。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=VSw82s2wKxk)
+
+> **本节缺口说明**：专门针对**中心静脉导管 (CVC/PICC/输液港) 异位、纤维蛋白鞘与血管穿孔**的独立放射科 CT/胸片长课目前**暂缺适配教学视频**；左锁骨下静脉置管后导管尖端沿纵隔左侧下行时，应优先鉴别**永存左上腔静脉 (PLSVC)**、误入胸廓内静脉/左心包膈静脉或误入降主动脉。
+
+---
+
+## 11.2 下腔静脉病变与先天变异
+> **Inferior Vena Cava (IVC) Pathology, Congenital Anomalies & Budd-Chiari Syndrome**
+>
+> **覆盖核心内容**：**下腔静脉先天变异**（双下腔静脉 Duplicated IVC、左侧下腔静脉、**下腔静脉肝段缺如伴奇静脉/半奇静脉延续**、主动脉后/环主动脉左肾静脉）的胚胎学机制与外科/滤器置入避坑意义；**下腔静脉血栓与肿瘤癌栓鉴别**；**布-加综合征 (Budd-Chiari Syndrome)** 肝静脉/肝后段下腔静脉阻塞之“肉豆蔻肝 (Nutmeg Liver)”花斑样强化、尾状叶代偿性肥大及肝内“逗号状”侧支静脉。
+
+### 1. Vascular Anomalies: IVC
+* **发布机构**：JCruiseII（放射学专题教学）
+* **视频时长**：`00:14:39` ｜ **发布日期**：`2021-08-16`
+* **教学定位**：下腔静脉胚胎发育与常见先天变异 CT 精讲
+* **核心内容**：系统讲解下腔静脉正常分段解剖及双下腔静脉、左侧下腔静脉、下腔静脉中断伴奇静脉延续等经典变异的 CT 识别要点，避免误诊为腹膜后肿大淋巴结。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=pH7_GruSp7M)
+
+### 2. Duplication of the Inferior Vena Cava
+* **发布机构**：Mistyliss
+* **视频时长**：`00:11:56` ｜ **发布日期**：`2012-04-28`
+* **教学定位**：双下腔静脉 (Duplicated IVC) 增强 CT 识别与临床意义
+* **核心内容**：详述双下腔静脉的影像学特征及其在腹膜后手术和**下腔静脉滤器置入**（若遗漏双侧 IVC 仅置入单侧肾下滤器将导致复发性肺栓塞）中的关键警示价值。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=rRSW1uxqKhk)
+
+### 3. Interpreting CT Abdo: Nutmeg Liver - Passive Congestion, Budd Chiari, and SOS
+* **发布机构**：Navigating Radiology
+* **视频时长**：`00:07:15` ｜ **发布日期**：`2021-12-23`
+* **教学定位**：布-加综合征 vs 淤血肝/肝窦阻塞综合征 CT 鉴别必看课
+* **核心内容**：结合高清腹部增强 CT 对比演示**布-加综合征 (Budd-Chiari / HVOO)**（肝静脉不显影/血栓、尾状叶显著肥大、外周肝实质强化减低）、心源性被动淤血肝与肝窦阻塞综合征 (SOS) 的核心鉴别征象。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=Wfie05zy9Jo)
+
+### 4. Hepatic Vascular Emergencies | Interesting Radiology Cases
+* **发布机构**：vRad Radiology Education｜**讲者**：Benjamin W. Strong, MD
+* **视频时长**：`00:14:03` ｜ **发布日期**：`2020-02-24`
+* **教学定位**：急诊布-加综合征与腔静脉阻塞实战病例精析
+* **核心内容**：通过急诊真实病例连续展示急性/亚急性布-加综合征、门静脉血栓、上腔静脉闭塞及慢性被动淤血肝的 CT 特征与漏诊陷阱。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=ZFFh6_KRgNw)
+
+> **关联教学视频提示**：关于**下腔静脉肿瘤癌栓**（肾细胞癌、肝细胞癌、肾上腺皮质癌、子宫间质肉瘤经下腔静脉延伸侵犯右心房）的经典 CT 病例对比，请同步复习「模块 5.5 — *CT Detection and Evaluation of Cardiac Masses - Part 3*（CTisus，`03:30–05:45`）」。
+
+---
+
+## 11.3 静脉压迫综合征
+> **Venous Compression Syndromes: May-Thurner, Nutcracker & Pelvic Congestion**
+>
+> **覆盖核心内容**：**髂静脉受压综合征 (May-Thurner / Cockett 综合征)**（左髂总静脉受右髂总动脉与 L5 椎体夹压致管腔扁窄、髂静脉血栓与盆腔侧支开放）；**胡桃夹综合征 (Nutcracker Syndrome)**（左肾静脉受肠系膜上动脉与腹主动脉夹压[前胡桃夹]或走形于主动脉后方受压[后胡桃夹]，伴“鸟嘴征 Beak Sign”、肾门/受压处内径比 > 4.9、左卵巢/精索静脉扩张及血尿）；**盆腔淤血综合征 (PCS)** 盆腔静脉曲张与卵巢静脉反流。
+
+### 1. May-Thurner Syndrome
+* **发布机构**：MetroHealth Emergency Ultrasound（凯斯西储大学医学院 / MetroHealth 医学中心）｜**讲者**：Matthew Tabbut, MD
+* **视频时长**：`00:35:54` ｜ **发布日期**：`2022-03-09`
+* **教学定位**：May-Thurner 综合征解剖机制、影像诊断与临床决策长课
+* **核心内容**：从反复发作的左侧下肢深静脉血栓病例切入，系统讲授 May-Thurner 综合征的解剖压迫机制、超声局限性、CTV/MRV 及血管内超声 (IVUS) 确诊标准与髂静脉支架置入指征。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=wv0Lux5pshU)
+
+### 2. May-Thurner Syndrome Causes, Symptoms & Treatment Guide
+* **发布机构**：MiamiVeinCenter
+* **视频时长**：`00:03:09` ｜ **发布日期**：`2019-08-20`
+* **教学定位**：髂静脉受压解剖与左下肢 DVT 关联可视化速览
+* **核心内容**：简明展示右髂总动脉跨越压迫左髂总静脉的解剖关系及其引发左下肢肿胀、静脉曲张与髂股静脉血栓的病理过程。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=phD1sl_-vG8)
+
+### 3. Superior Mesenteric Artery Syndrome (SMA Syndrome) and Nutcracker Syndrome
+* **发布机构**：Armando Hasudungan
+* **视频时长**：`00:06:55` ｜ **发布日期**：`2024-09-02`
+* **教学定位**：胡桃夹综合征与肠系膜上动脉综合征双症解剖对照精讲
+* **核心内容**：同台厘清腹主动脉-肠系膜上动脉夹角变小同时可能压迫的两种结构——十二指肠水平部（SMA 综合征）与**左肾静脉（胡桃夹综合征）**的解剖毗邻及影像测量要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=65JcrKj4NkM)
+
+### 4. What Is Pelvic Congestion Syndrome?
+* **发布机构**：Medical Centric Podcast
+* **视频时长**：`00:04:44` ｜ **发布日期**：`2022-09-19`
+* **教学定位**：盆腔淤血综合征 (PCS) 病因与多模态影像诊断速览
+* **核心内容**：梳理原发性卵巢静脉瓣膜功能不全及继发于 May-Thurner / 胡桃夹综合征的盆腔静脉高压在超声、CT 与 MRI 上的典型扩张曲张表现。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=i9w7ggZm-Mg)
+
+---
+
+## 11.4 下肢深静脉血栓 (DVT) 与栓塞后综合征 (PTS)
+> **Lower Extremity Deep Vein Thrombosis (DVT) & Post-Thrombotic Syndrome (PTS)**
+>
+> **覆盖核心内容**：**加压多普勒超声 (Compression Duplex Ultrasound)** 作为下肢 DVT 一线首选检查的标准扫查路径（隐股交界 → 股总/股浅/股深 → 腘静脉 → 小腿深静脉）与急慢性血栓鉴别（急性：管腔增粗、低回声、不可压瘪；慢性：管腔变细、壁增厚钙化、腔内纤维条索与再通血流）；**间接/顺行下肢 CT 静脉造影 (CTV)** 的适应证（评估超声盲区——髂静脉与下腔静脉近端血栓）；**栓塞后综合征 (PTS)** 侧支静脉开放与瓣膜反流。
+
+### 1. Ultrasound Tutorial: DVT / Lower Limb Veins
+* **发布机构**：Radiology Nation
+* **视频时长**：`00:06:52` ｜ **发布日期**：`2018-01-23`
+* **教学定位**：下肢深静脉超声标准化检查核心教程
+* **核心内容**：系统演示下肢深静脉解剖定位、逐段加压试验技巧、彩色与脉冲多普勒呼吸相性观察（单相无呼吸相性提示近端髂静脉梗阻）及急性血栓识别。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=oo0hPKdtFSQ)
+
+### 2. Deep Vein Thrombosis (DVT) - Ultrasound Scanning Technique
+* **发布机构**：Clarius Mobile Health
+* **视频时长**：`00:01:24` ｜ **发布日期**：`2021-05-18`
+* **教学定位**：床旁探头扫查手法快速示范
+* **核心内容**：精炼演示从隐股交界至腘静脉三分叉的连续加压扫查手法，助力快速规范化排查急性下肢深静脉血栓。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=PHcS5lpftaY)
+
+### 3. Deep Vein Thrombosis (DVT) & Pulmonary Embolism Explained
+* **发布机构**：Rhesus Medicine
+* **视频时长**：`00:10:28` ｜ **发布日期**：`2022-03-21`
+* **教学定位**：静脉血栓栓塞症 (VTE) 病理生理与诊疗框架总览
+* **核心内容**：结合 Virchow 三要素系统梳理 DVT 好发部位、向肺栓塞演进机制、临床概率评分、影像检查选择与抗凝治疗原则。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=74iIQt9m7lQ)
+
+> **本节缺口说明**：针对**顺行/间接下肢 CT 静脉造影 (CTV)** 扫描参数优化（对接《CT 血管造影图谱》第 9 章）及**栓塞后综合征 (PTS)** 慢性纤维条索 CT 表现的独立长篇放射科教学视频目前**暂缺适配教学视频**；现行国际指南对常规 CTPA 联合间接下肢 CTV 的辐射剂量管控规范详见文末「科学性审核」。
+
+---
+
+## 11.5 下腔静脉滤器 (IVC Filter) 与血液透析血管通路影像评估
+> **IVC Filters & Hemodialysis Vascular Access (AV Fistula / Graft) Imaging**
+>
+> **覆盖核心内容**：**下腔静脉滤器 (IVC Filter)** 适应证与标准定位（肾下型，滤器尖端紧邻最低肾静脉开口下方 L2–L3 水平，肾上型仅限妊娠/肾静脉血栓等特殊情况）、**CT 并发症评估**（滤器倾斜 > 15°、滤器支脚穿透下腔静脉壁 > 3 mm 累及十二指肠/腹主动脉/腰大肌、滤器断裂移位与滤器内血栓）；**血液透析自体动静脉内瘘 (AVF) 与人工血管移植物 (AVG)** 多普勒超声评估（成熟度评估、吻合口/流出道静脉/头静脉弓/中心静脉狭窄、血栓、假性动脉瘤与窃血综合征）。
+
+### 1. IVC Filter – Complete Guide | Indications, Placement & Retrieval
+* **发布机构**：RADIOLOGY INSHORTS（放射与介入住院医师专题课）
+* **视频时长**：`00:10:18` ｜ **发布日期**：`2026-12-06`
+* **教学定位**：下腔静脉滤器全流程系统课（适应证、定位、并发症与取出）
+* **核心内容**：系统讲解可回收与永久型滤器分类、肾静脉开口定位、肾下 vs 肾上置入指征、常见并发症影像表现及滤器及时取出随访规范。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=j7956DJf5JA)
+
+### 2. Inferior Vena Cava Filters (Infrarenal Placement, Tilt, Strut Penetration & Fracture)
+* **发布机构**：Radiology Made Easy（FRCR Part 2B 放射专科系列）
+* **视频时长**：`00:03:19` ｜ **发布日期**：`2026-12-13`
+* **教学定位**：IVC 滤器 CT 并发症量化红线速记（放射科必看）
+* **核心内容**：高度浓缩总结腹部 CT 评估下腔静脉滤器的四大核心红线：**倾斜角 > 15°**（钩端嵌壁致常规取出失败）、**支脚穿透管壁 > 3 mm**（警惕侵蚀十二指肠 D2/D3 段或腹主动脉）、滤器断裂及滤器内血栓。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=KEaRkmOAWWg)
+
+### 3. Inferior Vena Cava (IVC) Filter Placement
+* **发布机构**：Houston Methodist DeBakey CV Education｜**讲者**：Eric K. Peden, MD & M. Mujeeb Zubair, MD
+* **视频时长**：`00:02:16` ｜ **发布日期**：`2021-04-22`
+* **教学定位**：腔静脉造影与滤器释放术中影像示范
+* **核心内容**：直观展示下腔静脉造影确认双侧肾静脉开口、测量下腔静脉管径（排除巨腔静脉 > 28–30 mm）及精准释放滤器的完整操作视角。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=29-8tVIrh6o)
+
+### 4. AV Fistula Evaluation
+* **发布机构**：Indian Radiologist｜**讲者**：Mrudula Bapat, MD
+* **视频时长**：`00:06:56` ｜ **发布日期**：`2020-02-25`
+* **教学定位**：放射科自体动静脉内瘘 (AVF) 超声评估与结构化报告模板
+* **核心内容**：系统演示桡动脉-头静脉内瘘的流入道动脉、吻合口及流出道静脉评估清单，并在文末提供可直接套用的标准化超声报告模板。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=7jBlP4xhghI)
+
+### 5. How to Scan Dialysis Fistulas - Ultrasound Tutorial
+* **发布机构**：The Skilled Sonographer
+* **视频时长**：`00:12:16` ｜ **发布日期**：`2025-03-23`
+* **教学定位**：透析内瘘超声扫查实操与常见病变识别
+* **核心内容**：逐步讲解透析内瘘全段扫查技巧、血流量测算位点（肱动脉）及狭窄、血栓、假性动脉瘤与侧支分流等常见功能不良原因的识别。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=-8VG1bBhchI)
+
+### 6. Hemodialysis Access Ultrasound | AV Fistula & Graft Duplex Protocol
+* **发布机构**：Sonographic Tendencies
+* **视频时长**：`00:04:59` ｜ **发布日期**：`2021-04-13`
+* **教学定位**：AVF 与人工血管移植物 (AVG) 多普勒规范化协议速览
+* **核心内容**：清晰对比自体内瘘 (AVF) 与人工血管 (AVG) 的正常低阻单相频谱波形、吻合口狭窄流速界值及窃血综合征评估要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=YhLX2-WgEjw)
+
+---
+
+## 本模块科学性审核与国际指南更新要点
+
+1. **间接下肢 CT 静脉造影 (CTV) 不再作为 CTPA 常规附加项（ACR / Fleischner 共识）**：
+   * 早期教材常介绍“CTPA 后延迟 3 分钟常规加扫盆腔及双下肢 CTV（一站式 VTE 检查）”。但多项大型多中心研究（包括 PIOPED II 后续分析）证实，常规加扫间接 CTV 仅极轻微提高 VTE 总体检出率，却使患者**盆腔与性腺辐射剂量成倍增加**。
+   * 现行国际规范明确推荐：**下肢 DVT 首选无辐射的加压多普勒超声**；仅在超声检查受限（重度肥胖、石膏固定）或高度怀疑超声盲区（髂静脉、下腔静脉近端血栓及 May-Thurner 综合征）时，方针对性行 CTV 或 MRV。
+2. **静脉压迫“影像学现象” vs “临床综合征”的报告红线（May-Thurner 与胡桃夹）**：
+   * 约 20%–30% 的无症状健康人在常规腹部/盆腔 CT 上可见左髂总静脉受压 > 50% 或左肾静脉夹角变小。
+   * 放射科报告**切忌在无临床症状或无侧支/血栓证据时直接诊断“May-Thurner 综合征”或“胡桃夹综合征”**；规范做法是客观描述“左髂总静脉/左肾静脉解剖学受压，请结合临床评估有无静脉压迫综合征（如左侧下肢肿胀/DVT、血尿/左侧精索静脉曲张）”，并重点观察是否存在**盆腔/腰升/性腺静脉侧支扩张**等血流动力学代偿证据。
+3. **下腔静脉滤器 (IVC Filter) 严格适应证与“及时取出”原则（SIR / ACCP 指南）**：
+   * 可回收下腔静脉滤器的核心适应证为**急性近端 DVT/PE 且存在抗凝绝对禁忌**或规范抗凝仍反复发生 PE；不推荐对可耐受常规抗凝的普通 DVT/PE 患者预防性置入。
+   * 滤器留置时间越长，发生**支脚穿孔 (> 3 mm)、滤器断裂、移位及下腔静脉慢性闭塞**的风险越高；放射科医师在阅读任何腹部 CT 时，若发现患者体内存在长期留置的 IVC 滤器及其并发症，应在报告诊断意见中主动提示临床评估取出指征。
+4. **血液透析自体动静脉内瘘 (AVF) 成熟度“6 字法则 (Rule of 6s)”（KDOQI 2019 指南）**：
+   * 多普勒超声评估新建 AVF 是否达到穿刺透析成熟标准的经典参考指标为：**血流量 ≥ 600 mL/min**（于肱动脉测量）、**流出道静脉内径 ≥ 6 mm**、**距皮深度 ≤ 6 mm**（且通常术后 6 周评估）。此外，对于反复肿胀的上肢内瘘，超声易漏诊胸廓内**中心静脉（锁骨下/无名静脉）狭窄**，需及时提示行中心静脉造影或 CTA 排查。
+  
+     # 模块 12：心血管急诊、心外偶然发现与临床前沿技术
+> **Module 12: Cardiovascular Emergencies, Extracardiac Incidental Findings & Clinical Frontier Technologies**
+
+本模块整合自《牛津心血管 CT 成像（第2版）》《冠状动脉 CTA 病例精粹（第2版）》《全身 CT 血管成像诊断学（第2版）》《心脏影像病例点评 106 例》及《血管与介入影像病例点评 171 例》急诊、心外发现、前沿技术与综合病例章节，并参照 **ACR、SCCT、Fleischner Society (2017) 及 RSNA** 现行国际规范进行科学性审核与临床落地筛选。
+
+---
+
+## 模块目录导航 (Table of Contents)
+
+- [模块概览](#模块概览)
+- [12.1 急性胸痛三联征 (Triple Rule-Out) 与急诊心血管影像路径](#121-急性胸痛三联征-triple-rule-out-与急诊心血管影像路径)
+- [12.2 创伤性心血管损伤](#122-创伤性心血管损伤)
+- [12.3 心血管 CT 非心血管偶然发现 (Incidental Findings) 规范化处理](#123-心血管-ct-非心血管偶然发现-incidental-findings-规范化处理)
+- [12.4 临床已落地的前沿技术](#124-临床已落地的前沿技术)
+- [12.5 经典高难病例综合鉴别诊断专题](#125-经典高难病例综合鉴别诊断专题)
+- [本模块科学性审核与国际指南更新要点](#本模块科学性审核与国际指南更新要点)
+
+---
+
+## 模块概览
+
+| 节次 | 专题名称 | 英文检索关键词 (SEO) | 适配视频数 |
+| :--- | :--- | :--- | :---: |
+| **12.1** | 急性胸痛三联征 (Triple Rule-Out) 与急诊心血管影像路径 | Triple Rule-Out CT, Acute Chest Pain, Emergency Cardiac CT, ROMICAT-II | 3 |
+| **12.2** | 创伤性心血管损伤 | Blunt Cardiac Injury, Chest Trauma CT, Traumatic Pseudoaneurysm, Interventional Trauma | 4 |
+| **12.3** | 心血管 CT 非心血管偶然发现 (Incidental Findings) 规范化处理 | Extracardiac Incidental Findings, Fleischner Society Guidelines, Pulmonary Nodules | 4 |
+| **12.4** | 临床已落地的前沿技术 | Photon-Counting CT (PCCT), AI Coronary CTA, Radiomics, PCAT, 3D Printing Structural Heart | 7 |
+| **12.5** | 经典高难病例综合鉴别诊断专题 | Cardiac Imaging Case Review, Multimodality CV Cases, Vascular & Interventional Case Review | 4 |
+
+---
+
+## 12.1 急性胸痛三联征 (Triple Rule-Out) 与急诊心血管影像路径
+> **Triple Rule-Out (TRO) CT & Emergency Cardiovascular Imaging Pathways**
+>
+> **覆盖核心内容**：急诊急性胸痛单次扫描同步排查 **急性冠脉综合征 (ACS)、急性肺栓塞 (PE) 与急性主动脉综合征 (AAS)** 的技术方案（对比剂双期/三相注射同步强化肺动脉与主动脉/冠脉、扫描范围与辐射剂量权衡）；**TRO CT 的严格适应证边界**（仅限临床高度难以区分三大病因的低中危患者，不替代单一靶向 CTA）。
+
+### 1. Chest CT Protocols in Emergency Department
+* **发布机构**：Dr Vimal Raj（资深心血管放射学专家）
+* **视频时长**：`00:25:52` ｜ **发布日期**：`2021-11-20`
+* **教学定位**：急诊双联/三联排除 (Double & Triple Rule-Out) CT 扫描方案优化主课
+* **核心内容**：系统讲解急诊科胸痛患者如何个体化优化扫描参数、对比剂注射时相与心电门控策略，在控制辐射剂量的前提下实现肺动脉、主动脉及冠状动脉的同步高质量显影。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=Nt5vdwQ4gac)
+
+### 2. Coronary CTA in Acute Chest Pain
+* **发布机构**：EuroMedicalImaging（法-以国际放射学复习课程）｜**讲者**：Galit Aviram, MD
+* **视频时长**：`00:26:42` ｜ **发布日期**：`2015-12-03`
+* **教学定位**：急诊急性胸痛冠脉 CTA 临床路径与循证精讲
+* **核心内容**：全面分析急诊低中危急性胸痛患者行冠脉 CTA 的快速分诊价值、缩短急诊留观时间循证依据以及与传统负荷试验的优劣对比。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=CQcv1v4_khQ)
+
+### 3. Triple Rule Out CT Scanning in the ED (Part 1)
+* **发布机构**：Center for Medical Education｜**讲者**：Peter Viccellio, MD（纽约州立大学石溪分校医学院急诊医学副主任）
+* **视频时长**：`00:25:06` ｜ **发布日期**：`2013-09-30`
+* **教学定位**：急诊临床视角审视 TRO CT 适应证与过度检查争议
+* **核心内容**：从循证急诊医学出发，客观剖析胸痛三联征 CT 的诊断收益、较高辐射剂量与对比剂负荷以及临床滥用风险，帮助放射科与急诊科建立理性沟通共识。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=YfTTBtOxjUc)
+
+---
+
+## 12.2 创伤性心血管损伤
+> **Traumatic Cardiovascular Injuries (Blunt Cardiac Injury & Peripheral Vascular Trauma)**
+>
+> **覆盖核心内容**：**钝性心脏损伤 (BCI)**（心肌挫伤、创伤性心包积血/心脏压塞、创伤性心腔/瓣膜破裂、心包撕裂伴心脏疝）；**钝性/穿透性外周与实质脏器血管损伤**（活动性造影剂外渗、创伤性假性动脉瘤、创伤性动静脉瘘、血管截断与介入栓塞止血）。
+
+### 1. Basics of Chest Trauma: Mini-Lecture
+* **发布机构**：RADIOLOGY ESPRESSO｜**讲者**：Chris Cox, MD
+* **视频时长**：`00:10:27` ｜ **发布日期**：`2022-12-16`
+* **教学定位**：急诊胸部创伤 CT 标准化阅片总览
+* **核心内容**：梳理高能量胸部创伤 CT 必查清单，涵盖心包积血、纵隔血肿、主动脉损伤及合并胸壁/气道/肺挫伤的综合急诊评估。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=tXq_SoDZEaY)
+
+### 2. Blunt Chest Trauma Explained: Pulmonary vs Cardiac Contusion, Aortic & Tracheobronchial Injuries
+* **发布机构**：Action Potential Mentoring｜**讲者**：Austin Price, MD（血管外科医师）
+* **视频时长**：`00:12:06` ｜ **发布日期**：`2025-11-07`
+* **教学定位**：钝性心脏挫伤与大血管损伤临床-影像对照
+* **核心内容**：系统对比钝性心肌挫伤、心包压塞、主动脉撕裂及肺挫伤的损伤机制、急诊影像预警线索与处理优先级。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=pxDb66-sj6Y)
+
+### 3. Trauma Intervention in the Community
+* **发布机构**：Barbara Hamilton, MD（UCLA WINGS 学术会议专题报告）
+* **视频时长**：`00:16:49` ｜ **发布日期**：`2020-03-08`
+* **教学定位**：血管创伤急诊 CTA 检出与介入放射学栓塞实战
+* **核心内容**：通过丰富真实创伤病例演示活动性出血、创伤性假性动脉瘤及动静脉瘘的急诊 CT 定位与经导管介入栓塞止血策略。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=h6NG27vCC4I)
+
+### 4. True vs Pseudoaneurysm Differential Diagnosis, Risk, and Management
+* **发布机构**：Johnson's Cardiology
+* **视频时长**：`00:06:43` ｜ **发布日期**：`2025-12-26`
+* **教学定位**：创伤/医源性外周假性动脉瘤鉴别与处理速览
+* **核心内容**：对比动脉穿刺/创伤后假性动脉瘤与真性动脉瘤的病理壁层差异、高破裂风险及超声引导凝血酶注射/介入覆膜支架处理原则。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=fRdiA3e9SuE)
+
+> **关联教学视频提示**：**钝性创伤性主动脉损伤 (BTAI)** 的 SVS I–IV 级分级与峡部假性动脉瘤深度教学详见「模块 8.4 — *Aortic Trauma*（Stanford Radiology）」；**创伤性颈/椎动脉夹层 (Biffl 分级)** 详见「模块 10.1」。
+
+---
+
+## 12.3 心血管 CT 非心血管偶然发现 (Incidental Findings) 规范化处理
+> **Standardized Management of Extracardiac Incidental Findings on Cardiac CT / MRI**
+>
+> **覆盖核心内容**：心脏 CT/MRI 全视野 (Full-FOV) 常规系统重建与心外结构必查清单；**偶发肺结节规范化随访（Fleischner Society 2017 指南）**（实性 vs 亚实性/纯磨玻璃/部分实性结节、单发 vs 多发、低危 vs 高危分层）；纵隔肿块、胸壁/乳腺/骨骼及扫描下界上腹部（肝、肾、肾上腺、胆囊）偶然发现的 ACR 白皮书管理原则。
+
+### 1. Lecture (14): Incidental Findings in Cardiac MRI
+* **发布机构**：Mansoura Radiology Department（大学医院放射科）｜**讲者**：Prof. Dalia Mounir
+* **视频时长**：`00:07:13` ｜ **发布日期**：`2024-03-17`
+* **教学定位**：心脏影像心外偶然发现专项课
+* **核心内容**：系统梳理心脏断层检查定位像与全视野图像中常见且具重要临床意义的心外病变（肺、纵隔、食管、肝脏及脊柱），强调报告不遗漏心外恶性病变的医疗安全责任。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=-gyJYGjjoF8)
+
+### 2. Framework for Nonspecific Lung Nodules & Masses
+* **发布机构**：Radiology Frameworks
+* **视频时长**：`00:31:44` ｜ **发布日期**：`2023-02-27`
+* **教学定位**：偶发肺结节与肿块系统化管理主课（对标 Fleischner 2017）
+* **核心内容**：按结节大小（< 6 mm、6–8 mm、> 8 mm、> 3 cm）、密度（实性/磨玻璃/部分实性）及钙化特征建立清晰可落地的肺结节风险分层与随访决策树。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=rWSEH2fwl4k)
+
+### 3. My Approach to Solitary Pulmonary Nodules
+* **发布机构**：Radiology Tutorials
+* **视频时长**：`00:17:20` ｜ **发布日期**：`2021-04-25`
+* **教学定位**：孤立性肺结节良恶性评估与 Brock 风险模型精讲
+* **核心内容**：详述心脏 CT 中最高频的心外偶然发现——孤立性肺结节的形态学良恶性特征、典型良性钙化模式及定量恶性概率评估方法。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=J6Rz5gC5DjM)
+
+### 4. Distinguish Malignant vs. Benign Lung Nodules
+* **发布机构**：Radiology Frameworks
+* **视频时长**：`00:11:27` ｜ **发布日期**：`2023-04-13`
+* **教学定位**：肺结节良恶性核心征象速览（毛刺、分叶、实性成分与倍增时间）
+* **核心内容**：高效提炼区分良性结节（多边形叶间裂旁淋巴结、爆米花/中心钙化）与恶性结节（毛刺、空泡、部分实性结节实性成分 > 8 mm）的实战判读要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=hqdGTyYCG6U)
+
+---
+
+## 12.4 临床已落地的前沿技术
+> **Clinically Established Frontier Technologies: Photon-Counting CT (PCCT), AI & 3D Printing**
+>
+> **覆盖核心内容**：**光子计数探测器 CT (PCCT)** 物理突破与超高分辨心血管临床落地（攻克重度冠脉钙化与小口径 < 3 mm 支架晕状效应、单次扫描同步多能谱成像与心肌 ECV 测算）；**人工智能 (AI) 辅助冠脉定量斑块分析 (AI-QCT) 与冠脉周围脂肪衰减指数 (PCAT/FAI)** 炎症生物标志物；**患者个体化 3D 打印**指导复杂先心病与结构性心脏病瓣膜介入规划。
+
+### 1. Photon-Counting CT: A Paradigm Shift in Cardiac Imaging
+* **发布机构**：MonteHeart Lectures｜**讲者**：Arthur Shiyovich, MD（哈佛医学院/布莱根妇女医院心血管影像专家）
+* **视频时长**：`01:00:07` ｜ **发布日期**：`2026-01-10`
+* **教学定位**：2026 光子计数心脏 CT (PCCT) 权威大师长课（必看）
+* **核心内容**：全面剖析光子计数 CT 在心血管领域的范式变革：0.2 mm 超高空间分辨率显著消除重度钙化与支架金属晕状效应、纯光谱去钙化算法、低剂量优势及最新临床验证研究数据。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=w6za_y6LeMA)
+
+### 2. Photon-Counting Cardiac CT: What We Are Getting?
+* **发布机构**：University of Ottawa Heart Institute（渥太华大学心脏研究所大查房）｜**讲者**：Ellise Gambahaya, MD
+* **视频时长**：`00:48:22` ｜ **发布日期**：`2026-10-28`
+* **教学定位**：2026 临床实战评估 / PCCT 真实世界收益与局限
+* **核心内容**：从顶级心脏中心临床一线视角，客观呈现 PCCT 在高钙化积分、复杂冠脉支架及 TAVR 术前评估中的实际图像质量跃升与临床决策改变。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=El3SuZKZUQ8)
+
+### 3. 15 Minutes on Photon Counting CT
+* **发布机构**：Southeast Cardiovascular CT Workshop（埃默里大学医学院主办）｜**讲者**：Shalmali Dharmadhikari, MD
+* **视频时长**：`00:15:20` ｜ **发布日期**：`2026-05-23`
+* **教学定位**：PCCT 核心技术术语与物理原理快速入门
+* **核心内容**：15 分钟高效拆解光子计数探测器直接光电转换、电子噪声消除、能量阈值分箱及多能谱重建等必懂概念。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=Znlm7RxBJrM)
+
+### 4. Cardiac CT Atherosclerosis Imaging by AI: Vision for a Brave New World
+* **发布机构**：RWJMS: Division of Cardiovascular Disease（罗格斯大学医学院）
+* **视频时长**：`01:07:54` ｜ **发布日期**：`2023-05-02`
+* **教学定位**：AI 辅助冠脉动脉粥样硬化定量分析长篇主课
+* **核心内容**：系统讲解人工智能在冠脉狭窄自动分级、全冠脉树定量斑块负荷/成分（钙化、纤维、低衰减坏死核）自动分割及精准心血管一级/二级预防中的临床落地路径。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=CMydIXS61Eg)
+
+### 5. AI-Powered Coronary CT Angiography: Stenosis & Myocardial Ischemia
+* **发布机构**：Anesthesia and Perioperative Medicine
+* **视频时长**：`00:20:05` ｜ **发布日期**：`2026-07-29`
+* **教学定位**：2026 AI-QCT、深度学习 CT-FFR 与冠脉周围脂肪 (PCAT/FAI) 综述
+* **核心内容**：高密度汇总 AI-QCT 缺血算法（CREDENCE/PACIFIC 验证）、深度学习 CT-FFR、自动 CT-MPI 及**冠脉周围脂肪衰减指数 (PCAT / FAI Score)** 评估冠脉血管炎症的最新循证证据。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=q3n3PhDHUt8)
+
+### 6. 3D Imaging and Printing for Mitral Valve Repair
+* **发布机构**：ISMICS（国际微创心胸外科学会年会）｜**讲者**：Andrew Rivard, MD
+* **视频时长**：`00:12:51` ｜ **发布日期**：`2018-06-06`
+* **教学定位**：3D 打印指导结构性心脏病瓣膜修复临床应用
+* **核心内容**：展示如何将心脏 CT/三维超声数据转化为患者个体化 3D 打印心脏与瓣膜物理模型，用于复杂二尖瓣修复与介入术前模拟演练。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=XpebSjTOgfs)
+
+### 7. Revolutionizing Cardiology in the Era of 3D Printing
+* **发布机构**：Research Grants Council, Hong Kong（香港中文大学医学院）｜**讲者**：Prof. Alex Lee Pui-wai
+* **视频时长**：`00:03:53` ｜ **发布日期**：`2016-09-14`
+* **教学定位**：3D 打印在复杂结构性心脏病与先心病中的转化应用速览
+* **核心内容**：简明介绍 3D 打印心脏模型在复杂左心耳封堵、瓣膜介入及先心病术前精准评估器械尺寸与规避并发症中的临床价值。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=WmoQuObv1jk)
+
+> **关联教学视频提示**：**双能/光谱 CT** 在肺栓塞碘灌注图中的落地应用详见「模块 9.4 — *Lung Subtraction versus Dual Energy*（Prof. Mathias Prokop）」及「*DECT in CTPA*」。
+
+---
+
+## 12.5 经典高难病例综合鉴别诊断专题
+> **Comprehensive High-Yield Case Reviews (Cardiac, Congenital & Vascular/Interventional)**
+>
+> **覆盖核心内容**：呼应《心脏影像病例点评 106 例》与《血管与介入影像病例点评 171 例》的“临床病例进阶实战”理念，精选跨病种、多模态未知病例盲阅讨论，综合锤炼临床阅片与鉴别诊断思维。
+
+### 1. Multi-Modality Case Presentations by Advanced CV Imaging Fellows
+* **发布机构**：Houston Methodist DeBakey CV Education｜**主持**：Dipan J. Shah, MD
+* **视频时长**：`00:50:36` ｜ **发布日期**：`2022-05-31`
+* **教学定位**：国际顶级心血管影像中心专科医师高难多模态病例讨论会
+* **核心内容**：由高级心血管影像专科医师连续汇报多例复杂真实临床病例，综合运用超声、心脏 CT、CMR 与核医学多模态互证完成疑难鉴别诊断。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=JiwajbKVCGM)
+
+### 2. Overview of Congenital Heart Disease CT/MRI (5 Case-Based Discussions)
+* **发布机构**：Dr Vimal Raj（资深心血管放射学专家）
+* **视频时长**：`00:30:07` ｜ **发布日期**：`2020-11-28`
+* **教学定位**：复杂先心病 CT/MRI 五大经典病例综合盲阅演练
+* **核心内容**：围绕法洛四联症、TAPVC、永存动脉干、主动脉缩窄及 TOF 根治术后 5 例典型病例，完整演练断层阅片思路与报告要点。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=01A3jGynXz0)
+
+### 3. Case Review: Vascular & Interventional Radiology
+* **发布机构**：Educational Symposia｜**讲者**：Isabel G. Newton, MD, PhD（加州大学圣地亚哥分校 UCSD 介入放射学教授）
+* **视频时长**：详见原视频页面 ｜ **发布日期**：详见原视频页面
+* **教学定位**：血管与介入放射学高难综合病例点评
+* **核心内容**：模拟专科考试与临床实战场景，通过系列血管与介入影像病例训练快速定性、并发症识别与介入决策思维。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=GRnoX8zIEew)
+
+### 4. 5 Cases in 5 Minutes: Vascular #5
+* **发布机构**：Radquarters（radiologistHQ 经典放射学病例测验系列）
+* **视频时长**：`00:09:47` ｜ **发布日期**：`2019-05-30`
+* **教学定位**：快节奏血管影像交互式自测病例集
+* **核心内容**：精选 5 例高频易错血管影像病例，采用“先看图自测 → 揭晓诊断 → 提炼核心教学点”模式，高效检验全系列学习成果。
+* **原始链接**：[点击观看 YouTube 视频](https://www.youtube.com/watch?v=ryJd3LxQazc)
+
+---
+
+## 本模块科学性审核与国际指南更新要点
+
+1. **胸痛三联征 (Triple Rule-Out, TRO) CT 的理性使用边界（2021 AHA/ACC 胸痛指南 & ACR 适用性标准）**：
+   * 尽管现代宽体探测器与双源 CT 已使 TRO 技术成熟，但国际指南明确指出：**不推荐对所有急诊胸痛患者常规采用 TRO 方案**。TRO 相比单一靶向 CCTA 或 CTPA 具有更高的有效辐射剂量、更大的碘对比剂用量及更高的非特异性心外偶然发现率。
+   * 临床应通过病史、心电图、高敏肌钙蛋白与 D-二聚体尽量明确首要怀疑方向，首选单一靶向扫描（CCTA、CTPA 或主动脉 CTA）；仅当患者临床表现高度重叠、无法在三大致命胸痛间做出倾向性判断时，方审慎选用 TRO。
+2. **心脏 CT 必须常规重建并判读“全视野 (Full-FOV)”图像（SCCT 2022/2026 报告规范）**：
+   * 心脏 CTA 常规仅以小视野（约 20–25 cm）聚焦心脏重建，但扫描野内往往包含双肺中下叶、纵隔、胸壁及上腹部脏器。SCCT 共识明确要求：**所有心脏 CT 均须常规加扫/重建大视野（Full-FOV）肺窗与软组织窗图像并由放射科医师系统阅片**，以免遗漏早期肺癌、纵隔肿瘤或上腹部恶性病变。
+   * 偶发肺结节统一严格参照 **2017 Fleischner Society 指南**（注意：该指南仅适用于 ≥ 35 岁、无已知原发恶性肿瘤且非免疫抑制人群的偶发结节，不适用于肺癌低剂量 CT 筛查 [Lung-RADS]）。
+3. **光子计数 CT (PCCT) 与 AI 定量分析的临床落地与证据边界**：
+   * **光子计数 CT (PCCT)** 凭借超高空间分辨率（0.2 mm）与固有能谱信息，已在国际大型心血管中心实现临床常规落地，其最具变革性的临床价值在于**显著降低重度冠脉钙化与小口径支架（< 3 mm）的晕状效应**，大幅减少既往因钙化过重导致的假阳性冠脉造影转诊。
+   * **AI 辅助定量斑块分析 (AI-QCT)** 与 **冠脉周围脂肪衰减指数 (PCAT/FAI)** 已获多项大型多中心研究验证并逐步进入临床报告工作流，但放射科医师仍须对 AI 自动勾画的血管中心线、管壁边界及伪影干扰进行**人工终审质控**，不可盲从全自动输出数值。
 [返回总目录](../README.md)
