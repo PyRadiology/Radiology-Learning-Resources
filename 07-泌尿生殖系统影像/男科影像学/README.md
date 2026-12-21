@@ -1,5 +1,7 @@
 # 男科影像学（Andrologic Imaging）
 
+**临床阅片入口**：[男科及前列腺征象与鉴别诊断](../征象导向诊断.md#male-findings) — 从异常征象出发，练习鉴别诊断。
+
 男科影像学（Andrologic Imaging / Male Genital Imaging）学习资源，涵盖前列腺 MRI、精囊、睾丸、附睾、阴囊、阴茎及相关疾病的影像诊断教学。
 
 ## 男性生殖系统影像诊断学 · 教材与教学视频目录
