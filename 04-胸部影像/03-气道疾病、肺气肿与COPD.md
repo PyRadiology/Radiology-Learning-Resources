@@ -5,10 +5,10 @@
 <details>
 <summary><strong>零基础先修：正常影像解剖（初学者先看，点击展开）</strong></summary>
 
-**观看顺序：** 先识别鼻咽、口咽黏膜及深部间隙的边界。
+**观看顺序：** 先认识气管、叶段支气管和正常肺叶肺段，再学习气道病变。
 
-1. [Imaging Anatomy of Neck Spaces (part 2)](https://www.youtube.com/watch?v=KacpsqeP-f4)（关联教学视频）
-2. [Imaging Anatomy of Neck Spaces (part 1)](https://www.youtube.com/watch?v=Azz_AuJMIZM)（关联教学视频）
+1. [Advanced Imaging: Basic Chest CT Anatomy](https://www.youtube.com/watch?v=Lc-KNMqiEmw)（关联教学视频）
+2. [Lobar and Segmental Lung Anatomy on CT](https://www.youtube.com/watch?v=HHYzFgJ7sjU)（关联教学视频）
 
 已经掌握本节正常影像者可直接进入下方疾病专题。
 

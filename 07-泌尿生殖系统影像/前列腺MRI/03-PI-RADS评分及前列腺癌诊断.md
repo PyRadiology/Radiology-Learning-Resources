@@ -5,10 +5,10 @@
 <details>
 <summary><strong>零基础先修：正常影像解剖（初学者先看，点击展开）</strong></summary>
 
-**观看顺序：** 先识别鼻咽、口咽黏膜及深部间隙的边界。
+**观看顺序：** 先识别正常前列腺分区与 T2WI 表现，再学习 PI-RADS。
 
-1. [Imaging Anatomy of Neck Spaces (part 2)](https://www.youtube.com/watch?v=KacpsqeP-f4)（关联教学视频）
-2. [Imaging Anatomy of Neck Spaces (part 1)](https://www.youtube.com/watch?v=Azz_AuJMIZM)（关联教学视频）
+1. [Prostate MRI — Zonal Anatomy](https://www.youtube.com/watch?v=zkyRc-qCOoI)（关联教学视频）
+2. [Introduction to Prostate MRI and PI-RADS: Approach and Principles](https://www.youtube.com/watch?v=TfUt-Ai8DF4)（关联教学视频）
 
 已经掌握本节正常影像者可直接进入下方疾病专题。
 
